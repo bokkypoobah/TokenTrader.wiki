@@ -2,7 +2,7 @@ TokenSellerFactory has the following methods:
 
 ## `createSaleContract(...)`
 
-`createTradeContract(address _asset, uint256 _sellPrice, uint256 _units, bool _sellsTokens) returns (address)`
+`createSaleContract(address _asset, uint256 _sellPrice, uint256 _units, bool _sellsTokens) returns (address)`
 
 ## `verify(...)`
 
