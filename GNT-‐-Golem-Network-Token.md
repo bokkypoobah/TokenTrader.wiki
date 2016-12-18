@@ -5,6 +5,8 @@
 * [How To Watch The GNT Token In Ethereum Wallet / Mist](#how-to-watch-the-gnt-token-in-ethereum-wallet--mist)
 * [The GNT Token Source Code](#the-gnt-token-source-code)
 
+<br />
+
 ---
 
 ## Token Contract Information
@@ -14,6 +16,10 @@
 * Address: [`0xa74476443119a942de498590fe1f2454d7d4ac0d`](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d)
 * Decimal places: `18`
 * Total supply: `1,000,000,000`
+
+<br />
+
+---
 
 ## How To Watch The GNT Contract In Ethereum Wallet / Mist
 
@@ -28,6 +34,10 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTWatchContract.png)
 
+<br />
+
+---
+
 ## How To Watch The GNT Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
@@ -35,6 +45,10 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Click **OK**
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTWatchToken.png)
+
+<br />
+
+---
 
 ## The GNT Token Source Code
 
