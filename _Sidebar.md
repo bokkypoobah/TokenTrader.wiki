@@ -13,3 +13,4 @@
   * [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton)
   * [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur)
   * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
+* [Contract Verification](https://github.com/bokkypoobah/TokenTrader/wiki/Contract-Verification)
