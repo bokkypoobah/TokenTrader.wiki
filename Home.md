@@ -9,15 +9,18 @@ There are two types of these contracts:
 
 You can find a list of compatible ERC20-compliant digital assets in [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens).
 
+<br />
+
+---
+## New vs Old TokenTrader and TokenSeller Methods
+
 <table>
 <thead>
 <tr>
-<th>Type</th>
 <th colspan="2">TokenTrader</th>
 <th colspan="2">TokenSeller</th>
 </tr>
 <tr>
-<th>&nbsp;</th>
 <th>New</th>
 <th>Old</th>
 <th>New</th>
@@ -26,18 +29,52 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 </thead>
 <tbody>
 <tr>
-<td>TokenTrader/TokenSeller</td>
 <td>activate()</td>
 <td>activate()</td>
 <td>activate()</td>
 <td>activate()</td>
 </tr>
 <tr>
-<td>TokenTrader/TokenSeller</td>
 <td>makerDepositEther()</td>
 <td>deposit()</td>
 <td>n/a</td>
 <td>n/a</td>
+</tr>
+<tr>
+<td>makerWithdrawAsset()</td>
+<td>withdrawAsset()</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>makerWithdrawERC20Token()</td>
+<td>withdrawToken()</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>makerWithdrawEther()</td>
+<td>withdraw()</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>takerBuyTokens()</td>
+<td>buy()</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>takerSellTokens()</td>
+<td>sell()</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>()</td>
+<td>()</td>
+<td>()</td>
+<td>()</td>
 </tr>
 </tbody>
 </table>
