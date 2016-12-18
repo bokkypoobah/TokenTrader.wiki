@@ -12,7 +12,7 @@ As documented in https://github.com/ethereum/EIPs/issues/20, ERC20 tokens implem
 Note that the Golem Network Token (GNT) does not implement `transferFrom(...)`, `approve(...)`, `allowance(...)` and `Approval(...)`.
 
 # ERC20 Tokens
-| Symbol | Name | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory) | [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSellerFactory) | Notes |
+| Symbol | Name | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader) | [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller) | Notes |
 | ------ | ---- | ------- | :------------: | :--------------:| ----- |
 | [1ST](https://github.com/bokkypoobah/TokenTrader/wiki/1ST---First-Blood) | First Blood | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | Y | Y
 | [DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO---The-DAO) | The DAO | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | Y | Y | Discontinued
