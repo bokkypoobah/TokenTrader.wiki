@@ -1,7 +1,8 @@
 **Table of contents**
 
-* [Token Contract Information]()
-* [How To Watch The GNT Contract In Ethereum Wallet / Mist]()
+* [Token Contract Information](#token-contract-information)
+* [How To Watch The GNT Contract In Ethereum Wallet / Mist](#how-to-watch-the-gnt-contract-in-ethereum-wallet--mist)
+* [How To Watch The GNT Token In Ethereum Wallet / Mist](#how-to-watch-the-gnt-token-in-ethereum-wallet--mist)
 
 ---
 
