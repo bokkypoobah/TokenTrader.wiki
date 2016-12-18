@@ -14,6 +14,10 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 ---
 ## New vs Old TokenTrader and TokenSeller Methods
 
+<style>
+table th td {font-size: 12px !important;}
+</style>
+
 <table>
 <thead>
 <tr>
