@@ -1,1 +1,5 @@
-# Contract Verification
+It is up to you, the user, to verify that the contract information you are relying on is correct.
+
+To verify the source code for a token, navigate to the token address on <https://etherscan.io>, click on the **Contract Source** tab and you fill find the verified **Contract Source Code** and **Contract ABI**.
+
+To verify the source code for a [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader) or [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader), navigate to the token address on <https://etherscan.io> and you will see a **Contract Creator** field on the top right of the page. Click on the first field which is the transaction that created the contract. You will see a **Contract Sources** tab of the TokenTraderFactory (or TokenSellerFactory). Click on the **Contract Source** tab and you fill find the verified **Contract Source Code** and **Contract ABI**.
