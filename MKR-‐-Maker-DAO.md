@@ -24,7 +24,7 @@
 ## How To Watch The MKR Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `GNT`
+* Under **CONTRACT NAME**, enter `MKR`
 * Under **CONTRACT ADDRESS**, enter `0xc66ea802717bfb9833400264dd12c2bceaa34a6d`
 * Copy the **Standard ERC20** Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
