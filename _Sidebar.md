@@ -12,4 +12,4 @@
   * [MKR - Maker DAO](https://github.com/bokkypoobah/TokenTrader/wiki/MKR---Maker-DAO)
   * [PLU - Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU---Pluton)
   * [REP - Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP---Augur)
-  * [SNGLS - SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS---SIngularDTV)
+  * [SNGLS - SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS---SingularDTV)
