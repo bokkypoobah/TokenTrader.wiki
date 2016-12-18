@@ -1,1 +1,0 @@
-GNTW - Wrapped Golem Network Token
