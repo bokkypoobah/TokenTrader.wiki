@@ -1,4 +1,9 @@
-GNT ‐ Golem Network Token
+**Table of contents**
+
+* [Token Contract Information]()
+* [How To Watch The GNT Contract In Ethereum Wallet / Mist]()
+
+---
 
 ## Token Contract Information
 
@@ -19,3 +24,10 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 ```
 * Click **OK**
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTWatchContract.png)
+
+## How To Watch The GNT Token In Ethereum Wallet / Mist
+
+In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
+* Under **TOKEN CONTRACT ADDRESS**, enter `0xa74476443119a942de498590fe1f2454d7d4ac0d`. The additional fields should automatically be filled in.
+* Click **OK**
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTWatchToken.png)
