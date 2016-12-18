@@ -14,7 +14,7 @@ Note that the Golem Network Token (GNT) does not implement `transferFrom(...)`, 
 # ERC20 Tokens
 | Symbol | Name | Address | Total Supply | Decimal Places | Notes |
 | ------ | ---- | ------- | ------------: | --------------:| ----- |
-| 1ST | First Blood | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | 85,558,363.56013570 | 18
+| [1ST](https://github.com/bokkypoobah/TokenTrader/wiki/1ST---First-Blood) | First Blood | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | 85,558,363.56013570 | 18
 | DAO | The DAO | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | 11,538,165.98702460 | 16 | Discontinued
 | DGD | Digix DAO | [0xe0b7927c...](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a) | 1,983,346.54330000 | 9
 | GNT | Golem Network Token | [0xa7447644](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) | | 18
