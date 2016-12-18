@@ -12,7 +12,7 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 <br />
 
 ---
-## TokenTrader and TokenSeller Methods - New vs Old 
+### TokenTrader and TokenSeller Methods - New vs Old 
 
 <table>
 <thead>
@@ -82,7 +82,7 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 <br />
 
 ---
-## TokenTraderFactory and TokenSellerFactory Methods - New vs Old 
+### TokenTraderFactory and TokenSellerFactory Methods - New vs Old 
 
 <table>
 <thead>
