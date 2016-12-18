@@ -8,3 +8,36 @@ There are two types of these contracts:
 * [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller) - Market **Maker** can **only sell** digital asset for ethers.
 
 You can find a list of compatible ERC20-compliant digital assets in [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens).
+
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th colspan="2">TokenTrader</th>
+<th colspan="2">TokenSeller</th>
+</tr>
+<tr>
+<th>&nbsp;</th>
+<th>New</th>
+<th>Old</th>
+<th>New</th>
+<th>Old</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TokenTrader/TokenSeller</td>
+<td>activate()</td>
+<td>activate()</td>
+<td>activate()</td>
+<td>activate()</td>
+</tr>
+<tr>
+<td>TokenTrader/TokenSeller</td>
+<td>makerDepositEther()</td>
+<td>deposit()</td>
+<td>n/a</td>
+<td>n/a</td>
+</tr>
+</tbody>
+</table>
