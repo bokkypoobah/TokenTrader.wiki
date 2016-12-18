@@ -12,16 +12,16 @@ As documented in https://github.com/ethereum/EIPs/issues/20, ERC20 tokens implem
 Note that the Golem Network Token (GNT) does not implement `transferFrom(...)`, `approve(...)`, `allowance(...)` and `Approval(...)`.
 
 # ERC20 Tokens
-| Symbol | Name | Address | Total Supply | Decimal Places | Notes |
-| ------ | ---- | ------- | ------------: | --------------:| ----- |
-| [1ST](https://github.com/bokkypoobah/TokenTrader/wiki/1ST---First-Blood) | First Blood | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | 85,558,363.56013570 | 18
-| [DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO---The-DAO) | The DAO | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | 11,538,165.98702460 | 16 | Discontinued
-| [DGD](https://github.com/bokkypoobah/TokenTrader/wiki/DGD---Digix-DAO) | Digix DAO | [0xe0b7927c...](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a) | 1,983,346.54330000 | 9
-| [GNT](https://github.com/bokkypoobah/TokenTrader/wiki/GNT---Golem-Network-Token) | Golem Network Token | [0xa7447644](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) | | 18
-| [GNTW](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW---Wrapped-Golem-Network-Token) | Wrapped Golem Network Token | [0x936f78b9...](https://etherscan.io/address/0x936f78b9852d12f5cb93177c1f84fb8513d06263) | | 18
-| [HKG](https://github.com/bokkypoobah/TokenTrader/wiki/HKG---Hacker-Gold) | Hacker Gold | [0xb582baaf...](https://etherscan.io/address/0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8) | | 3
-| [ICN](https://github.com/bokkypoobah/TokenTrader/wiki/ICN---Iconomi) | Iconomi | [0x888666ca...](https://etherscan.io/address/0x888666ca69e0f178ded6d75b5726cee99a87d698) | | 18
-| [MKR](https://github.com/bokkypoobah/TokenTrader/wiki/MKR---Maker-DAO) | Maker DAO | [0xc66ea802...](https://etherscan.io/address/0xc66ea802717bfb9833400264dd12c2bceaa34a6d) | | 18
-| [PLU](https://github.com/bokkypoobah/TokenTrader/wiki/PLU---Pluton) | Pluton | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | | 18
-| [REP](https://github.com/bokkypoobah/TokenTrader/wiki/REP---Augur) | Augur | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | | 18
-| [SNGLS](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS---SIngularDTV) | SingularDTV | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | | 0
+| Symbol | Name | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory) | [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSellerFactory) | Notes |
+| ------ | ---- | ------- | :------------: | :--------------:| ----- |
+| [1ST](https://github.com/bokkypoobah/TokenTrader/wiki/1ST---First-Blood) | First Blood | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | Y | Y
+| [DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO---The-DAO) | The DAO | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | Y | Y | Discontinued
+| [DGD](https://github.com/bokkypoobah/TokenTrader/wiki/DGD---Digix-DAO) | Digix DAO | [0xe0b7927c...](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a) | Y | Y
+| [GNT](https://github.com/bokkypoobah/TokenTrader/wiki/GNT---Golem-Network-Token) | Golem Network Token | [0xa7447644](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) | **N** | Y
+| [GNTW](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW---Wrapped-Golem-Network-Token) | Wrapped Golem Network Token | [0x936f78b9...](https://etherscan.io/address/0x936f78b9852d12f5cb93177c1f84fb8513d06263) | Y | Y | Use to wrap GNT
+| [HKG](https://github.com/bokkypoobah/TokenTrader/wiki/HKG---Hacker-Gold) | Hacker Gold | [0xb582baaf...](https://etherscan.io/address/0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8) | Y | Y
+| [ICN](https://github.com/bokkypoobah/TokenTrader/wiki/ICN---Iconomi) | Iconomi | [0x888666ca...](https://etherscan.io/address/0x888666ca69e0f178ded6d75b5726cee99a87d698) | Y | Y
+| [MKR](https://github.com/bokkypoobah/TokenTrader/wiki/MKR---Maker-DAO) | Maker DAO | [0xc66ea802...](https://etherscan.io/address/0xc66ea802717bfb9833400264dd12c2bceaa34a6d) | Y | Y
+| [PLU](https://github.com/bokkypoobah/TokenTrader/wiki/PLU---Pluton) | Pluton | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | Y | Y
+| [REP](https://github.com/bokkypoobah/TokenTrader/wiki/REP---Augur) | Augur | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | Y | Y
+| [SNGLS](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS---SIngularDTV) | SingularDTV | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | Y | Y
