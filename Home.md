@@ -71,10 +71,10 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 <td><sub>n/a</sub></td>
 </tr>
 <tr>
-<td><sub>()</sub></td>
-<td><sub>()</sub></td>
-<td><sub>()</sub></td>
-<td><sub>()</sub></td>
+<td><sub>() calls buy()</sub></td>
+<td><sub>() calls buy()</sub></td>
+<td><sub>() calls buy()</sub></td>
+<td><sub>() calls buy()</sub></td>
 </tr>
 </tbody>
 </table>
