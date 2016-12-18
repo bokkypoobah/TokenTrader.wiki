@@ -1,1 +1,0 @@
-GNT - Golem Network Token
