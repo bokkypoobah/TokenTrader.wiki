@@ -12,11 +12,7 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 <br />
 
 ---
-## New vs Old TokenTrader and TokenSeller Methods
-
-<style>
-table th td {font-size: 12px !important;}
-</style>
+## TokenTrader and TokenSeller Methods - New vs Old 
 
 <table>
 <thead>
@@ -79,6 +75,40 @@ table th td {font-size: 12px !important;}
 <td><sub>()</sub></td>
 <td><sub>()</sub></td>
 <td><sub>()</sub></td>
+</tr>
+</tbody>
+</table>
+
+<br />
+
+---
+## TokenTraderFactory and TokenSellerFactory Methods - New vs Old 
+
+<table>
+<thead>
+<tr>
+<th colspan="2">TokenTraderFactory</th>
+<th colspan="2">TokenSellerFactory</th>
+</tr>
+<tr>
+<th>New</th>
+<th>Old</th>
+<th>New</th>
+<th>Old</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><sub>verify()</sub></td>
+<td><sub>verify()</sub></td>
+<td><sub>verify()</sub></td>
+<td><sub>verify()</sub></td>
+</tr>
+<tr>
+<td><sub>createTradeContract()</sub></td>
+<td><sub>createTradeContract()</sub></td>
+<td><sub>createTradeContract()</sub></td>
+<td><sub>createSaleContract()</sub></td>
 </tr>
 </tbody>
 </table>
