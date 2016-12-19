@@ -103,15 +103,16 @@ contract TokenSeller is Owned {
     event MakerWithdrewAsset(uint256 tokens);
     event MakerWithdrewERC20Token(address tokenAddress, uint256 tokens);
     event MakerWithdrewEther(uint256 ethers);
-    event TakerBoughtAsset(address indexed buyer, uint256 ethersSent, uint256 ethersReturned, uint256 tokensBought);
+    event TakerBoughtAsset(address indexed buyer, uint256 ethersSent,
+        uint256 ethersReturned, uint256 tokensBought);
 
-    // Constructor
+    // Constructor - only to be called by the TokenSellerFactory contract
     function TokenSeller (
         address _asset,
         uint256 _sellPrice,
         uint256 _units,
         bool    _sellsTokens
-    ) {
+    ) internal {
         asset       = _asset;
         sellPrice   = _sellPrice;
         units       = _units;
@@ -157,7 +158,10 @@ contract TokenSeller is Owned {
     //   tokens        is the number of tokens withdrawn by the maker
     //
     // This method was called withdrawToken() in the old version
-    function makerWithdrawERC20Token(address tokenAddress, uint256 tokens) onlyOwner returns (bool ok) {
+    function makerWithdrawERC20Token(
+        address tokenAddress,
+        uint256 tokens
+    ) onlyOwner returns (bool ok) {
         MakerWithdrewERC20Token(tokenAddress, tokens);
         return ERC20Partial(tokenAddress).transfer(owner, tokens);
     }
@@ -212,13 +216,27 @@ contract TokenSeller is Owned {
 // This contract deploys TokenSeller contracts and logs the event
 contract TokenSellerFactory is Owned {
 
-    event TradeListing(address owner, address addr);
+    event TradeListing(address ownerAddress, address tokenSellerAddress, address asset,
+        uint256 sellPrice, uint256 units, bool sellsTokens);
     event OwnerWithdrewERC20Token(address tokenAddress, uint256 tokens);
 
     mapping(address => bool) _verify;
 
+    // Anyone can call this method to verify the settings of a
+    // TokenSeller contract. The parameters are:
+    //   tradeContract  is the address of a TokenSeller contract
+    //
+    // Return values:
+    //   valid        did this TokenTraderFactory create the TokenTrader contract?
+    //   owner        is the owner of the TokenTrader contract
+    //   asset        is the ERC20 asset address
+    //   sellPrice    is the sell price in ethers per `units` of asset tokens
+    //   units        is the number of units of asset tokens
+    //   sellsTokens  is the TokenTrader contract selling tokens?
+    //
     function verify(address tradeContract) constant returns (
-        bool valid,
+        bool    valid,
+        address owner,
         address asset,
         uint256 sellPrice,
         uint256 units,
@@ -227,32 +245,56 @@ contract TokenSellerFactory is Owned {
         valid = _verify[tradeContract];
         if (valid) {
             TokenSeller t = TokenSeller(tradeContract);
-            asset       = t.asset();
-            sellPrice   = t.sellPrice();
-            units       = t.units();
-            sellsTokens = t.sellsTokens();
+            owner         = t.owner();
+            asset         = t.asset();
+            sellPrice     = t.sellPrice();
+            units         = t.units();
+            sellsTokens   = t.sellsTokens();
         }
     }
 
+    // Maker can call this method to create a new TokenSeller contract
+    // with the maker being the owner of this new contract
+    //
+    // Parameters:
+    //   asset        is the ERC20 asset address
+    //   sellPrice    is the sell price in ethers per `units` of asset tokens
+    //   units        is the number of units of asset tokens
+    //   sellsTokens  is the TokenSeller contract selling tokens?
+    //
+    // The TradeListing() event is logged with the following parameters
+    //   ownerAddress        is the Maker's address
+    //   tokenTraderAddress  is the address of the newly created TokenSeller contract
+    //   asset               is the ERC20 asset address
+    //   sellPrice           is the sell price in ethers per `units` of asset tokens
+    //   unit                is the number of units of asset tokens
+    //   sellsTokens         is the TokenSeller contract selling tokens?
+    //
     // This method was called createTradeContract() in the old version
+    //
     function createSaleContract(
-        address _asset,
-        uint256 _sellPrice,
-        uint256 _units,
-        bool    _sellsTokens
+        address asset,
+        uint256 sellPrice,
+        uint256 units,
+        bool    sellsTokens
     ) returns (address trader) {
-        if (_units == 0) throw;            // can't sell zero units
+        // Cannot set negative price
+        if (sellPrice < 0) throw;
+        // Cannot sell zero or negative units
+        if (units <= 0) throw;
         trader = new TokenSeller(
-            _asset,
-            _sellPrice,
-            _units,
-            _sellsTokens);
-        _verify[trader] = true; // record that this factory created the trader
-        TokenSeller(trader).transferOwnership(msg.sender); // set the owner to whoever called the function
-        TradeListing(msg.sender, trader);
+            asset,
+            sellPrice,
+            units,
+            sellsTokens);
+        // Record that this factory created the trader
+        _verify[trader] = true;
+        // Set the owner to whoever called the function
+        TokenSeller(trader).transferOwnership(msg.sender);
+        TradeListing(msg.sender, trader, asset, sellPrice, units, sellsTokens);
     }
 
-    // Owner can withdraw any ERC20 asset tokens from this contract
+    // Factory owner can withdraw any ERC20 asset tokens from this contract
     //
     // This method is included in the case where this contract receives
     // the wrong tokens
@@ -262,7 +304,7 @@ contract TokenSellerFactory is Owned {
     //   tokenAddress  is the address of the tokens withdrawn by the maker
     //   tokens        is the number of tokens withdrawn by the maker
     function ownerWithdrawERC20Token(address tokenAddress, uint256 tokens) onlyOwner returns (bool ok) {
-        MakerWithdrewERC20Token(tokenAddress, tokens);
+        OwnerWithdrewERC20Token(tokenAddress, tokens);
         return ERC20Partial(tokenAddress).transfer(owner, tokens);
     }
 
@@ -270,4 +312,5 @@ contract TokenSellerFactory is Owned {
     function () {
         throw;
     }
-}```
+}
+```
