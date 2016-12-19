@@ -53,6 +53,10 @@ pragma solidity ^0.4.4;
 // Decentralised trustless ERC20-compliant token to ETH exchange contract
 // on the Ethereum blockchain.
 //
+// Note that this TokenTrader cannot be used with the Golem Network Token
+// directly as the token does not implement the ERC20
+// transferFrom(...), approve(...) and allowance(...) methods
+//
 // Enjoy. (c) JonnyLatte & BokkyPooBah 2016. The MIT licence.
 // ------------------------------------------------------------------------
 
@@ -105,10 +109,12 @@ contract TokenTrader is Owned {
     event MakerWithdrewAsset(uint256 tokens);
     event MakerWithdrewERC20Token(address tokenAddress, uint256 tokens);
     event MakerWithdrewEther(uint256 ethers);
-    event TakerBoughtAsset(address indexed buyer, uint256 ethersSent, uint256 ethersReturned, uint256 tokensBought);
-    event TakerSoldAsset(address indexed seller, uint256 tokensToSell, uint256 tokensSold, uint256 ethers);
+    event TakerBoughtAsset(address indexed buyer, uint256 ethersSent,
+        uint256 ethersReturned, uint256 tokensBought);
+    event TakerSoldAsset(address indexed seller, uint256 tokensToSell,
+        uint256 tokensSold, uint256 ethers);
 
-    // Constructor
+    // Constructor - only to be called by the TokenTraderFactory contract
     function TokenTrader (
         address _asset,
         uint256 _buyPrice,
@@ -116,7 +122,7 @@ contract TokenTrader is Owned {
         uint256 _units,
         bool    _buysTokens,
         bool    _sellsTokens
-    ) {
+    ) internal {
         asset       = _asset;
         buyPrice    = _buyPrice;
         sellPrice   = _sellPrice;
@@ -133,6 +139,7 @@ contract TokenTrader is Owned {
     // parameter:
     //   buysTokens   this contract can buy asset tokens
     //   sellsTokens  this contract can sell asset tokens
+    //
     function activate (
         bool _buysTokens,
         bool _sellsTokens
@@ -159,6 +166,7 @@ contract TokenTrader is Owned {
     //   ethers  is the number of ethers deposited by the maker
     //
     // This method was called deposit() in the old version
+    //
     function makerDepositEther() payable onlyOwner {
         MakerDepositedEther(msg.value);
     }
@@ -172,6 +180,7 @@ contract TokenTrader is Owned {
     //   tokens  is the number of tokens withdrawn by the maker
     //
     // This method was called withdrawAsset() in the old version
+    //
     function makerWithdrawAsset(uint256 tokens) onlyOwner returns (bool ok) {
         MakerWithdrewAsset(tokens);
         return ERC20(asset).transfer(owner, tokens);
@@ -188,7 +197,11 @@ contract TokenTrader is Owned {
     //   tokens        is the number of tokens withdrawn by the maker
     //
     // This method was called withdrawToken() in the old version
-    function makerWithdrawERC20Token(address tokenAddress, uint256 tokens) onlyOwner returns (bool ok) {
+    //
+    function makerWithdrawERC20Token(
+        address tokenAddress,
+        uint256 tokens
+    ) onlyOwner returns (bool ok) {
         MakerWithdrewERC20Token(tokenAddress, tokens);
         return ERC20(tokenAddress).transfer(owner, tokens);
     }
@@ -199,6 +212,7 @@ contract TokenTrader is Owned {
     //   ethers  is the number of ethers withdrawn by the maker
     //
     // This method was called withdraw() in the old version
+    //
     function makerWithdrawEther(uint256 ethers) onlyOwner returns (bool ok) {
         if (this.balance >= ethers) {
             MakerWithdrewEther(ethers);
@@ -216,6 +230,7 @@ contract TokenTrader is Owned {
     //   tokensBought    is the number of asset tokens sent to the buyer
     //
     // This method was called buy() in the old version
+    //
     function takerBuyAsset() payable {
         if (sellsTokens || msg.sender == owner) {
             uint order    = msg.value / sellPrice;
@@ -248,6 +263,7 @@ contract TokenTrader is Owned {
     //   ethers        is the number of ethers sent to the seller
     //
     // This method was called sell() in the old version
+    //
     function takerSellAsset(uint256 tokens) {
         if (buysTokens || msg.sender == owner) {
             uint256 can_buy = this.balance / buyPrice;  // token lots contract can buy
@@ -272,13 +288,30 @@ contract TokenTrader is Owned {
 // This contract deploys TokenTrader contracts and logs the event
 contract TokenTraderFactory is Owned {
 
-    event TradeListing(address owner, address addr);
+    event TradeListing(address ownerAddress, address tokenTraderAddress, address asset,
+        uint256 buyPrice, uint256 sellPrice, uint256 units,
+        bool buysTokens, bool sellsTokens);
     event OwnerWithdrewERC20Token(address tokenAddress, uint256 tokens);
 
     mapping(address => bool) _verify;
 
+    // Anyone can call this method to verify the settings of a
+    // TokenTrader contract. The parameters are:
+    //   tradeContract  is the address of a TokenTrader contract
+    //
+    // Return values:
+    //   valid        did this TokenTraderFactory create the TokenTrader contract?
+    //   owner        is the owner of the TokenTrader contract
+    //   asset        is the ERC20 asset address
+    //   buyPrice     is the buy price in ethers per `units` of asset tokens
+    //   sellPrice    is the sell price in ethers per `units` of asset tokens
+    //   units        is the number of units of asset tokens
+    //   buysTokens   is the TokenTrader contract buying tokens?
+    //   sellsTokens  is the TokenTrader contract selling tokens?
+    //
     function verify(address tradeContract) constant returns (
-        bool valid,
+        bool    valid,
+        address owner,
         address asset,
         uint256 buyPrice,
         uint256 sellPrice,
@@ -289,43 +322,66 @@ contract TokenTraderFactory is Owned {
         valid = _verify[tradeContract];
         if (valid) {
             TokenTrader t = TokenTrader(tradeContract);
-            asset       = t.asset();
-            buyPrice    = t.buyPrice();
-            sellPrice   = t.sellPrice();
-            units       = t.units();
-            buysTokens  = t.buysTokens();
-            sellsTokens = t.sellsTokens();
+            owner         = t.owner();
+            asset         = t.asset();
+            buyPrice      = t.buyPrice();
+            sellPrice     = t.sellPrice();
+            units         = t.units();
+            buysTokens    = t.buysTokens();
+            sellsTokens   = t.sellsTokens();
         }
     }
 
-    // Anyone can call this method to create a new TokenTrader
-    // trade contract, with the user's account being the owner
-    // of this new contract
+    // Maker can call this method to create a new TokenTrader contract
+    // with the maker being the owner of this new contract
     //
+    // Parameters:
+    //   asset        is the ERC20 asset address
+    //   buyPrice     is the buy price in ethers per `units` of asset tokens
+    //   sellPrice    is the sell price in ethers per `units` of asset tokens
+    //   units        is the number of units of asset tokens
+    //   buysTokens   is the TokenTrader contract buying tokens?
+    //   sellsTokens  is the TokenTrader contract selling tokens?
+    //
+    // The TradeListing() event is logged with the following parameters
+    //   ownerAddress        is the Maker's address
+    //   tokenTraderAddress  is the address of the newly created TokenTrader contract
+    //   asset               is the ERC20 asset address
+    //   buyPrice            is the buy price in ethers per `units` of asset tokens
+    //   sellPrice           is the sell price in ethers per `units` of asset tokens
+    //   unit                is the number of units of asset tokens
+    //   buysTokens          is the TokenTrader contract buying tokens?
+    //   sellsTokens         is the TokenTrader contract selling tokens?
     //
     function createTradeContract(
-        address _asset,
-        uint256 _buyPrice,
-        uint256 _sellPrice,
-        uint256 _units,
-        bool    _buysTokens,
-        bool    _sellsTokens
+        address asset,
+        uint256 buyPrice,
+        uint256 sellPrice,
+        uint256 units,
+        bool    buysTokens,
+        bool    sellsTokens
     ) returns (address trader) {
-        if (_buyPrice > _sellPrice) throw; // must make profit on spread
-        if (_units == 0) throw;            // can't sell zero units
+        // Cannot set negative price
+        if (buyPrice < 0 || sellPrice < 0) throw;
+        // Must make profit on spread
+        if (buyPrice > sellPrice) throw;
+        // Cannot buy or sell zero or negative units
+        if (units <= 0) throw;
         trader = new TokenTrader(
-            _asset,
-            _buyPrice,
-            _sellPrice,
-            _units,
-            _buysTokens,
-            _sellsTokens);
-        _verify[trader] = true; // record that this factory created the trader
-        TokenTrader(trader).transferOwnership(msg.sender); // set the owner to whoever called the function
-        TradeListing(msg.sender, trader);
+            asset,
+            buyPrice,
+            sellPrice,
+            units,
+            buysTokens,
+            sellsTokens);
+        // Record that this factory created the trader
+        _verify[trader] = true;
+        // Set the owner to whoever called the function
+        TokenTrader(trader).transferOwnership(msg.sender);
+        TradeListing(msg.sender, trader, asset, buyPrice, sellPrice, units, buysTokens, sellsTokens);
     }
 
-    // Owner can withdraw any ERC20 asset tokens from this contract
+    // Factory owner can withdraw any ERC20 asset tokens from this contract
     //
     // This method is included in the case where this contract receives
     // the wrong tokens
@@ -334,6 +390,7 @@ contract TokenTraderFactory is Owned {
     // parameter:
     //   tokenAddress  is the address of the tokens withdrawn by the maker
     //   tokens        is the number of tokens withdrawn by the maker
+    //
     function ownerWithdrawERC20Token(address tokenAddress, uint256 tokens) onlyOwner returns (bool ok) {
         OwnerWithdrewERC20Token(tokenAddress, tokens);
         return ERC20(tokenAddress).transfer(owner, tokens);
