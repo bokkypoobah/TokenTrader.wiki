@@ -64,7 +64,7 @@ Following is the TokenSeller ABI deployed to [0x74c2a14172cf17e8e9afcb32bb1517c4
 
 ## Source Code
 
-Following is the source code for TokenSellerFactory and TokenSeller deployed to [0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43](https://etherscan.io/address/0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43#code):
+Following is the source code for TokenSellerFactory and TokenSeller deployed to [0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43](https://etherscan.io/address/0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43#code). The source code file for this version is available at [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/8d09323695fea1f7bd0e571edc0b6aa8d59ad601/contracts/TokenSellerFactory.sol):
 
 ```javascript
 pragma solidity ^0.4.4;
