@@ -66,7 +66,7 @@ Following is the TokenTrader ABI deployed to [0x5a4fc44325aa235b81ad60c60444f515
 
 ## Source Code
 
-Following is the source code deployed to [0x5a4fc44325aa235b81ad60c60444f515fd418436](https://etherscan.io/address/0x5a4fc44325aa235b81ad60c60444f515fd418436#code):
+Following is the source code for TokenTraderFactory and TokenTrader deployed to [0x5a4fc44325aa235b81ad60c60444f515fd418436](https://etherscan.io/address/0x5a4fc44325aa235b81ad60c60444f515fd418436#code):
 
 ```javascript
 pragma solidity ^0.4.4;
