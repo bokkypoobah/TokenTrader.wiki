@@ -12,6 +12,8 @@ The user that executes a trade against a smart contract is called the market **T
 
 * [Maker - How to list your contract](#maker---how-to-list-your-contract)
 * [Taker - How to execute a trade against a listed contract](#taker---how-to-execute-a-trade-against-a-listed-contract)
+* [TokenTraderFactory Application Binary Interface](tokentraderfactory-application-binary-interface)
+* [TokenTrader Application Binary Interface](tokentrader-application-binary-interface)
 * [Source Code](#source-code)
 
 <br />
@@ -37,6 +39,22 @@ TokenTrader has the following methods:
 
 ## `verify(...)`
 `verify(address tradeContract)`
+
+<br />
+
+---
+
+## TokenTraderFactory Application Binary Interface 
+
+> [{"constant":false,"inputs":[{"name":"asset","type":"address"},{"name":"buyPrice","type":"uint256"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"buysTokens","type":"bool"},{"name":"sellsTokens","type":"bool"}],"name":"createTradeContract","outputs":[{"name":"trader","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"tokenAddress","type":"address"},{"name":"tokens","type":"uint256"}],"name":"ownerWithdrawERC20Token","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"tradeContract","type":"address"}],"name":"verify","outputs":[{"name":"valid","type":"bool"},{"name":"owner","type":"address"},{"name":"asset","type":"address"},{"name":"buyPrice","type":"uint256"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"buysTokens","type":"bool"},{"name":"sellsTokens","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newOwner","type":"address"}],"name":"transferOwnership","outputs":[],"payable":false,"type":"function"},{"payable":false,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":false,"name":"ownerAddress","type":"address"},{"indexed":false,"name":"tokenTraderAddress","type":"address"},{"indexed":false,"name":"asset","type":"address"},{"indexed":false,"name":"buyPrice","type":"uint256"},{"indexed":false,"name":"sellPrice","type":"uint256"},{"indexed":false,"name":"units","type":"uint256"},{"indexed":false,"name":"buysTokens","type":"bool"},{"indexed":false,"name":"sellsTokens","type":"bool"}],"name":"TradeListing","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"tokenAddress","type":"address"},{"indexed":false,"name":"tokens","type":"uint256"}],"name":"OwnerWithdrewERC20Token","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"}],"name":"OwnershipTransferred","type":"event"}]
+
+<br />
+
+---
+
+## TokenTrader Application Binary Interface
+
+> [{"constant":false,"inputs":[{"name":"ethers","type":"uint256"}],"name":"makerWithdrawEther","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"asset","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"sellPrice","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"sellsTokens","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"buyPrice","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"makerDepositEther","outputs":[],"payable":true,"type":"function"},{"constant":true,"inputs":[],"name":"units","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_buysTokens","type":"bool"},{"name":"_sellsTokens","type":"bool"}],"name":"activate","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"buysTokens","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"tokenAddress","type":"address"},{"name":"tokens","type":"uint256"}],"name":"makerWithdrawERC20Token","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"takerBuyAsset","outputs":[],"payable":true,"type":"function"},{"constant":false,"inputs":[{"name":"tokens","type":"uint256"}],"name":"makerWithdrawAsset","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"tokens","type":"uint256"}],"name":"takerSellAsset","outputs":[],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newOwner","type":"address"}],"name":"transferOwnership","outputs":[],"payable":false,"type":"function"},{"inputs":[{"name":"_asset","type":"address"},{"name":"_buyPrice","type":"uint256"},{"name":"_sellPrice","type":"uint256"},{"name":"_units","type":"uint256"},{"name":"_buysTokens","type":"bool"},{"name":"_sellsTokens","type":"bool"}],"type":"constructor","payable":true},{"payable":true,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":false,"name":"buys","type":"bool"},{"indexed":false,"name":"sells","type":"bool"}],"name":"ActivatedEvent","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"amount","type":"uint256"}],"name":"MakerDepositedEther","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"tokens","type":"uint256"}],"name":"MakerWithdrewAsset","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"tokenAddress","type":"address"},{"indexed":false,"name":"tokens","type":"uint256"}],"name":"MakerWithdrewERC20Token","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"ethers","type":"uint256"}],"name":"MakerWithdrewEther","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"buyer","type":"address"},{"indexed":false,"name":"ethersSent","type":"uint256"},{"indexed":false,"name":"ethersReturned","type":"uint256"},{"indexed":false,"name":"tokensBought","type":"uint256"}],"name":"TakerBoughtAsset","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"seller","type":"address"},{"indexed":false,"name":"tokensToSell","type":"uint256"},{"indexed":false,"name":"tokensSold","type":"uint256"},{"indexed":false,"name":"ethers","type":"uint256"}],"name":"TakerSoldAsset","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"}],"name":"OwnershipTransferred","type":"event"}]
 
 <br />
 
@@ -246,7 +264,8 @@ contract TokenTrader is Owned {
             }
             TakerBoughtAsset(msg.sender, msg.value, change, order * units);
         }
-        else if (!msg.sender.send(msg.value)) throw;  // return user funds if the contract is not selling
+        // Return user funds if the contract is not selling
+        else if (!msg.sender.send(msg.value)) throw;
     }
 
     // Taker sells asset tokens for ethers by:
@@ -266,13 +285,16 @@ contract TokenTrader is Owned {
     //
     function takerSellAsset(uint256 tokens) {
         if (buysTokens || msg.sender == owner) {
-            uint256 can_buy = this.balance / buyPrice;  // token lots contract can buy
-            uint256 order = tokens / units;             // token lots available
-            if (order > can_buy) order = can_buy;       // adjust order for funds
+            // Maximum number of token the contract can buy
+            uint256 can_buy = this.balance / buyPrice;
+            // Token lots available
+            uint256 order = tokens / units;
+            // Adjust order for funds available
+            if (order > can_buy) order = can_buy;
             if (order > 0) {
-                // extract user tokens
+                // Extract user tokens
                 if(!ERC20(asset).transferFrom(msg.sender, address(this), order * units)) throw;
-                // pay user
+                // Pay user
                 if(!msg.sender.send(order * buyPrice)) throw;
             }
             TakerSoldAsset(msg.sender, tokens, order * units, order * buyPrice);
@@ -342,6 +364,17 @@ contract TokenTraderFactory is Owned {
     //   units        is the number of units of asset tokens
     //   buysTokens   is the TokenTrader contract buying tokens?
     //   sellsTokens  is the TokenTrader contract selling tokens?
+    //
+    // For example, listing a TokenTrader contract on the REP Augur token where
+    // the contract will buy REP tokens at a rate of 39000/100000 = 0.39 ETH
+    // per REP token and sell REP tokens at a rate of 41000/100000 = 0.41 ETH
+    // per REP token:
+    //   asset        0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5
+    //   buyPrice     39000
+    //   sellPrice    41000
+    //   units        100000
+    //   buysTokens   true
+    //   sellsTokens  true
     //
     // The TradeListing() event is logged with the following parameters
     //   ownerAddress        is the Maker's address
