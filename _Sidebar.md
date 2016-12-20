@@ -1,11 +1,13 @@
-## [Home](https://github.com/bokkypoobah/TokenTrader/wiki)
-## [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader)
+### [Home](https://github.com/bokkypoobah/TokenTrader/wiki)
+### [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader)
 * [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader#maker---how-to-list-your-contract)
 * [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader#taker---how-to-execute-a-trade-against-a-listed-contract)
-## [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller)
+
+### [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller)
 * [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller#maker---how-to-list-your-contract)
 * [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller#taker---how-to-execute-a-trade-against-a-listed-contract)
-## [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens)
+
+### [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens)
 * [1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood)
 * [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO)
 * [DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO)
@@ -17,6 +19,7 @@
 * [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton)
 * [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur)
 * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
-## [Contract Verification](https://github.com/bokkypoobah/TokenTrader/wiki/Contract-Verification)
-## Testing Results
+
+### [Contract Verification](https://github.com/bokkypoobah/TokenTrader/wiki/Contract-Verification)
+### Testing Results
 * [Dec 19 2016 15:51](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Dec-19-2016-15:51)
