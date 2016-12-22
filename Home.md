@@ -122,4 +122,8 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 
 ## Testnet Deployment
 
-Deployed [ERC20Token](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20161219_1551/ERC20Token.sol) from account [0xa34b7cba6e3cefe2ebde6f1968c7cc4a7336b702](https://testnet.etherscan.io/address/0xa34b7cba6e3cefe2ebde6f1968c7cc4a7336b702).
+Deployed [ERC20Token.sol](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20161219_1551/ERC20Token.sol) from account [0xa34b7cba6e3cefe2ebde6f1968c7cc4a7336b702](https://testnet.etherscan.io/address/0xa34b7cba6e3cefe2ebde6f1968c7cc4a7336b702) to address [0x04afa8d058beffce172843827ac0106408b7c3bf](https://testnet.etherscan.io/address/0x04afa8d058beffce172843827ac0106408b7c3bf).
+
+Deployed [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20161219_1551/TokenTraderFactory.sol) to address [0x0495634a8f22a6f321ab39ef05060a075542287e](https://testnet.etherscan.io/address/0x0495634a8f22a6f321ab39ef05060a075542287e).
+
+Deployed [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20161219_1551/TokenSellerFactory.sol) to address [0x0afacbd203b89acbae9271a71a06530bea68646c](https://testnet.etherscan.io/address/0x0afacbd203b89acbae9271a71a06530bea68646c).
