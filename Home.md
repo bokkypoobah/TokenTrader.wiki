@@ -115,3 +115,11 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 </tr>
 </tbody>
 </table>
+
+<br />
+
+---
+
+## Testnet Deployment
+
+Deployed [ERC20Token](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20161219_1551/ERC20Token.sol) from account [0xa34b7cba6e3cefe2ebde6f1968c7cc4a7336b702](https://testnet.etherscan.io/address/0xa34b7cba6e3cefe2ebde6f1968c7cc4a7336b702).
