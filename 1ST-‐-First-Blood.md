@@ -16,6 +16,7 @@
 * Address: [`0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7`](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7)
 * Decimal places: `18`
 * Total supply: `85,558,363.5601357937425`
+* Note: Transfers of 1ST tokens are frozen until ~ Dec 25 2016. 
 
 <br />
 
