@@ -3,7 +3,7 @@
 The TokenTrader and TokenSeller decentralised trustless exchange contract allows:
 
 * Market **Makers** to list an Ethereum smart contract to buy and/or sell ERC20-compliant digital assets for ethers
-* Market **Takers** can execute a transaction against the contract to buy or sell the digital assets for ethers.
+* Market **Takers** can execute an transaction against the Maker's contract to buy or sell the digital assets in exchange for in one atomic transaction.
 
 There are two types of these contracts:
 
@@ -11,6 +11,15 @@ There are two types of these contracts:
 * [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller) - Market **Maker** can **only sell** digital asset for ethers.
 
 You can find a list of compatible ERC20-compliant digital assets in [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens).
+
+<br />
+
+---
+### History 
+Date | Ethereum Contract / Tx | Notes
+---- | ---------------------- | -----
+Oct 07 2016 | [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) | Original REP TokenTraderFactory by JonnyLatte
+
 
 <br />
 
