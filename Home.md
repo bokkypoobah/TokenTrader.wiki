@@ -34,16 +34,7 @@ The methods, variables and events have been renamed to clarify the uses by the M
 
 This version should not be used as it has been superseded with a newer version (see below).
 
-**Dec 22 2016** I have deployed a test ERC20 token and TokenTraderFactory and TokenSellerFactory to Testnet at [0x04afa8d058beffce172843827ac0106408b7c3bf](https://testnet.etherscan.io/address/0x04afa8d058beffce172843827ac0106408b7c3bf#code), [0x0495634a8f22a6f321ab39ef05060a075542287e](https://testnet.etherscan.io/address/0x0495634a8f22a6f321ab39ef05060a075542287e#code) and [0x0afacbd203b89acbae9271a71a06530bea68646c](https://testnet.etherscan.io/address/0x0afacbd203b89acbae9271a71a06530bea68646c#code) respectively. 
-
-The TokenTraderFactory and TokenSellerFactory contracts are the same as the ones deployed to Mainnet on Dec 19 2016 (see above).
-
-This version should not be used as it has been superseded with a newer version (see below).
-
-<br />
-
----
-### TokenTrader and TokenSeller Methods - New vs Old 
+Here are the methods renamed in the TokenTrader and TokenSeller contracts:
 
 <table>
 <thead>
@@ -110,10 +101,7 @@ This version should not be used as it has been superseded with a newer version (
 </tbody>
 </table>
 
-<br />
-
----
-### TokenTraderFactory and TokenSellerFactory Methods - New vs Old 
+And here are the methods renamed in the TokenTraderFactory and TokenSellerFactory contracts:
 
 <table>
 <thead>
@@ -145,6 +133,17 @@ This version should not be used as it has been superseded with a newer version (
 </table>
 
 <br />
+
+**Dec 22 2016** I have deployed a test ERC20 token and TokenTraderFactory and TokenSellerFactory to Testnet at [0x04afa8d058beffce172843827ac0106408b7c3bf](https://testnet.etherscan.io/address/0x04afa8d058beffce172843827ac0106408b7c3bf#code), [0x0495634a8f22a6f321ab39ef05060a075542287e](https://testnet.etherscan.io/address/0x0495634a8f22a6f321ab39ef05060a075542287e#code) and [0x0afacbd203b89acbae9271a71a06530bea68646c](https://testnet.etherscan.io/address/0x0afacbd203b89acbae9271a71a06530bea68646c#code) respectively. 
+
+The TokenTraderFactory and TokenSellerFactory contracts are the same as the ones deployed to Mainnet on Dec 19 2016 (see above).
+
+This version should not be used as it has been superseded with a newer version (see below).
+
+<br />
+
+---
+
 
 ---
 
