@@ -18,17 +18,27 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 ### History 
 
 #### Oct 07 2016
-The original REP TokenTraderFactory was deployed to [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) by [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte). [Here](https://github.com/bokkypoobah/TokenTrader/blob/b94177d99cf4f3caaa89d172d033c6632a00aae3/contracts/TokenTraderFactory.sol) is a copy of the source code. **Note** there is a [bug in this contract](https://www.reddit.com/r/reptrader/comments/5i3wrt/tokentrader_error_found_in_sell_logic_unsafe_to/) and it **should not be used**.
+The original REP TokenTraderFactory was deployed to [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) by [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte). [Here](https://github.com/bokkypoobah/TokenTrader/blob/b94177d99cf4f3caaa89d172d033c6632a00aae3/contracts/TokenTraderFactory.sol) is a copy of the source code. 
+
+**Note there is a [bug in this contract](https://www.reddit.com/r/reptrader/comments/5i3wrt/tokentrader_error_found_in_sell_logic_unsafe_to/) that could lead to a loss in ethers and it should not be used**.
 
 #### Nov 12 2016
-[/u/Cintix](https://www.reddit.com/user/cintix) deployed a SellOnly TokenTraderFactory to [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code) for the Golem Network Token (GNT). The difference in the contract from the original REP TokenTraderFactory is that the `sell(...)` method has been removed as the partial ERC20 GNT does not support the selling of these tokens. [Here](https://github.com/bokkypoobah/TokenTrader/blob/3d5b4d69ad1be5816fd39b74bd0a40e7c31a2de0/contracts/TokenSellerFactory) is a copy of the source code (which I have renamed as TokenSellerFactory.sol).
+[/u/Cintix](https://www.reddit.com/user/cintix) deployed a SellOnly TokenTraderFactory to [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code) for the Golem Network Token (GNT). The difference in this contract from the original REP TokenTraderFactory is that the `sell(...)` method has been removed as the partial ERC20 GNT does not support the selling of these tokens. [Here](https://github.com/bokkypoobah/TokenTrader/blob/3d5b4d69ad1be5816fd39b74bd0a40e7c31a2de0/contracts/TokenSellerFactory) is a copy of the source code (which I have renamed as TokenSellerFactory.sol).
 
 The bug from the original REP TokenTraderFactory does not exist in this contract. There are however some logic errors in this contract that prevent the `UpdateEvent()` from being logged correctly.
 
 #### Dec 19 2016
-I have deployed a new TokenTraderFactory and TokenSellerFactory to Mainnet at the addresses [0x5a4fc44325aa235b81ad60c60444f515fd418436](https://etherscan.io/address/0x5a4fc44325aa235b81ad60c60444f515fd418436#code) and [0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43](https://etherscan.io/address/0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43#code) respectively. The source code for this version is at [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/8d09323695fea1f7bd0e571edc0b6aa8d59ad601/contracts/TokenTraderFactory.sol) and [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/8d09323695fea1f7bd0e571edc0b6aa8d59ad601/contracts/TokenSellerFactory.sol) respectively. This version should not be used as it has been superseded with a newer version (see below).
+I have deployed a new TokenTraderFactory and TokenSellerFactory to Mainnet at the addresses [0x5a4fc44325aa235b81ad60c60444f515fd418436](https://etherscan.io/address/0x5a4fc44325aa235b81ad60c60444f515fd418436#code) and [0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43](https://etherscan.io/address/0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43#code) respectively. The source code for this version is at [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/8d09323695fea1f7bd0e571edc0b6aa8d59ad601/contracts/TokenTraderFactory.sol) and [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/8d09323695fea1f7bd0e571edc0b6aa8d59ad601/contracts/TokenSellerFactory.sol) respectively. 
 
-**Dec 22 2016** I have deployed a test ERC20 token and the Dec 19 2016 Mainnet TokenTraderFactory and TokenSellerFactory to Testnet at [0x04afa8d058beffce172843827ac0106408b7c3bf](https://testnet.etherscan.io/address/0x04afa8d058beffce172843827ac0106408b7c3bf#code), [0x0495634a8f22a6f321ab39ef05060a075542287e](https://testnet.etherscan.io/address/0x0495634a8f22a6f321ab39ef05060a075542287e#code) and [0x0afacbd203b89acbae9271a71a06530bea68646c](https://testnet.etherscan.io/address/0x0afacbd203b89acbae9271a71a06530bea68646c#code) respectively.  This version should not be used as it has been superseded with a newer version (see below).
+The methods, variables and events have been renamed to clarify the uses by the Market Maker and the Market Taker. The bug from the original REP TokenTraderFactory (see Oct 07 2016 above) has been fixed. The events are now logged correctly.
+
+This version should not be used as it has been superseded with a newer version (see below).
+
+**Dec 22 2016** I have deployed a test ERC20 token and TokenTraderFactory and TokenSellerFactory to Testnet at [0x04afa8d058beffce172843827ac0106408b7c3bf](https://testnet.etherscan.io/address/0x04afa8d058beffce172843827ac0106408b7c3bf#code), [0x0495634a8f22a6f321ab39ef05060a075542287e](https://testnet.etherscan.io/address/0x0495634a8f22a6f321ab39ef05060a075542287e#code) and [0x0afacbd203b89acbae9271a71a06530bea68646c](https://testnet.etherscan.io/address/0x0afacbd203b89acbae9271a71a06530bea68646c#code) respectively. 
+
+The TokenTraderFactory and TokenSellerFactory contracts are the same as the ones deployed to Mainnet on Dec 19 2016 (see above).
+
+This version should not be used as it has been superseded with a newer version (see below).
 
 <br />
 
