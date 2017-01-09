@@ -1,3 +1,5 @@
+**Do not use this HKG contract as there is a [significant bug](https://www.reddit.com/r/ethereum/comments/5lzw0e/psa_hackergolds_hkg_token_has_a_bug_and_will_need/) in this contract**
+
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
