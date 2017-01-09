@@ -16,10 +16,10 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 
 ---
 ### History 
-Date | Notes
----- | -----
-Oct 07 2016 | Original REP TokenTraderFactory deployed to [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) by JonnyLatte. [Here](https://github.com/bokkypoobah/TokenTrader/blob/b94177d99cf4f3caaa89d172d033c6632a00aae3/contracts/TokenTraderFactory.sol) is a copy of the source code. **Note** there is an [error in this contract](https://www.reddit.com/r/reptrader/comments/5i3wrt/tokentrader_error_found_in_sell_logic_unsafe_to/) and it should not be used.
 
+**Oct 07 2016** Original REP TokenTraderFactory deployed to [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) by [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte). [Here](https://github.com/bokkypoobah/TokenTrader/blob/b94177d99cf4f3caaa89d172d033c6632a00aae3/contracts/TokenTraderFactory.sol) is a copy of the source code. **Note** there is an [error in this contract](https://www.reddit.com/r/reptrader/comments/5i3wrt/tokentrader_error_found_in_sell_logic_unsafe_to/) and it should not be used.
+
+**Nov 12 2016** [/u/Cintix](https://www.reddit.com/user/cintix) deployed a SellOnly TokenTraderFactory for the Golem Network Token (GNT) that are partially ERC20 compliant.
 
 <br />
 
