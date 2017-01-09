@@ -17,9 +17,11 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 ---
 ### History 
 
-**Oct 07 2016** Original REP TokenTraderFactory deployed to [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) by [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte). [Here](https://github.com/bokkypoobah/TokenTrader/blob/b94177d99cf4f3caaa89d172d033c6632a00aae3/contracts/TokenTraderFactory.sol) is a copy of the source code. **Note** there is an [error in this contract](https://www.reddit.com/r/reptrader/comments/5i3wrt/tokentrader_error_found_in_sell_logic_unsafe_to/) and it should not be used.
+**Oct 07 2016** Original REP TokenTraderFactory deployed to [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) by [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte). [Here](https://github.com/bokkypoobah/TokenTrader/blob/b94177d99cf4f3caaa89d172d033c6632a00aae3/contracts/TokenTraderFactory.sol) is a copy of the source code. **Note** there is a [bug in this contract](https://www.reddit.com/r/reptrader/comments/5i3wrt/tokentrader_error_found_in_sell_logic_unsafe_to/) and it should not be used.
 
-**Nov 12 2016** [/u/Cintix](https://www.reddit.com/user/cintix) deployed a SellOnly TokenTraderFactory for the Golem Network Token (GNT) that are partially ERC20 compliant.
+**Nov 12 2016** [/u/Cintix](https://www.reddit.com/user/cintix) deployed a SellOnly TokenTraderFactory to [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code) for the Golem Network Token (GNT). The difference in the contract from the original REP TokenTraderFactory is that the `sell(...)` method has been removed as the partial ERC20 GNT does not support the selling of these tokens. [Here](https://github.com/bokkypoobah/TokenTrader/blob/3d5b4d69ad1be5816fd39b74bd0a40e7c31a2de0/contracts/TokenSellerFactory) is a copy of the source code (which I have renamed as TokenSellerFactory.sol).
+
+The bug from the original REP TokenTraderFactory does not exist in this contract, but there are some bugs in this contract that prevent the events from being generated correctly.
 
 <br />
 
