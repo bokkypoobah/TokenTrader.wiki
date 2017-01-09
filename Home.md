@@ -18,7 +18,7 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 ### History 
 Date | Ethereum Contract / Tx | Notes
 ---- | ---------------------- | -----
-Oct 07 2016 | [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) | Original REP TokenTraderFactory by JonnyLatte
+Oct 07 2016 | [0x3398080b81a1cff1429af347ce2b17fc28de3937](https://etherscan.io/address/0x3398080b81a1cff1429af347ce2b17fc28de3937#code) | Original REP TokenTraderFactory by JonnyLatte. [Here](https://github.com/bokkypoobah/TokenTrader/blob/b94177d99cf4f3caaa89d172d033c6632a00aae3/contracts/TokenTraderFactory.sol) is a copy of the source code.
 
 
 <br />
