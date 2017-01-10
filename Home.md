@@ -159,3 +159,17 @@ Deployed the following to Mainnet:
 
 * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1a0f97355f0eae9dd43aa448e5c7029319efd2c3/contracts/TokenTraderFactory.sol) to [0x21139f0a1afc136989de119d75534e1eeae4f9ef](https://etherscan.io/address/0x21139f0a1afc136989de119d75534e1eeae4f9ef#code).
 * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/e3d7ae9a656cc818c325774973211fbbea9645fd/contracts/TokenSellerFactory.sol) to [0x39239803c79940d7c2dca4259dfacbe763835d6b](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code).
+
+## Actions Outstanding
+
+* Security Testing 
+* Document usage of the contracts on the Wiki
+* Announce the bounty program
+* Rewrite https://cryptoderivatives.market to use the new contracts.
+* Rewrite https://github.com/bokkypoobah/FindGNTTokenTrader to list the new contracts.
+
+<br />
+
+---
+
+Enjoy. (c) JonnyLatte, Cintix & BokkyPooBah 2017. The MIT licence.
