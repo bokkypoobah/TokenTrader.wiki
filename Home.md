@@ -12,6 +12,8 @@ There are two types of these contracts:
 
 You can find a list of compatible ERC20-compliant digital assets in [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens).
 
+The deployment addresses of the latest TokenTraderfactory and TokenSellerFactory contracts can be found at the end of the [History](https://github.com/bokkypoobah/TokenTrader/wiki#history) section below.
+
 <br />
 
 ---
