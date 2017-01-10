@@ -148,3 +148,4 @@ The [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1a0
 * Renamed the `tokens` parameter of `takerSellAsset(...)` to `etherValueOfTokensToSell` as suggested by JonnyLatte, as this parameter represents the value of the asset tokens in ethers rather than the number of tokens.
 * Changed a few `>` to `>=` and `<` to `<=` for the conditional checks.
 * Here are the diffs in [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/commit/1a0f97355f0eae9dd43aa448e5c7029319efd2c3#diff-62705d62126c8ae1c5b633bc73ea229c) and [TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/commit/c982acdb29d5f217c0f0f9b7a25620468e2cc751#diff-60d7dd3d56c6a64291595e3b50c709e5).
+
