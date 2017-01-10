@@ -14,6 +14,8 @@ You can find a list of compatible ERC20-compliant digital assets in [ERC20 Token
 
 <br />
 
+---
+
 **Table of contents**
 
 * [History](https://github.com/bokkypoobah/TokenTrader/wiki#history)
