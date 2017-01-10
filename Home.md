@@ -164,7 +164,7 @@ Deployed the following to Mainnet:
 
 * Security Testing 
 * Document usage of the contracts on the Wiki
-* Announce the bounty program
+* Announce the bounty program (I'll personally offer a bug bounty (not a very large amount as I don't have too much spare funds), but you will get ALL the kudos!).
 * Rewrite https://cryptoderivatives.market to use the new contracts.
 * Rewrite https://github.com/bokkypoobah/FindGNTTokenTrader to list the new contracts.
 
