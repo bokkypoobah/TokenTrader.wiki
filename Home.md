@@ -149,3 +149,13 @@ The [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1a0
 * Changed a few `>` to `>=` and `<` to `<=` for the conditional checks.
 * Here are the diffs in [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/commit/1a0f97355f0eae9dd43aa448e5c7029319efd2c3#diff-62705d62126c8ae1c5b633bc73ea229c) and [TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/commit/c982acdb29d5f217c0f0f9b7a25620468e2cc751#diff-60d7dd3d56c6a64291595e3b50c709e5).
 
+Deployed the following to Testnet:
+
+* [TestERC20Token.sol](https://github.com/bokkypoobah/TokenTrader/blob/f3e861ceaa0b9b98ba6003317ba3ef11c0d0e451/contracts/TestERC20Token.sol) to [0x8d569cc1632da880b5fce4766c499e68a50eff0f](https://testnet.etherscan.io/address/0x8d569cc1632da880b5fce4766c499e68a50eff0f#code).
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1a0f97355f0eae9dd43aa448e5c7029319efd2c3/contracts/TokenTraderFactory.sol) to [0x8960e7fa06538bd96eb3138d4e043a911dcb07d1](https://testnet.etherscan.io/address/0x8960e7fa06538bd96eb3138d4e043a911dcb07d1#code).
+* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/c982acdb29d5f217c0f0f9b7a25620468e2cc751/contracts/TokenSellerFactory.sol) to [0xb11638f30653533fe91658a59c06c6ad5d0be593](https://testnet.etherscan.io/address/0xb11638f30653533fe91658a59c06c6ad5d0be593#code).
+
+Deployed the following to Mainnet:
+
+*
+*
