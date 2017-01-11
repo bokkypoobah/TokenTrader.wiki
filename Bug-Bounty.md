@@ -11,5 +11,5 @@ The maximum amount paid under this bounty is **50 ethers** for bugs resulting in
 
 ## BokkyPooBah Hall of Fame
 
-* <Claim this spot>
+1. {{Your Name Here}}
 
