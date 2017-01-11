@@ -4,7 +4,7 @@ A bug bounty is on offer for bugs in the following smart contracts:
 * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/e3d7ae9a656cc818c325774973211fbbea9645fd/contracts/TokenSellerFactory.sol) that has been deployed to [Testnet](https://testnet.etherscan.io/address/0xb11638f30653533fe91658a59c06c6ad5d0be593#code) and [Mainnet](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code).
 
 ## The Bug Bounty
-The maximum amount paid under this bounty is **50 ethers** for bugs resulting in the loss of ethers or tokens. 
+The maximum amount paid under this bounty is **50 ethers** for bugs resulting in the loss of ethers or tokens. In addition to the bounty reward, you will be entered into The BokkyPooBah Hall of Fame.
 
 This amount will be supplemented by any donations to the [https://cryptoderivatives.market/](https://cryptoderivatives.market/) donation address [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) during the months of January and February 2017.
 
@@ -22,7 +22,7 @@ If you want to support this bug bounty (and [https://cryptoderivatives.market/](
 
 ---
 
-## BokkyPooBah Hall of Fame
+## The BokkyPooBah Hall of Fame
 
 1. {{Your Name Here?}}
 
