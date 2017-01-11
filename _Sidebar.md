@@ -25,3 +25,4 @@
 ### [Contract Verification](https://github.com/bokkypoobah/TokenTrader/wiki/Contract-Verification)
 ### Testing Results
 * [Dec 19 2016 15:51](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Dec-19-2016-15:51)
+* [Jan 12 2017 02:00](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Jan-12-2017-02:00)
