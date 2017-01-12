@@ -15,8 +15,8 @@
 
 * Symbol: `HKG`
 * Name: `Hacker Gold`
-* Address: <strike>Old and buggy - [`0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8`](https://etherscan.io/address/0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8)</strike>
-* Address: Bug fixed - [`0x14f37b574242d366558db61f3335289a5035c506`](https://etherscan.io/address/0x14f37b574242d366558db61f3335289a5035c506#code)
+* Address (Old and buggy): <strike>[`0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8`](https://etherscan.io/address/0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8)</strike>
+* Address (New bug fixed): [`0x14f37b574242d366558db61f3335289a5035c506`](https://etherscan.io/address/0x14f37b574242d366558db61f3335289a5035c506#code)
 * Decimal places: `3`
 * Total supply: <strike>`15,755,406.479` and increasing as the crowdfunding process is still in progress.</strike> 16,110,893.000
 
