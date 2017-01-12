@@ -44,9 +44,11 @@ TokenSellerFactory has the following methods:
 
 ## TokenSellerFactory Application Binary Interface
 
-Following is the TokenSellerFactory ABI deployed to [0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43](https://etherscan.io/address/0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43#code):
+Following is the **TokenSellerFactory** ABI for:
+* Testnet - [0xb11638f30653533fe91658a59c06c6ad5d0be593](https://testnet.etherscan.io/address/0xb11638f30653533fe91658a59c06c6ad5d0be593#code)
+* Mainnet - [0x39239803c79940d7c2dca4259dfacbe763835d6b](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code)
 
-> [{"constant":false,"inputs":[{"name":"tokenAddress","type":"address"},{"name":"tokens","type":"uint256"}],"name":"ownerWithdrawERC20Token","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"tradeContract","type":"address"}],"name":"verify","outputs":[{"name":"valid","type":"bool"},{"name":"owner","type":"address"},{"name":"asset","type":"address"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"sellsTokens","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"asset","type":"address"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"sellsTokens","type":"bool"}],"name":"createSaleContract","outputs":[{"name":"seller","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newOwner","type":"address"}],"name":"transferOwnership","outputs":[],"payable":false,"type":"function"},{"payable":false,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":false,"name":"ownerAddress","type":"address"},{"indexed":false,"name":"tokenSellerAddress","type":"address"},{"indexed":false,"name":"asset","type":"address"},{"indexed":false,"name":"sellPrice","type":"uint256"},{"indexed":false,"name":"units","type":"uint256"},{"indexed":false,"name":"sellsTokens","type":"bool"}],"name":"TradeListing","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"tokenAddress","type":"address"},{"indexed":false,"name":"tokens","type":"uint256"}],"name":"OwnerWithdrewERC20Token","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"}],"name":"OwnershipTransferred","type":"event"}]
+> [{"constant":false,"inputs":[{"name":"tokenAddress","type":"address"},{"name":"tokens","type":"uint256"}],"name":"ownerWithdrawERC20Token","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"tradeContract","type":"address"}],"name":"verify","outputs":[{"name":"valid","type":"bool"},{"name":"owner","type":"address"},{"name":"asset","type":"address"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"sellsTokens","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"asset","type":"address"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"sellsTokens","type":"bool"}],"name":"createSaleContract","outputs":[{"name":"seller","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newOwner","type":"address"}],"name":"transferOwnership","outputs":[],"payable":false,"type":"function"},{"payable":false,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":true,"name":"ownerAddress","type":"address"},{"indexed":true,"name":"tokenSellerAddress","type":"address"},{"indexed":true,"name":"asset","type":"address"},{"indexed":false,"name":"sellPrice","type":"uint256"},{"indexed":false,"name":"units","type":"uint256"},{"indexed":false,"name":"sellsTokens","type":"bool"}],"name":"TradeListing","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"tokenAddress","type":"address"},{"indexed":false,"name":"tokens","type":"uint256"}],"name":"OwnerWithdrewERC20Token","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"}],"name":"OwnershipTransferred","type":"event"}]
 
 <br />
 
@@ -54,7 +56,9 @@ Following is the TokenSellerFactory ABI deployed to [0x74c2a14172cf17e8e9afcb32b
 
 ## TokenSeller Application Binary Interface
 
-Following is the TokenSeller ABI deployed to [0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43](https://etherscan.io/address/0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43#code):
+Following is the **TokenSeller** ABI for:
+* Testnet - [0xb11638f30653533fe91658a59c06c6ad5d0be593](https://testnet.etherscan.io/address/0xb11638f30653533fe91658a59c06c6ad5d0be593#code)
+* Mainnet - [0x39239803c79940d7c2dca4259dfacbe763835d6b](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code)
 
 > [{"constant":false,"inputs":[{"name":"ethers","type":"uint256"}],"name":"makerWithdrawEther","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"asset","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"sellPrice","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"sellsTokens","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"units","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"tokenAddress","type":"address"},{"name":"tokens","type":"uint256"}],"name":"makerWithdrawERC20Token","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"takerBuyAsset","outputs":[],"payable":true,"type":"function"},{"constant":false,"inputs":[{"name":"tokens","type":"uint256"}],"name":"makerWithdrawAsset","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_sellsTokens","type":"bool"}],"name":"activate","outputs":[],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newOwner","type":"address"}],"name":"transferOwnership","outputs":[],"payable":false,"type":"function"},{"inputs":[{"name":"_asset","type":"address"},{"name":"_sellPrice","type":"uint256"},{"name":"_units","type":"uint256"},{"name":"_sellsTokens","type":"bool"}],"type":"constructor","payable":true},{"payable":true,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":false,"name":"sells","type":"bool"}],"name":"ActivatedEvent","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"tokens","type":"uint256"}],"name":"MakerWithdrewAsset","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"tokenAddress","type":"address"},{"indexed":false,"name":"tokens","type":"uint256"}],"name":"MakerWithdrewERC20Token","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"ethers","type":"uint256"}],"name":"MakerWithdrewEther","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"buyer","type":"address"},{"indexed":false,"name":"ethersSent","type":"uint256"},{"indexed":false,"name":"ethersReturned","type":"uint256"},{"indexed":false,"name":"tokensBought","type":"uint256"}],"name":"TakerBoughtAsset","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"}],"name":"OwnershipTransferred","type":"event"}]
 
@@ -64,7 +68,9 @@ Following is the TokenSeller ABI deployed to [0x74c2a14172cf17e8e9afcb32bb1517c4
 
 ## Source Code
 
-Following is the source code for TokenSellerFactory and TokenSeller deployed to [0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43](https://etherscan.io/address/0x74c2a14172cf17e8e9afcb32bb1517c4d8f3bb43#code). The source code file for this version is available at [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/8d09323695fea1f7bd0e571edc0b6aa8d59ad601/contracts/TokenSellerFactory.sol):
+Following is the source code for **TokenSellerFactory** and **TokenSeller** on:
+* Testnet - [0xb11638f30653533fe91658a59c06c6ad5d0be593](https://testnet.etherscan.io/address/0xb11638f30653533fe91658a59c06c6ad5d0be593#code)
+* Mainnet - [0x39239803c79940d7c2dca4259dfacbe763835d6b](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code)
 
 ```javascript
 pragma solidity ^0.4.4;
@@ -241,9 +247,9 @@ contract TokenSeller is Owned {
 // This contract deploys TokenSeller contracts and logs the event
 contract TokenSellerFactory is Owned {
 
-    event TradeListing(address ownerAddress, address tokenSellerAddress, address asset,
-        uint256 sellPrice, uint256 units, bool sellsTokens);
-    event OwnerWithdrewERC20Token(address tokenAddress, uint256 tokens);
+    event TradeListing(address indexed ownerAddress, address indexed tokenSellerAddress,
+        address indexed asset, uint256 sellPrice, uint256 units, bool sellsTokens);
+    event OwnerWithdrewERC20Token(address indexed tokenAddress, uint256 tokens);
 
     mapping(address => bool) _verify;
 
@@ -311,8 +317,8 @@ contract TokenSellerFactory is Owned {
         uint256 units,
         bool    sellsTokens
     ) returns (address seller) {
-        // Cannot set negative price
-        if (sellPrice < 0) throw;
+        // Cannot set zero or negative price
+        if (sellPrice <= 0) throw;
         // Cannot sell zero or negative units
         if (units <= 0) throw;
         seller = new TokenSeller(
