@@ -22,7 +22,7 @@
 * [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur)
 * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
 
-### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/The-TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
+### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
 ### [Contract Verification](https://github.com/bokkypoobah/TokenTrader/wiki/Contract-Verification)
 ### Testing Results
 * [Dec 19 2016 15:51](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Dec-19-2016-15:51)
