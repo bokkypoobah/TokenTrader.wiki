@@ -1,13 +1,13 @@
 ### [Home](https://github.com/bokkypoobah/TokenTrader/wiki)
 ### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
-### [TokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader)
-* [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader#maker---how-to-list-your-contract)
-* [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader#taker---how-to-execute-a-trade-against-a-listed-contract)
+### [TokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory)
+* [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#maker---how-to-list-your-contract)
+* [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#taker---how-to-execute-a-trade-against-a-listed-contract)
 * The Technical Details
 
-### [TokenSeller & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller)
-* [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller#maker---how-to-list-your-contract)
-* [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller#taker---how-to-execute-a-trade-against-a-listed-contract)
+### [TokenSeller & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory)
+* [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory#maker---how-to-list-your-contract)
+* [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory#taker---how-to-execute-a-trade-against-a-listed-contract)
 * The Technical Details
 
 ### [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens)
