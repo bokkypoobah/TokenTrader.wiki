@@ -6,7 +6,7 @@ A bug bounty is on offer for bugs in the following smart contracts:
 <br />
 
 ## The Bug Bounty
-The maximum amount paid under this bounty is **50 ethers** for bugs resulting in the loss of ethers or tokens. In addition to the bounty reward, you will be entered into The BokkyPooBah Hall of Fame.
+The maximum reward paid under this bounty is **50 ethers** for bugs that would result in the loss of ethers and/or tokens. In addition to the bounty reward, you will be entered into The BokkyPooBah Hall of Fame.
 
 This amount will be supplemented by any donations to the [https://cryptoderivatives.market/](https://cryptoderivatives.market/) donation address [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) during the months of January and February 2017.
 
