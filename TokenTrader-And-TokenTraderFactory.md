@@ -12,8 +12,8 @@ The user that executes a trade against a smart contract is called the market **T
 
 * [Maker - How to list your contract](#maker---how-to-list-your-contract)
 * [Taker - How to execute a trade against a listed contract](#taker---how-to-execute-a-trade-against-a-listed-contract)
-* [TokenTraderFactory Application Binary Interface](tokentraderfactory-application-binary-interface)
-* [TokenTrader Application Binary Interface](tokentrader-application-binary-interface)
+* [TokenTraderFactory Application Binary Interface](#tokentraderfactory-application-binary-interface)
+* [TokenTrader Application Binary Interface](#tokentrader-application-binary-interface)
 * [Source Code](#source-code)
 
 <br />
