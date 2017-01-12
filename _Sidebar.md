@@ -1,4 +1,5 @@
 ### [Home](https://github.com/bokkypoobah/TokenTrader/wiki)
+### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
 ### [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader)
 * [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader#maker---how-to-list-your-contract)
 * [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader#taker---how-to-execute-a-trade-against-a-listed-contract)
