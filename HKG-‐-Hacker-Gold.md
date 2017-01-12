@@ -35,7 +35,6 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 * Click **OK**
 
-TODO: Replace The Following Image!
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/HKGWatchContract.png)
 
 <br />
@@ -48,7 +47,6 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Under **TOKEN CONTRACT ADDRESS**, enter <strike>`0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8`</strike> `0x14f37b574242d366558db61f3335289a5035c506`. The additional fields should automatically be filled in.
 * Click **OK**
 
-TODO: Replace The Following Image!
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/HKGWatchToken.png)
 
 <br />
