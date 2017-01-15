@@ -39,9 +39,9 @@ See [History](https://github.com/bokkypoobah/TokenTrader/wiki/History) for previ
 
 ## Actions Outstanding
 
-* Security Testing 
+* Completed - Security Testing
 * Document usage of the contracts on the Wiki
-* Announce the bounty program (I'll personally offer a bug bounty (not a very large amount as I don't have too much spare funds), but you will get ALL the kudos!).
+* Announce the [bounty program](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty).
 * Rewrite https://cryptoderivatives.market to use the new contracts.
 * Rewrite https://github.com/bokkypoobah/FindGNTTokenTrader to list the new contracts.
 
