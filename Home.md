@@ -20,8 +20,8 @@ The deployment addresses of the latest contracts are:
   * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) at [0xad2b88af8f0bba78c47de71b994324b11227827b](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code).
 
 * On Mainnet:
-  * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1a0f97355f0eae9dd43aa448e5c7029319efd2c3/contracts/TokenTraderFactory.sol) at [0x21139f0a1afc136989de119d75534e1eeae4f9ef](https://etherscan.io/address/0x21139f0a1afc136989de119d75534e1eeae4f9ef#code).
-  * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/e3d7ae9a656cc818c325774973211fbbea9645fd/contracts/TokenSellerFactory.sol) at [0x39239803c79940d7c2dca4259dfacbe763835d6b](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code).
+  * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) at [0x21139f0a1afc136989de119d75534e1eeae4f9ef](https://etherscan.io/address/0x21139f0a1afc136989de119d75534e1eeae4f9ef#code).
+  * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) at [0x39239803c79940d7c2dca4259dfacbe763835d6b](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code).
 
 See [History](https://github.com/bokkypoobah/TokenTrader/wiki/History) for previous deployments.
 
