@@ -144,10 +144,9 @@ Deployed the following to Mainnet:
 ### Jan 15 2016
 The [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) and [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) contracts have been update with the following changes:
 
-* Added `indexed` to the `address` parameters of the `TradeListing` and `OwnerWithdrewERC20Token` events for both contracts as suggested by JonnyLatte.
-* Renamed the `tokens` parameter of `takerSellAsset(...)` to `etherValueOfTokensToSell` as suggested by JonnyLatte, as this parameter represents the value of the asset tokens in ethers rather than the number of tokens.
-* Changed a few `>` to `>=` and `<` to `<=` for the conditional checks.
-* Here are the diffs in [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/commit/1a0f97355f0eae9dd43aa448e5c7029319efd2c3#diff-62705d62126c8ae1c5b633bc73ea229c) and [TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/commit/c982acdb29d5f217c0f0f9b7a25620468e2cc751#diff-60d7dd3d56c6a64291595e3b50c709e5).
+* Added check for null asset address for `createTradeContract(...)`.
+* Added comments to note variables being used in divisions have been validated as being non-zero.
+* Here are the [diffs](https://github.com/bokkypoobah/TokenTrader/commit/1328590fa6f26f15100774b04f1da14c459d707a#diff-62705d62126c8ae1c5b633bc73ea229c) in `TokenTraderFactory` and `TokenSellerFactory`.
 
 Deployed the following to Testnet:
 
@@ -157,5 +156,5 @@ Deployed the following to Testnet:
 
 Deployed the following to Mainnet:
 
-* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) to [0x21139f0a1afc136989de119d75534e1eeae4f9ef](https://etherscan.io/address/0x21139f0a1afc136989de119d75534e1eeae4f9ef#code).
-* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) to [0x39239803c79940d7c2dca4259dfacbe763835d6b](https://etherscan.io/address/0x39239803c79940d7c2dca4259dfacbe763835d6b#code).
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) to [0x03563574b3839e2cdd6281d8741497ba82fd6739](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code).
+* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) to [0x49ecdc2ca8052a73f2d785b635db0ea711da9423](https://etherscan.io/address/0x49ecdc2ca8052a73f2d785b635db0ea711da9423#code).
