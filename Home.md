@@ -16,8 +16,8 @@ The deployment addresses of the latest contracts are:
 
 * On Testnet:
   * [TestERC20Token.sol](https://github.com/bokkypoobah/TokenTrader/blob/f3e861ceaa0b9b98ba6003317ba3ef11c0d0e451/contracts/TestERC20Token.sol) at [0x8d569cc1632da880b5fce4766c499e68a50eff0f](https://testnet.etherscan.io/address/0x8d569cc1632da880b5fce4766c499e68a50eff0f#code).
-  * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1a0f97355f0eae9dd43aa448e5c7029319efd2c3/contracts/TokenTraderFactory.sol) at [0x8960e7fa06538bd96eb3138d4e043a911dcb07d1](https://testnet.etherscan.io/address/0x8960e7fa06538bd96eb3138d4e043a911dcb07d1#code).
-  * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/c982acdb29d5f217c0f0f9b7a25620468e2cc751/contracts/TokenSellerFactory.sol) at [0xb11638f30653533fe91658a59c06c6ad5d0be593](https://testnet.etherscan.io/address/0xb11638f30653533fe91658a59c06c6ad5d0be593#code).
+  * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) at [0xc6f2afa746447f62f90042e95e49ce31dc7dcea1](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code).
+  * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) at [0xad2b88af8f0bba78c47de71b994324b11227827b](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code).
 
 * On Mainnet:
   * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1a0f97355f0eae9dd43aa448e5c7029319efd2c3/contracts/TokenTraderFactory.sol) at [0x21139f0a1afc136989de119d75534e1eeae4f9ef](https://etherscan.io/address/0x21139f0a1afc136989de119d75534e1eeae4f9ef#code).
