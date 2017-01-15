@@ -14,7 +14,7 @@ These methods enable the recording and transfer of token balances.
 Note that the Golem Network Token (GNT) does not implement `transferFrom(...)`, `approve(...)`, `allowance(...)` and `Approval(...)` methods, and therefore is not supported by the TokenTraderFactory.
 
 # ERC20 Tokens
-| Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader) | [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller) | Notes |
+| Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory) | [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory) | Notes |
 | ------ | ---- | ------- | :------------: | :--------------:| ----- |
 | [1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood) | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | Y | Y
 | [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO) | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | Y | Y | Discontinued
