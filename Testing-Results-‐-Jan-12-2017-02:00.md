@@ -1,1 +1,0 @@
-The testing scripts and results are available in [testing/test_20170112_0200](https://github.com/bokkypoobah/TokenTrader/tree/master/testing/test_20170112_0200)
