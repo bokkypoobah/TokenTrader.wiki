@@ -2,7 +2,7 @@ The testing scripts and results are available in [testing/test_20170115_1619](ht
 
 ## Running The Tests
 
-These testing scripts were run on OS/X and should run on Ubuntu.
+These testing scripts were run on OS/X and should run on Ubuntu. These tests test out the methods of [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol), [TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) and the original [GNT SellOnly TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/GNTTokenTraderFactory.sol).
 
 Start [00_runGeth.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/00_runGeth.sh) in one terminal window.
 
