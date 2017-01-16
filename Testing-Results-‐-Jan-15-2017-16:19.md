@@ -35,3 +35,5 @@ Run the following in a separate terminal window:
 * [05_checkEvents.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/05_checkEvents.sh)
   * Results in [eventResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/eventResults.txt)
 
+Note:
+* Balances are checked to 0.01 differences so I can ignore the minute changes due to gas cost.
