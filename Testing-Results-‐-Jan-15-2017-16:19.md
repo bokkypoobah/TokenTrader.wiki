@@ -26,6 +26,7 @@ Run the following in a separate terminal window:
   * Creates TokenTrader(buy @ 1.1, sell @ 1.2), TokenSeller(sell @ 1.2) and GNTTokenTrader (sell @ 1.3) contracts
   * Deposits 100 ETH in the TokenTrader contracts
   * Transfers 100 tokens in the TokenTrader, TokenSeller and GNTTokenTrader contracts
+  * Confirms the ETH and token balances
   * Results in [factoryResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/factoryResults.txt)
 * [03_executeOrder.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/03_executeOrder.sh)
   * Results in [executionResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/executionResults.txt)
