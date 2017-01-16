@@ -13,7 +13,7 @@ This amount will be supplemented by any donations to the [https://cryptoderivati
 <br />
 
 ## Contributing To The Bug Bounty
-If you want to support this bug bounty (and [https://cryptoderivatives.market/](https://cryptoderivatives.market/)), please consider a donation to the address listed above.
+If you want to support this bug bounty (and [https://cryptoderivatives.market/](https://cryptoderivatives.market/)), please consider a donation to the address listed above. Executing trades on this site does not cost anything more than the standard Ethereum gas fees.
 
 <br />
 
