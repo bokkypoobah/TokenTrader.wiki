@@ -1,7 +1,7 @@
 A bug bounty is on offer for bugs in the following smart contracts:
 
-* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) that has been deployed to [Testnet](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code) and [Mainnet](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code).
-* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) that has been deployed to [Testnet](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code) and [Mainnet](https://etherscan.io/address/0x49ecdc2ca8052a73f2d785b635db0ea711da9423#code).
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) (379 lines of code) that has been deployed to [Testnet](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code) and [Mainnet](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code).
+* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) (283 lines of code) that has been deployed to [Testnet](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code) and [Mainnet](https://etherscan.io/address/0x49ecdc2ca8052a73f2d785b635db0ea711da9423#code).
 
 <br />
 
