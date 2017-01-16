@@ -15,10 +15,10 @@ Run the following in a separate terminal window:
 
 <br />
 
-# What Was Tested?
+# Testing Details
 
 * [01_deployERC20Token.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/01_deployERC20Token.sh)
-  * Deploys test ERC20 token
+  * Deploys test ERC20 token. This contract is not being tested, it is just used for testing.
   * Sets up accounts 0, 1 and 2 with 1000 tokens
   * Results in [tokenResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/tokenResults.txt)
 * [02_deployTokenTraderFactory.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/02_deployTokenTraderFactory.sh)
