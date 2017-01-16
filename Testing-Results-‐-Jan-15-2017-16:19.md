@@ -1,6 +1,6 @@
 The testing scripts and results are available in [testing/test_20170115_1619](https://github.com/bokkypoobah/TokenTrader/tree/master/testing/test_20170115_1619).
 
-## Running The Test
+## Running The Tests
 
 These testing scripts were run on OS/X and should run on Ubuntu.
 
@@ -13,10 +13,24 @@ Run the following in a separate terminal window:
 * [04_testOther.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/04_testOther.sh)
 * [05_checkEvents.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/05_checkEvents.sh)
 
-The results from the tests above are generated in:
-* [tokenResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/tokenResults.txt)
-* [factoryResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/factoryResults.txt)
-* [executionResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/executionResults.txt)
-* [otherResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/otherResults.txt)
-* [eventResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/eventResults.txt)
+<br />
+
+# What Was Tested?
+
+* [01_deployERC20Token.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/01_deployERC20Token.sh)
+  * Deploys test ERC20 token
+  * Sets up accounts 0, 1 and 2 with 1000 tokens
+  * Results in [tokenResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/tokenResults.txt)
+* [02_deployTokenTraderFactory.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/02_deployTokenTraderFactory.sh)
+  * Deploys TokenTraderFactory, TokenSellerFactory and GNTTokenTraderFactory
+  * Creates TokenTrader(buy @ 1.1, sell @ 1.2), TokenSeller(sell @ 1.2) and GNTTokenTrader (sell @ 1.3) contracts
+  * Deposits 100 ETH in the TokenTrader contracts
+  * Transfers 100 tokens in the TokenTrader, TokenSeller and GNTTokenTrader contracts
+  * Results in [factoryResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/factoryResults.txt)
+* [03_executeOrder.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/03_executeOrder.sh)
+  * Results in [executionResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/executionResults.txt)
+* [04_testOther.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/04_testOther.sh)
+  * Results in [otherResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/otherResults.txt)
+* [05_checkEvents.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/05_checkEvents.sh)
+  * Results in [eventResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170115_1619/eventResults.txt)
 
