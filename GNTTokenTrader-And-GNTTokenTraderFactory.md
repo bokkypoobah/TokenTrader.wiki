@@ -56,13 +56,15 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Find GNTTokenTrader Contracts<br />
+## How To Find GNTTokenTrader Contracts
 
 ### Finding GNTTokenTrader Contracts On CryptoDerivatives.Market
 
 ### Finding GNTTokenTrader Contracts In Ethereum Wallet
 
 ### Finding GNTTokenTrader Contracts On EtherScan.io
+
+<br />
 
 ---
 
