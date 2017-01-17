@@ -17,7 +17,7 @@ Please note that these GNTTokenTrader and GNTTokenTraderFactory contracts will b
   * [Finding GNTTokenTrader Contracts On CryptoDerivatives.Market](#finding-gnttokentrader-contracts-on-cryptoderivativesmarket)
   * [Finding GNTTokenTrader Contracts In Ethereum Wallet](#finding-gnttokentrader-contracts-in-ethereum-wallet)
   * [Finding GNTTokenTrader Contracts On EtherScan.io](#finding-gnttokentrader-contracts-on-etherscanio)
-  * [Finding GNTTokenTrader Contracts On `Geth` Script](#finding-gnttokentrader-contracts-on-etherscanio)
+  * [Finding GNTTokenTrader Contracts On `Geth` Script](#finding-gnttokentrader-contracts-on-geth-script)
 
 * [How To Watch A GNTTokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
 * Market Maker
