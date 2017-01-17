@@ -1,6 +1,8 @@
 ### [Home](https://github.com/bokkypoobah/TokenTrader/wiki)
 ### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
 ### [TokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory)
+* [Watch Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist)
+* [Watch TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 * [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#maker---how-to-list-your-contract)
 * [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#taker---how-to-execute-a-trade-against-a-listed-contract)
 * The Technical Details
