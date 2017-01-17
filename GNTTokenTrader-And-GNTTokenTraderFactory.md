@@ -13,6 +13,12 @@ Please note that these GNTTokenTrader and GNTTokenTraderFactory contracts will b
 
 * [GNTTokenTrader And GNTTokenTraderFactory Contract Information](#gnttokentrader-and-gnttokentraderfactory-contract-information)
 * [How To Watch The GNTTokenTraderFactory Contract In Ethereum Wallet / Mist](#how-to-watch-the-gnttokentraderfactory-contract-in-ethereum-wallet--mist)
+* [How To Find GNTTokenTrader Contracts](#how-to-find-gnttokentrader-contracts)
+  * [Finding GNTTokenTrader Contracts On CryptoDerivatives.Market](#finding-gnttokentrader-contracts-on-cryptoderivativesmarket)
+  * [Finding GNTTokenTrader Contracts In Ethereum Wallet](#finding-gnttokentrader-contracts-in-ethereum-wallet)
+  * [Finding GNTTokenTrader Contracts On EtherScan.io](#finding-gnttokentrader-contracts-on-etherscanio)
+  * [Finding GNTTokenTrader Contracts On `Geth` Script](#finding-gnttokentrader-contracts-on-etherscanio)
+
 * [How To Watch A GNTTokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
 * Market Maker
   * Create GNTTokenTrader Contract
@@ -63,6 +69,8 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 ### Finding GNTTokenTrader Contracts In Ethereum Wallet
 
 ### Finding GNTTokenTrader Contracts On EtherScan.io
+
+### Finding GNTTokenTrader Contracts On `Geth` Script
 
 <br />
 
