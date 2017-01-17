@@ -78,6 +78,12 @@ View the GNTTokenTraderFactory contract in Ethereum Wallet (see above). Scroll t
 
 ### Finding GNTTokenTrader Contracts On EtherScan.io
 
+Navigate to https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#internaltx. 
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractEtherscanIo1.png)
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractEtherscanIo2.png)
+
 ### Finding GNTTokenTrader Contracts On `Geth` Script
 
 <br />
