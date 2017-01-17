@@ -13,10 +13,16 @@ The user that executes a trade against a smart contract is called the market **T
 * [TokenTrader And TokenTraderFactory Contract Information](#tokentrader-and-tokentraderfactory-contract-information)
 * [How To Watch The TokenTraderFactory Contract In Ethereum Wallet / Mist](#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist)
 * [How To Watch A TokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
-* [Maker - How to list your contract](#maker---how-to-list-your-contract)
-* [Taker - How to execute a trade against a listed contract](#taker---how-to-execute-a-trade-against-a-listed-contract)
-* [TokenTraderFactory Application Binary Interface](#tokentraderfactory-application-binary-interface)
-* [TokenTrader Application Binary Interface](#tokentrader-application-binary-interface)
+* Market Maker
+  * Create TokenTrader Contract
+  * (De)Activate TokenTrader Contract
+  * Adding Ethers To TokenTrader Contract
+  * Adding Tokens To TokenTrader Contract
+* Market Taker
+  * Find TokenTrader Contracts
+  * Verifying TokenTrader Contracts
+  * Buying Tokens From TokenTrader Contracts
+  * Selling Tokens To TokenTrader Contracts
 * [Source Code](#source-code)
 
 <br />
