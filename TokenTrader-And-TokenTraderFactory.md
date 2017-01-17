@@ -33,8 +33,8 @@ The user that executes a trade against a smart contract is called the market **T
 * TokenTraderFactory **Mainnet** Address: [`0x03563574b3839e2cdd6281d8741497ba82fd6739`](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code)
 * TokenTraderFactory Testnet Address: [`0xc6f2afa746447f62f90042e95e49ce31dc7dcea1`](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code)
 * TokenTrader Address: `This is generated dynamically by TokenTraderFactory`
-* Can Buy Tokens? `Yes`
-* Can Sell Tokens? `Yes` 
+* Maker can buy tokens? `Yes`
+* Maker can sell tokens? `Yes` 
 
 <br />
 
@@ -99,7 +99,7 @@ TokenTrader has the following methods:
 
 ## Source Code
 
-Following is the source code for the **TokenTraderFactory** contract (which includes the **TokenTrader**) on:
+Following is the source code for the **TokenTraderFactory** contract (which includes **TokenTrader**) on:
 * Mainnet - [0x03563574b3839e2cdd6281d8741497ba82fd6739](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code)
 * Testnet - [0xc6f2afa746447f62f90042e95e49ce31dc7dcea1](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code)
 
