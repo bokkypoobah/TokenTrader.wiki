@@ -4,6 +4,8 @@ The Market Maker uses the GNTTokenTraderFactory to create a GNTTokenTrader contr
 
 The Market Taker simply sends ETHs to the GNTTokenTrader contracts to receive the GNTs at the specified price. The Market Maker later withdraws the ETHs from the GNTTokenTrader contracts.
 
+Please note that these GNTTokenTrader and GNTTokenTraderFactory contracts will be replaced by the improved [TokenSeller and TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory). An announcement will be made on https://cryptoderivatives.market/ when this changeover is recommended. The differences between the GNTTokenTrader and GNTTokenTraderFactory compared to the TokenSeller and TokenSellerFactory can be found in the table at the [Dec 19 2016](https://github.com/bokkypoobah/TokenTrader/wiki/History#dec-19-2016) History entry.
+
 <br />
 
 ---
