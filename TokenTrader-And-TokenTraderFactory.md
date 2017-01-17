@@ -100,9 +100,9 @@ Following is the **TokenTrader** ABI for:
 
 ## Source Code
 
-Following is the source code for **TokenTraderFactory** and **TokenTrader** on:
-* Testnet - [0x8960e7fa06538bd96eb3138d4e043a911dcb07d1](https://testnet.etherscan.io/address/0x8960e7fa06538bd96eb3138d4e043a911dcb07d1#code)
-* Mainnet - [0x21139f0a1afc136989de119d75534e1eeae4f9ef](https://etherscan.io/address/0x21139f0a1afc136989de119d75534e1eeae4f9ef#code)
+Following is the source code for the **TokenTraderFactory** contract (which includes the **TokenTrader**) on:
+* Mainnet - [0x03563574b3839e2cdd6281d8741497ba82fd6739](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code)
+* Testnet - [0xc6f2afa746447f62f90042e95e49ce31dc7dcea1](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code)
 
 ```javascript
 pragma solidity ^0.4.4;
@@ -293,7 +293,9 @@ contract TokenTrader is Owned {
     //
     function takerBuyAsset() payable {
         if (sellsTokens || msg.sender == owner) {
+            // Note that sellPrice has already been validated as > 0
             uint order    = msg.value / sellPrice;
+            // Note that units has already been validated as > 0
             uint can_sell = ERC20(asset).balanceOf(address(this)) / units;
             uint256 change = 0;
             if (order > can_sell) {
@@ -330,8 +332,10 @@ contract TokenTrader is Owned {
     function takerSellAsset(uint256 etherValueOfTokensToSell) {
         if (buysTokens || msg.sender == owner) {
             // Maximum number of token the contract can buy
+            // Note that buyPrice has already been validated as > 0
             uint256 can_buy = this.balance / buyPrice;
             // Token lots available
+            // Note that units has already been validated as > 0
             uint256 order = etherValueOfTokensToSell / units;
             // Adjust order for funds available
             if (order > can_buy) order = can_buy;
@@ -438,6 +442,8 @@ contract TokenTraderFactory is Owned {
         bool    buysTokens,
         bool    sellsTokens
     ) returns (address trader) {
+        // Cannot have invalid asset
+        if (asset == 0x0) throw;
         // Cannot set zero or negative price
         if (buyPrice <= 0 || sellPrice <= 0) throw;
         // Must make profit on spread
