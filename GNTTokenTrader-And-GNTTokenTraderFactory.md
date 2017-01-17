@@ -68,9 +68,13 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 Navigate to https://cryptoderivatives.market/ and the contract addresses are on the left column of the top grid:
 
-![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTFindContractCryptoDerivativesMarket.png)
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractCryptoDerivativesMarket.png)
 
 ### Finding GNTTokenTrader Contracts In Ethereum Wallet
+
+View the GNTTokenTraderFactory contract in Ethereum Wallet (see above). Scroll to the bottom of the page. You may have to click on **Watch contract events** to trigger the loading of the events. In the first event on the page, the GNTTokenTrader address is listed in the field **addr**, and in this case is `0x1a22bb6827dbb7df60a6de726519c2a509271695`.
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractEthereumWallet.png)
 
 ### Finding GNTTokenTrader Contracts On EtherScan.io
 
