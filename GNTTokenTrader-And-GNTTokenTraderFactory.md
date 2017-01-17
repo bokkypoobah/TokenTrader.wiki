@@ -1,1 +1,289 @@
-GNTTokenTrader And GNTTokenTraderFactory
+The GNTTokenTrader contract is the original SellOnly TokenTraderFactory created to support the Golem Network Token that is partially ERC20 compliant. 
+
+The Market Maker uses the GNTTokenTraderFactory to create a GNTTokenTrader contract that specifies the price the Market Maker is willing to sell GNTs. The Market Maker then loads the contracts with GNTs.
+
+The Market Taker simply sends ETHs to the GNTTokenTrader contracts to receive the GNTs at the specified price. The Market Maker later withdraws the ETHs from the GNTTokenTrader contracts.
+
+<br />
+
+---
+**Table of contents**
+
+* [GNTTokenTrader And GNTTokenTraderFactory Contract Information](#gnttokentrader-and-gnttokentraderfactory-contract-information)
+* [How To Watch The GNTTokenTraderFactory Contract In Ethereum Wallet / Mist](#how-to-watch-the-gnttokentraderfactory-contract-in-ethereum-wallet--mist)
+* [How To Watch A GNTTokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
+* Market Maker
+  * Create GNTTokenTrader Contract
+  * (De)Activate GNTTokenTrader Contract
+  * Adding Tokens To GNTTokenTrader Contract
+* Market Taker
+  * Find GNTTokenTrader Contracts
+  * Verifying GNTTokenTrader Contracts
+  * Buying Tokens From GNTTokenTrader Contracts
+* [Source Code](#source-code)
+
+<br />
+
+---
+## GNTTokenTrader And GNTTokenTraderFactory Contract Information
+
+* GNTTokenTraderFactory **Mainnet** Address: [`0xc4af56cd5254aef959d4bce2f75874007808b701`](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code)
+* TokenTrader Address: `This is generated dynamically by GNTTokenTraderFactory`
+* Taker can buy tokens? `Yes`
+* Taker can sell tokens? `NO` 
+
+<br />
+
+---
+
+## How To Watch The GNTTokenTraderFactory Contract In Ethereum Wallet / Mist
+
+In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
+
+* Under **CONTRACT NAME**, enter `GNTTokenTraderFactory`
+* Under **CONTRACT ADDRESS**:
+  * For **Mainnet**, enter `0xc4af56cd5254aef959d4bce2f75874007808b701`
+* Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
+
+  > [{"constant":false,"inputs":[{"name":"_asset","type":"address"},{"name":"_sellPrice","type":"uint256"},{"name":"_units","type":"uint256"},{"name":"_sellsTokens","type":"bool"}],"name":"createTradeContract","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"tradeContract","type":"address"}],"name":"verify","outputs":[{"name":"valid","type":"bool"},{"name":"asset","type":"address"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"sellsTokens","type":"bool"}],"payable":false,"type":"function"},{"payable":false,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":false,"name":"bookid","type":"bytes32"},{"indexed":false,"name":"owner","type":"address"},{"indexed":false,"name":"addr","type":"address"}],"name":"TradeListing","type":"event"},{"anonymous":false,"inputs":[{"indexed":false,"name":"bookid","type":"bytes32"},{"indexed":false,"name":"asset","type":"address"},{"indexed":false,"name":"units","type":"uint256"}],"name":"NewBook","type":"event"}]
+* Click **OK**
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryWatchContract.png)
+
+<br />
+
+---
+
+## How To Watch A GNTTokenTrader Contract In Ethereum Wallet / Mist
+
+In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
+
+* Under **CONTRACT NAME**, enter `GNTTokenTrader {further identifying information}`
+* Under **CONTRACT ADDRESS**, enter the contract address as listed in https://cryptoderivatives.market .
+* Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
+
+  > [{"constant":false,"inputs":[{"name":"_value","type":"uint256"}],"name":"withdraw","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"asset","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"sellPrice","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"sellsTokens","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_value","type":"uint256"}],"name":"withdrawAsset","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"units","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_token","type":"address"},{"name":"_value","type":"uint256"}],"name":"withdrawToken","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"buy","outputs":[],"payable":true,"type":"function"},{"constant":false,"inputs":[{"name":"_sellsTokens","type":"bool"}],"name":"activate","outputs":[],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newOwner","type":"address"}],"name":"transferOwnership","outputs":[],"payable":false,"type":"function"},{"inputs":[{"name":"_asset","type":"address"},{"name":"_sellPrice","type":"uint256"},{"name":"_units","type":"uint256"},{"name":"_sellsTokens","type":"bool"}],"type":"constructor","payable":true},{"payable":true,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":false,"name":"sells","type":"bool"}],"name":"ActivatedEvent","type":"event"},{"anonymous":false,"inputs":[],"name":"UpdateEvent","type":"event"}]
+
+<br />
+
+---
+
+## Maker - How to list your contract
+
+<br />
+
+---
+
+## Taker - How to execute a trade against a listed contract
+
+<br />
+
+---
+
+TokenTrader has the following methods:
+
+## `createTradeContract(...)`
+`createTradeContract(address _asset, uint256 _buyPrice, uint256 _sellPrice, uint256 _units, bool _buysTokens, bool _sellsTokens)`
+
+## `verify(...)`
+`verify(address tradeContract)`
+
+<br />
+
+---
+
+## Source Code
+
+Following is the source code for the **TokenTraderFactory** contract (which includes **TokenTrader**) on:
+* Mainnet - [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code)
+
+```javascript
+pragma solidity ^0.4.0;
+
+//https://github.com/nexusdev/erc20/blob/master/contracts/erc20.sol
+
+contract ERC20Constant {
+    function balanceOf( address who ) constant returns (uint value);
+}
+contract ERC20Stateful {
+    function transfer( address to, uint value) returns (bool ok);
+}
+contract ERC20Events {
+    event Transfer(address indexed from, address indexed to, uint value);
+}
+contract ERC20 is ERC20Constant, ERC20Stateful, ERC20Events {}
+
+contract owned {
+    address public owner;
+
+    function owned() {
+        owner = msg.sender;
+    }
+
+    modifier onlyOwner {
+        if (msg.sender != owner) throw;
+        _;
+    }
+
+    function transferOwnership(address newOwner) onlyOwner {
+        owner = newOwner;
+    }
+}
+
+// contract can sell tokens for ETH
+// prices are in amount of wei per batch of token units
+
+contract TokenTrader is owned {
+
+    address public asset;       // address of token
+    uint256 public sellPrice;   // contract sells lots of tokens at this price
+    uint256 public units;       // lot size (token-wei)
+
+    bool public sellsTokens;    // is contract selling
+
+    event ActivatedEvent(bool sells);
+    event UpdateEvent();
+
+    function TokenTrader (
+        address _asset, 
+        uint256 _sellPrice, 
+        uint256 _units,
+        bool    _sellsTokens
+        )
+    {
+          asset         = _asset; 
+          sellPrice    = _sellPrice;
+          units         = _units; 
+          sellsTokens   = _sellsTokens;
+
+          ActivatedEvent(sellsTokens);
+    }
+
+    // modify trading behavior
+    function activate (
+        bool    _sellsTokens
+        ) onlyOwner
+    {
+          sellsTokens   = _sellsTokens;
+
+          ActivatedEvent(sellsTokens);
+    }
+
+    // allow owner to remove trade token
+    function withdrawAsset(uint256 _value) onlyOwner returns (bool ok)
+    {
+        return ERC20(asset).transfer(owner,_value);
+        UpdateEvent();
+    }
+
+    // allow owner to remove arbitrary tokens
+    // included just in case contract receives wrong token
+    function withdrawToken(address _token, uint256 _value) onlyOwner returns (bool ok)
+    {
+        return ERC20(_token).transfer(owner,_value);
+        UpdateEvent();
+    }
+
+    // allow owner to remove ETH
+    function withdraw(uint256 _value) onlyOwner returns (bool ok)
+    {
+        if(this.balance >= _value) {
+            return owner.send(_value);
+        }
+        UpdateEvent();
+    }
+
+    //user buys token with ETH
+    function buy() payable {
+        if(sellsTokens || msg.sender == owner) 
+        {
+            uint order   = msg.value / sellPrice; 
+            uint can_sell = ERC20(asset).balanceOf(address(this)) / units;
+
+            if(order > can_sell)
+            {
+                uint256 change = msg.value - (can_sell * sellPrice);
+                order = can_sell;
+                if(!msg.sender.send(change)) throw;
+            }
+
+            if(order > 0) {
+                if(!ERC20(asset).transfer(msg.sender,order * units)) throw;
+            }
+            UpdateEvent();
+        }
+        else if(!msg.sender.send(msg.value)) throw;  // return user funds if the contract is not selling
+    }
+
+    // sending ETH to contract sells GNT to user
+    function () payable {
+        buy();
+    }
+}
+
+// This contract deploys TokenTrader contracts and logs the event
+// trade pairs are identified with sha3(asset,units)
+
+contract TokenTraderFactory {
+
+    event TradeListing(bytes32 bookid, address owner, address addr);
+    event NewBook(bytes32 bookid, address asset, uint256 units);
+
+    mapping( address => bool ) _verify;
+    mapping( bytes32 => bool ) pairExits;
+    
+    function verify(address tradeContract)  constant returns (
+        bool valid,
+        address asset, 
+        uint256 sellPrice, 
+        uint256 units,
+        bool    sellsTokens
+        ) {
+            
+            valid = _verify[tradeContract];
+            
+            if(valid) {
+                TokenTrader t = TokenTrader(tradeContract);
+                
+                asset = t.asset();
+                sellPrice = t.sellPrice();
+                units = t.units();
+                sellsTokens = t.sellsTokens();
+            }
+        
+    }
+
+    function createTradeContract(       
+        address _asset, 
+        uint256 _sellPrice, 
+        uint256 _units,
+        bool    _sellsTokens
+        ) returns (address) 
+    {
+        if(_units == 0) throw;              // can't sell zero units
+
+        address trader = new TokenTrader (
+                     _asset, 
+                     _sellPrice, 
+                     _units,
+                     _sellsTokens);
+
+        var bookid = sha3(_asset,_units);
+
+        _verify[trader] = true; // record that this factory created the trader
+
+        TokenTrader(trader).transferOwnership(msg.sender); // set the owner to whoever called the function
+
+        if(pairExits[bookid] == false) {
+            pairExits[bookid] = true;
+            NewBook(bookid, _asset, _units);
+        }
+
+        TradeListing(bookid,msg.sender,trader);
+    }
+
+    function () {
+        throw;     // Prevents accidental sending of ether to the factory
+    }
+}
+```
