@@ -180,6 +180,17 @@ Click on the **SHOW CONTRACT INFO** button. You can now see the functions the Ma
 ## Market Maker Operations
 
 ### Create GNTTokenTrader Contract
+
+* Watch the GNTTokenTraderFactory as described above
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Create Trade Contract**
+* Under **asset - address**, enter the GNT token address [0xa74476443119a942de498590fe1f2454d7d4ac0d](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) as listed in [GNT - Token Contract Information](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#token-contract-information)
+* Under **sell price**, enter the sell price per unit. sellPrice/unit is the ETH rate per GNT. For example 194 / 100,000 = 0.00194 which is 0.00194 ETH per GNT token.
+* Under **units**, enter the units. The recommended value to use is **100,000*
+* Under **sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
+* Click on **Execute**, then confirm your transaction.
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFactoryCreateTradeContract.png)
+
 <br />
 
 ### (De)Activate GNTTokenTrader Contract
