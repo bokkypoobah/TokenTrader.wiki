@@ -12,6 +12,8 @@ The maximum reward paid under this bounty is **50 ethers** for bugs that would r
 
 This amount will be supplemented by any donations to the [https://cryptoderivatives.market/](https://cryptoderivatives.market/) donation address [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) during the months of January and February 2017.
 
+Please email [bugbounty@cryptoderivatives.market](mailto:bugbounty@cryptoderivatives.market) to report any bugs you find in the contracts.
+
 <br />
 
 ## Contributing To The Bug Bounty
