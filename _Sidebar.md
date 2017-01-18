@@ -1,6 +1,7 @@
 ### [Home](https://github.com/bokkypoobah/TokenTrader/wiki)
 ### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
 ### [GNTTokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory)
+* [**Fees**](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#fees)
 * [**Taker Operations**](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#market-taker-operations)
 * [**Maker Operations**](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#market-maker-operations)
 * [Watch Factory](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#how-to-watch-the-gnttokentraderfactory-contract-in-ethereum-wallet--mist)
