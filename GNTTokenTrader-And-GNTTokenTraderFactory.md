@@ -8,8 +8,7 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
 1. Always test the use of these contracts with small amounts of ethers and/or tokens before committing larger amounts.
 2. You are responsible for your own trades. We accept no liability for errors or ommissions. Methods are provided on this page for you to independently verify the correctness of these contracts, and always test first with small amounts.
 3. The [TokenTraderFactory And TokenSellerFactory Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) is now active. Donations to [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) in the months of January and February 2017 will be added to this bug bounty. Please consider checking the contracts for bugs, or donating to increase the bug bounty reward.
-4. If you find this guide useful or you save on the extremely low transaction fees trading on https://cryptoderivatives.market/, please consider donating to [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a).
-5. These GNTTokenTrader and GNTTokenTraderFactory contracts will be replaced by the improved [TokenSeller and TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory). An announcement will be made on https://cryptoderivatives.market/, https://www.reddit.com/r/ethtrader/ and https://golemproject.slack.com/messages/trading/ when this changeover is recommended. The differences between the GNTTokenTrader and GNTTokenTraderFactory compared to the TokenSeller and TokenSellerFactory can be found in the table at the [Dec 19 2016](https://github.com/bokkypoobah/TokenTrader/wiki/History#dec-19-2016) History entry.
+4. These GNTTokenTrader and GNTTokenTraderFactory contracts will be replaced by the improved [TokenSeller and TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory). An announcement will be made on https://cryptoderivatives.market/, https://www.reddit.com/r/ethtrader/ and https://golemproject.slack.com/messages/trading/ when this changeover is recommended. The differences between the GNTTokenTrader and GNTTokenTraderFactory compared to the TokenSeller and TokenSellerFactory can be found in the table at the [Dec 19 2016](https://github.com/bokkypoobah/TokenTrader/wiki/History#dec-19-2016) History entry.
 
 <br />
 
@@ -67,7 +66,7 @@ Maker | Withdraw Ethers From Contract | 30516 | 0.00061032 | $0.0062 | [0xf70bbf
 Maker | Withdraw Tokens From Contract | 39504 | 0.00079008 | $0.008 | [0x3bf83f5e...](https://etherscan.io/tx/0x3bf83f5e949f99e8085f9d24b47fd890dcee3d1f5ffb568dda19f49ef6820d18)
 Maker | Withdraw Other Tokens From Contract | | | | No sample yet
 
-Compare these fees with other exchanges, and remember to send some of your huge savings in fees to [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) to help keep this site running.
+Compare these fees with other exchanges, and consider send some of your huge savings on exchange fees to [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) to help keep this site running and improving.
 
 <br />
 
