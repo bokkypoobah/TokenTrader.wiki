@@ -199,7 +199,7 @@ The operations documented below are for use with Ethereum Wallet / Mist.
 
 ### (De)Activate GNTTokenTrader Contract
 
-To activate or deactivate your GNTTokenTrader contract, add a watch on your GNTTokenTrader contract using the method documented above. View the contract and under the **WRITE TO CONTRACT** section:
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
 
 * Under **Select function**, select **Activate**
 * Under **sells tokens**, tick the **Yes** checkbox to activate the contract or untick the checkbox to deactivate the contract
@@ -211,9 +211,20 @@ To activate or deactivate your GNTTokenTrader contract, add a watch on your GNTT
 
 ### Adding Tokens To GNTTokenTrader Contract
 
+To add tokens to the GNTTokenTrader contract, [Transfer Your GNT Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-transfer-your-gnt-tokens-in-ethereum-wallet--mist) to the GNTTokenTrader contract address.
+
 <br />
 
 ### Withdrawing Ethers From The GNTTokenTrader Contract
+
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Withdraw**
+* Under **value**, enter the number of ethers to 18 decimal places. e.g., 1230000000000000000 is 1230000000000000000 / 1e18 = 1.23 ETH
+* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdraw.png)
 
 <br />
 
