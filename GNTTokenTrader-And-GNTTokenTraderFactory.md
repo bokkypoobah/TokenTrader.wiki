@@ -4,12 +4,16 @@ The Market Maker uses the GNTTokenTraderFactory to create a GNTTokenTrader contr
 
 The Market Taker simply sends ETHs to the GNTTokenTrader contracts to receive the GNTs at the specified price. The Market Maker later withdraws the ETHs from the GNTTokenTrader contracts.
 
-Please note that these GNTTokenTrader and GNTTokenTraderFactory contracts will be replaced by the improved [TokenSeller and TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory). An announcement will be made on https://cryptoderivatives.market/ when this changeover is recommended. The differences between the GNTTokenTrader and GNTTokenTraderFactory compared to the TokenSeller and TokenSellerFactory can be found in the table at the [Dec 19 2016](https://github.com/bokkypoobah/TokenTrader/wiki/History#dec-19-2016) History entry.
+### Notes
+1. Always test the use of these contracts with small amounts of ethers and/or tokens before committing larger amounts.
+2. You are responsible for your own trades. We accept no liability for errors or ommissions. Methods are provided on this page for you to independently verify the correctness of these contracts.
+3. The [TokenTraderFactory And TokenSellerFactory Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) is now active. Donations to [https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a](0x000001f568875f378bf6d170b790967fe429c81a) in the months of January and February 2017 will be added to this bug bounty. Please consider checking the contracts for bugs, or providing a donation to increase the bug bounty reward.
+4. These GNTTokenTrader and GNTTokenTraderFactory contracts will be replaced by the improved [TokenSeller and TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory). An announcement will be made on https://cryptoderivatives.market/, https://www.reddit.com/r/ethtrader/ and https://golemproject.slack.com/messages/trading/ when this changeover is recommended. The differences between the GNTTokenTrader and GNTTokenTraderFactory compared to the TokenSeller and TokenSellerFactory can be found in the table at the [Dec 19 2016](https://github.com/bokkypoobah/TokenTrader/wiki/History#dec-19-2016) History entry.
 
 <br />
 
 ---
-**Table of contents**
+## Table of contents
 
 * [GNTTokenTrader And GNTTokenTraderFactory Contract Information](#gnttokentrader-and-gnttokentraderfactory-contract-information)
 * [How To Watch The GNTTokenTraderFactory Contract In Ethereum Wallet / Mist](#how-to-watch-the-gnttokentraderfactory-contract-in-ethereum-wallet--mist)
