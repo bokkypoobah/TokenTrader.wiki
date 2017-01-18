@@ -26,15 +26,15 @@ The Market Taker simply sends ETHs to the GNTTokenTrader contracts to receive th
   * [Verifying GNTTokenTrader Contracts In Ethereum Wallet](#verifying-gnttokentrader-contracts-in-ethereum-wallet)
   * [Verifying GNTTokenTrader Contracts On EtherScan.io](#finding-gnttokentrader-contracts-on-etherscanio)
 * [How To Watch A GNTTokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
-* Market Maker Operations
-  * Create GNTTokenTrader Contract
-  * (De)Activate GNTTokenTrader Contract
-  * Adding Tokens To GNTTokenTrader Contract
-  * Withdrawing Ethers From The GNTTokenTrader Contract
-  * Withdrawing Tokens From The GNTTokenTrader Contract
-  * Withdrawing Other Tokens From The GNTTokenTrader Contract
-* Market Taker Operations
-  * Buying Tokens From GNTTokenTrader Contracts
+* [Market Maker Operations](#market-maker-operations)
+  * [Create GNTTokenTrader Contract](#create-gnttokentrader-contract)
+  * [(De)Activate GNTTokenTrader Contract](#deactivate-gnttokentrader-contract)
+  * [Adding Tokens To GNTTokenTrader Contract](#adding-tokens-to-gnttokentrader-contract)
+  * [Withdrawing Ethers From The GNTTokenTrader Contract](#withdrawing-ethers-from-the-gnttokentrader-contract)
+  * [Withdrawing Tokens From The GNTTokenTrader Contract](#withdrawing-tokens-from-the-gnttokentrader-contract)
+  * [Withdrawing Other Tokens From The GNTTokenTrader Contract](#withdrawing-other-tokens-from-the-gnttokentrader-contract)
+* [Market Taker Operations](#market-taker-operations)
+  * [Buying Tokens From GNTTokenTrader Contracts](#buying-tokens-from-gnttokentrader-contracts)
 * [Source Code](#source-code)
 
 <br />
