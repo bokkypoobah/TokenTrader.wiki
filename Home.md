@@ -46,10 +46,10 @@ See [History](https://github.com/bokkypoobah/TokenTrader/wiki/History) for previ
 ## Actions Outstanding
 
 * Completed - Security Testing. [Result Jan 15 2017](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Jan-15-2017-16:19) 
-* Completed - Document usage of the GNTTokenTraderFactory contracts in thi wiki
-* Completed - Announce the [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty).
+* Completed - Document usage of the [GNTTokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory) contracts
+* Completed - Announce the [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
 * Document usage of the TokenTraderFactory and TokenSellerFactory contracts in this wiki
-* Rewrite https://cryptoderivatives.market to use the new contracts.
+* Rewrite https://cryptoderivatives.market to use the new contracts
 * Rewrite https://github.com/bokkypoobah/FindGNTTokenTrader to list the new TokenTraderFactory and TokenSellerFactory contracts
 
 <br />
