@@ -264,7 +264,7 @@ This function is to allow the owner to withdraw tokens OTHER than GNTs that have
 
 ### Buying Tokens From GNTTokenTrader Contracts
 
-To purchase tokens from a GNTTokenTrader contract, [Find The GNTTokenTrader Contract] with the suitable price and with a GNT balance. Send ethers from your Ethereum address using your favourite wallet (e.g. [Ethereum Wallet / Mist](https://github.com/ethereum/mist/releases), [Parity](https://ethcore.io/parity.html) or https://www.myetherwallet.com/). DO NOT send ethers from your exchange (e.g. Poloniex or Kraken) account.
+To purchase tokens from a GNTTokenTrader contract, [Find The GNTTokenTrader Contract](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#how-to-find-gnttokentrader-contracts) with a price suitable to you and with a GNT balance. Send ethers from your Ethereum address using your favourite wallet (e.g. [Ethereum Wallet / Mist](https://github.com/ethereum/mist/releases), [Parity](https://ethcore.io/parity.html) or https://www.myetherwallet.com/). DO NOT send ethers from your exchange (e.g. Poloniex or Kraken) account.
 
 Send a small amount of ethers first and check that the number of tokens you receive is correct. You should see your executed trade in https://cryptoderivatives.market/gnt_trades.html:
 
