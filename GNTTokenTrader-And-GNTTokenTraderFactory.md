@@ -76,11 +76,15 @@ Navigate to https://cryptoderivatives.market/ and the contract addresses are on 
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractCryptoDerivativesMarket.png)
 
+<br />
+
 ### Finding GNTTokenTrader Contracts In Ethereum Wallet
 
 View the GNTTokenTraderFactory contract in Ethereum Wallet (see above). Scroll to the bottom of the page. You may have to click on **Watch contract events** to trigger the loading of the events. In the first event on the page, the GNTTokenTrader address is listed in the field **addr**, and in this case is `0x1a22bb6827dbb7df60a6de726519c2a509271695`.
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractEthereumWallet.png)
+
+<br />
 
 ### Finding GNTTokenTrader Contracts On EtherScan.io
 
@@ -91,6 +95,8 @@ Navigate to https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b
 Click on the **Contract Creation** field in the **To** column to view the GNTTokenTrader contract details as shown below:
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractEtherscanIo2.png)
+
+<br />
 
 ### Finding GNTTokenTrader Contracts On `Geth` Script
 
@@ -127,13 +133,15 @@ View the GNTTokenTraderFactory contract in Ethereum Wallet (see above). You may 
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderVerifyContractEthereumWallet.png)
 
+<br />
+
 ### Verifying GNTTokenTrader Contracts On EtherScan.io
 
 Navigate to https://etherscan.io/ and enter the GNTTokenTrader contract into the search box. In this example I have used the address [0xaf4ace80410fe1274a2244a3714d387c11b020a8](https://etherscan.io/address/0xaf4ace80410fe1274a2244a3714d387c11b020a8). You can view the ether balance in the **ETH Balance** field. You can view the token balance in the **View Token Balances** dropdown. Only the **Golem** token balance is relevant to this GNTTokenTrader contract.
 
-Click on the first address in the **Contract Creator** field - this should be the GNTTokenTraderFactory contract at address [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code). Click on the **Read Contract** tab. In the **verify** field, enter the address of the GNTTokenTrader contract to be verified. In this example I have used the address `0xaf4ace80410fe1274a2244a3714d387c11b020a8` and the results show that this contract is a valid GNTTokenTrader contract with a selling price of 194 / 100000 = 0.00194 ETH per GNT.
-
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderVerifyContractEtherscanIo1.png)
+
+Click on the first address in the **Contract Creator** field - this should be the GNTTokenTraderFactory contract at address [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code). Click on the **Read Contract** tab. In the **verify** field, enter the address of the GNTTokenTrader contract to be verified. In this example I have used the address `0xaf4ace80410fe1274a2244a3714d387c11b020a8` and the results show that this contract is a valid GNTTokenTrader contract with a selling price of 194 / 100000 = 0.00194 ETH per GNT.
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderVerifyContractEtherscanIo1.png)
 
