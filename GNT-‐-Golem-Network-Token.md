@@ -3,10 +3,10 @@
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The GNT Contract In Ethereum Wallet / Mist](#how-to-watch-the-gnt-contract-in-ethereum-wallet--mist)
 * [How To Watch The GNT Token In Ethereum Wallet / Mist](#how-to-watch-the-gnt-token-in-ethereum-wallet--mist)
-* [How To Check Your GNT Token Balance]()
-  * [How To Check Your GNT Token Balance In Ethereum Wallet / Mist]()
-  * [How To Check Your GNT Token Balance In EtherScan.io]()
-* [How To Transfer Your GNT Tokens In Ethereum Wallet / Mist]()
+* [How To Check Your GNT Token Balance](#how-to-check-your-gnt-token-balance)
+  * [How To Check Your GNT Token Balance In Ethereum Wallet / Mist](#how-to-check-your-gnt-token-balance-in-ethereum-wallet--mist)
+  * [How To Check Your GNT Token Balance In EtherScan.io](#how-to-check-your-gnt-token-balance-in-etherscanio)
+* [How To Transfer Your GNT Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-gnt-tokens-in-ethereum-wallet--mist)
 * [The GNT Token Source Code](#the-gnt-token-source-code)
 
 <br />
