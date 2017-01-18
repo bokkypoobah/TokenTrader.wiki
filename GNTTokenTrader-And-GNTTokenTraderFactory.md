@@ -1,8 +1,8 @@
-The GNTTokenTrader contract is the original SellOnly TokenTraderFactory created to support the Golem Network Token that is partially ERC20 compliant. 
+The GNTTokenTrader contract is the original SellOnly TokenTraderFactory deployed on the Ethereum network to support the Golem Network Token (GNT) that is partially ERC20 compliant. 
 
-The Market Maker uses the GNTTokenTraderFactory to create a GNTTokenTrader contract that specifies the price the Market Maker is willing to sell GNTs. The Market Maker then loads the contracts with GNTs.
+A Market Maker uses the GNTTokenTraderFactory to create a GNTTokenTrader contract that specifies the price the Market Maker is willing to sell GNTs. The Market Maker then loads the contracts with GNTs.
 
-The Market Taker simply sends ETHs to the GNTTokenTrader contracts to receive the GNTs at the specified price. The Market Maker later withdraws the ETHs from the GNTTokenTrader contracts.
+A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive the GNTs at the specified price. The Market Maker can later withdraw the ethers from the GNTTokenTrader contracts.
 
 ### Notes
 1. Always test the use of these contracts with small amounts of ethers and/or tokens before committing larger amounts.
