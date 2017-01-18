@@ -5,8 +5,8 @@
 * [Find GNTTokenTrader Contracts](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#how-to-find-gnttokentrader-contracts)
 * [Verify GNTTokenTrader Contracts](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#how-to-verify-gnttokentrader-contracts)
 * [Watch GNTTokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
-* [Maker - List Contract](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#maker---how-to-list-your-contract)
-* [Taker - Trade With Contract](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#taker---how-to-execute-a-trade-against-a-listed-contract)
+* [Maker Operations](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#market-maker-operations)
+* [Taker Operations](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#market-taker-operations)
 * [Source Code](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#source-code)
 
 ### [TokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory)
