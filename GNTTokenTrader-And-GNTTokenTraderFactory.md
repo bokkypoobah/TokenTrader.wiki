@@ -17,6 +17,15 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
 ## Table of contents
 
 * [GNTTokenTrader And GNTTokenTraderFactory Contract Information](#gnttokentrader-and-gnttokentraderfactory-contract-information)
+* [**Market Taker Operations**](#market-taker-operations)
+  * [Buying Tokens From GNTTokenTrader Contracts](#buying-tokens-from-gnttokentrader-contracts)
+* [**Market Maker Operations**](#market-maker-operations)
+  * [Create GNTTokenTrader Contract](#create-gnttokentrader-contract)
+  * [(De)Activate GNTTokenTrader Contract](#deactivate-gnttokentrader-contract)
+  * [Adding Tokens To GNTTokenTrader Contract](#adding-tokens-to-gnttokentrader-contract)
+  * [Withdrawing Ethers From The GNTTokenTrader Contract](#withdrawing-ethers-from-the-gnttokentrader-contract)
+  * [Withdrawing Tokens From The GNTTokenTrader Contract](#withdrawing-tokens-from-the-gnttokentrader-contract)
+  * [Withdrawing Other Tokens From The GNTTokenTrader Contract](#withdrawing-other-tokens-from-the-gnttokentrader-contract)
 * [How To Watch The GNTTokenTraderFactory Contract In Ethereum Wallet / Mist](#how-to-watch-the-gnttokentraderfactory-contract-in-ethereum-wallet--mist)
 * [How To Find GNTTokenTrader Contracts](#how-to-find-gnttokentrader-contracts)
   * [Finding GNTTokenTrader Contracts On CryptoDerivatives.Market](#finding-gnttokentrader-contracts-on-cryptoderivativesmarket)
@@ -27,15 +36,6 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
   * [Verifying GNTTokenTrader Contracts In Ethereum Wallet](#verifying-gnttokentrader-contracts-in-ethereum-wallet)
   * [Verifying GNTTokenTrader Contracts On EtherScan.io](#finding-gnttokentrader-contracts-on-etherscanio)
 * [How To Watch A GNTTokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
-* [**Market Maker Operations**](#market-maker-operations)
-  * [Create GNTTokenTrader Contract](#create-gnttokentrader-contract)
-  * [(De)Activate GNTTokenTrader Contract](#deactivate-gnttokentrader-contract)
-  * [Adding Tokens To GNTTokenTrader Contract](#adding-tokens-to-gnttokentrader-contract)
-  * [Withdrawing Ethers From The GNTTokenTrader Contract](#withdrawing-ethers-from-the-gnttokentrader-contract)
-  * [Withdrawing Tokens From The GNTTokenTrader Contract](#withdrawing-tokens-from-the-gnttokentrader-contract)
-  * [Withdrawing Other Tokens From The GNTTokenTrader Contract](#withdrawing-other-tokens-from-the-gnttokentrader-contract)
-* [**Market Taker Operations**](#market-taker-operations)
-  * [Buying Tokens From GNTTokenTrader Contracts](#buying-tokens-from-gnttokentrader-contracts)
 * [Source Code](#source-code)
 
 <br />
@@ -47,6 +47,104 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
 * TokenTrader Address: `This is generated dynamically by GNTTokenTraderFactory`
 * Taker can buy tokens? `Yes`
 * Taker can sell tokens? `NO` 
+
+<br />
+
+---
+
+## Market Taker Operations
+
+### Buying Tokens From GNTTokenTrader Contracts
+
+To purchase tokens from a GNTTokenTrader contract, [Find The GNTTokenTrader Contract](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#how-to-find-gnttokentrader-contracts) with a price suitable to you and with a GNT balance. Send ethers from your Ethereum address using your favourite wallet (e.g. [Ethereum Wallet / Mist](https://github.com/ethereum/mist/releases), [Parity](https://ethcore.io/parity.html) or https://www.myetherwallet.com/). DO NOT send ethers from your exchange (e.g. Poloniex or Kraken) account.
+
+Send a small amount of ethers first and [Check Your GNT Balance](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-check-your-gnt-token-balance). Confirm the number of tokens you receive is correct. You should also see your executed trade in https://cryptoderivatives.market/gnt_trades.html:
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderExecutedTradeReport.png)
+
+If you send more ethers than there are tokens at the exchange rate, you will receive a refund of the excess ethers you paid back to your address.
+
+<br />
+
+---
+
+## Market Maker Operations
+
+The operations documented below are for use with Ethereum Wallet / Mist.
+
+### Create GNTTokenTrader Contract
+
+* Watch the GNTTokenTraderFactory as described above
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Create Trade Contract**
+* Under **asset - address**, enter the GNT token address [0xa74476443119a942de498590fe1f2454d7d4ac0d](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) as listed in [GNT - Token Contract Information](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#token-contract-information)
+* Under **sell price**, enter the sell price per unit. sellPrice/unit is the ETH rate per GNT. For example `194 / 100,000 = 0.00194` which is `0.00194` ETH per GNT token.
+* Under **units**, enter the units. The recommended value to use is **`100,000`**
+* Under **sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFactoryCreateTradeContract.png)
+* After creating the new GNTTokenTrader contract, use the methods documented above to find and verify your newly created contract. Then add a watch on your new GNTTokenTrader contract using the method documented above.
+
+<br />
+
+### (De)Activate GNTTokenTrader Contract
+
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Activate**
+* Under **sells tokens**, tick the **Yes** checkbox to activate the contract or untick the checkbox to deactivate the contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenActivate.png)
+
+<br />
+
+### Adding Tokens To GNTTokenTrader Contract
+
+To add tokens to the GNTTokenTrader contract, [Transfer Your GNT Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-transfer-your-gnt-tokens-in-ethereum-wallet--mist) to the GNTTokenTrader contract address.
+
+<br />
+
+### Withdrawing Ethers From The GNTTokenTrader Contract
+
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Withdraw**
+* Under **value**, enter the number of ethers to 18 decimal places. e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` ETH
+* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdraw.png)
+
+<br />
+
+### Withdrawing Tokens From The GNTTokenTrader Contract
+
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Withdraw Asset**
+* Under **value**, enter the number of GNTs to 18 decimal places. e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` GNT
+* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdrawAsset.png)
+
+<br />
+
+### Withdrawing Other Tokens From The GNTTokenTrader Contract
+
+This function is to allow the owner to withdraw tokens OTHER than GNTs that have been accidentally sent to the GNTTokenTrader contract.
+
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Withdraw Token**
+* Under **token - address**, enter the address of the token contract. e.g., the address for [Augur REP](https://github.com/bokkypoobah/TokenTrader/wiki/REP-%E2%80%90-Augur#token-contract-information) is [0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5)
+* Under **value**, enter the number of tokens. Note that you will have to take into account the number of decimal places the tokens are denominated in. For Augur REP this is 18 decimal places. e.g., `2340000000000000000` is `2340000000000000000 / 1e18 = 2.34` REP
+* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdrawToken.png)
 
 <br />
 
@@ -173,104 +271,6 @@ The **Golem Network Token** balance requires that you have created a **Watch Tok
 Click on the **SHOW CONTRACT INFO** button. You can now see the functions the Market Maker and Market Taker are able to execute - the details are described in the next two sections.
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreen2.png)
-
-<br />
-
----
-
-## Market Maker Operations
-
-The operations documented below are for use with Ethereum Wallet / Mist.
-
-### Create GNTTokenTrader Contract
-
-* Watch the GNTTokenTraderFactory as described above
-* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
-* Under **Select function**, select **Create Trade Contract**
-* Under **asset - address**, enter the GNT token address [0xa74476443119a942de498590fe1f2454d7d4ac0d](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) as listed in [GNT - Token Contract Information](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#token-contract-information)
-* Under **sell price**, enter the sell price per unit. sellPrice/unit is the ETH rate per GNT. For example `194 / 100,000 = 0.00194` which is `0.00194` ETH per GNT token.
-* Under **units**, enter the units. The recommended value to use is **`100,000`**
-* Under **sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
-* Click on **Execute**, then confirm your transaction.
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFactoryCreateTradeContract.png)
-* After creating the new GNTTokenTrader contract, use the methods documented above to find and verify your newly created contract. Then add a watch on your new GNTTokenTrader contract using the method documented above.
-
-<br />
-
-### (De)Activate GNTTokenTrader Contract
-
-[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
-
-* Under **Select function**, select **Activate**
-* Under **sells tokens**, tick the **Yes** checkbox to activate the contract or untick the checkbox to deactivate the contract
-* Click on **Execute**, then confirm your transaction.
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenActivate.png)
-
-<br />
-
-### Adding Tokens To GNTTokenTrader Contract
-
-To add tokens to the GNTTokenTrader contract, [Transfer Your GNT Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-transfer-your-gnt-tokens-in-ethereum-wallet--mist) to the GNTTokenTrader contract address.
-
-<br />
-
-### Withdrawing Ethers From The GNTTokenTrader Contract
-
-[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
-
-* Under **Select function**, select **Withdraw**
-* Under **value**, enter the number of ethers to 18 decimal places. e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` ETH
-* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
-* Click on **Execute**, then confirm your transaction.
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdraw.png)
-
-<br />
-
-### Withdrawing Tokens From The GNTTokenTrader Contract
-
-[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
-
-* Under **Select function**, select **Withdraw Asset**
-* Under **value**, enter the number of GNTs to 18 decimal places. e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` GNT
-* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
-* Click on **Execute**, then confirm your transaction.
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdrawAsset.png)
-
-<br />
-
-### Withdrawing Other Tokens From The GNTTokenTrader Contract
-
-This function is to allow the owner to withdraw tokens OTHER than GNTs that have been accidentally sent to the GNTTokenTrader contract.
-
-[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
-
-* Under **Select function**, select **Withdraw Token**
-* Under **token - address**, enter the address of the token contract. e.g., the address for [Augur REP](https://github.com/bokkypoobah/TokenTrader/wiki/REP-%E2%80%90-Augur#token-contract-information) is [0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5)
-* Under **value**, enter the number of tokens. Note that you will have to take into account the number of decimal places the tokens are denominated in. For Augur REP this is 18 decimal places. e.g., `2340000000000000000` is `2340000000000000000 / 1e18 = 2.34` REP
-* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
-* Click on **Execute**, then confirm your transaction.
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdrawToken.png)
-
-<br />
-
----
-
-## Market Taker Operations
-
-### Buying Tokens From GNTTokenTrader Contracts
-
-To purchase tokens from a GNTTokenTrader contract, [Find The GNTTokenTrader Contract](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#how-to-find-gnttokentrader-contracts) with a price suitable to you and with a GNT balance. Send ethers from your Ethereum address using your favourite wallet (e.g. [Ethereum Wallet / Mist](https://github.com/ethereum/mist/releases), [Parity](https://ethcore.io/parity.html) or https://www.myetherwallet.com/). DO NOT send ethers from your exchange (e.g. Poloniex or Kraken) account.
-
-Send a small amount of ethers first and [Check Your GNT Balance](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-check-your-gnt-token-balance). Confirm the number of tokens you receive is correct. You should also see your executed trade in https://cryptoderivatives.market/gnt_trades.html:
-
-![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderExecutedTradeReport.png)
-
-If you send more ethers than there are tokens at the exchange rate, you will receive a refund of the excess ethers you paid back to your address.
 
 <br />
 
