@@ -37,6 +37,6 @@
 * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
 
 ### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
-### [Contract Verification](https://github.com/bokkypoobah/TokenTrader/wiki/Contract-Verification)
+
 ### Testing Results
 * [Jan 15 2017](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Jan-15-2017-16:19)
