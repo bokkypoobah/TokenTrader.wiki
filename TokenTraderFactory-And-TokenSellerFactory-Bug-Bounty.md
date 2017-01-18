@@ -18,7 +18,7 @@ If you want to support this bug bounty (and [https://cryptoderivatives.market/](
 <br />
 
 ## Rules And Rewards
-* Bugs that have already been submitted by another user or are already known to BokkyPooBah are not eligible for bounty rewards.
+* Bugs that have already been submitted by another user or are already known to the BokkyPooBah are not eligible for bounty rewards.
 * Public disclosure of a vulnerability makes it ineligible for a bounty.
 * You can deploy the contracts on your private chain for bug hunting. Please respect the Ethereum Mainnet and Testnet and refrain from attacking them.
 * The value of rewards paid out will depend on the severity of the bugs found. Determinations of this amount is at the sole and final discretion of the BokkyPooBah but the BokkyPooBah will be fair.
