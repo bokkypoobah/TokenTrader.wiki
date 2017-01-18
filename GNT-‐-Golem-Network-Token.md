@@ -3,6 +3,10 @@
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The GNT Contract In Ethereum Wallet / Mist](#how-to-watch-the-gnt-contract-in-ethereum-wallet--mist)
 * [How To Watch The GNT Token In Ethereum Wallet / Mist](#how-to-watch-the-gnt-token-in-ethereum-wallet--mist)
+* [How To Check Your GNT Token Balance]()
+  * [How To Check Your GNT Token Balance In Ethereum Wallet / Mist]()
+  * [How To Check Your GNT Token Balance In EtherScan.io]()
+* [How To Transfer Your GNT Tokens In Ethereum Wallet / Mist]()
 * [The GNT Token Source Code](#the-gnt-token-source-code)
 
 <br />
@@ -45,6 +49,24 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Click **OK**
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTWatchToken.png)
+
+<br />
+
+---
+
+## How To Check Your GNT Token Balance
+
+### [How To Check Your GNT Token Balance In Ethereum Wallet / Mist]()
+
+<br />
+
+### How To Check Your GNT Token Balance In EtherScan.io
+
+<br />
+
+---
+
+## How To Transfer Your GNT Tokens In Ethereum Wallet / Mist
 
 <br />
 
