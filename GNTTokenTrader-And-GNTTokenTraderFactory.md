@@ -12,6 +12,10 @@ The Market Taker simply sends ETHs to the GNTTokenTrader contracts to receive th
 
 <br />
 
+If you find this guide useful, please send a donation to [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a).
+
+<br />
+
 ---
 ## Table of contents
 
