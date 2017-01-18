@@ -54,7 +54,7 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
 
 ### Fees
 
-The approximate fees to use these contracts follow, assuming a gas price of 0.00000002 Ether and USD ~ cost @ Jan 19 2017. These fees do not vary with the amount of ethers or tokens traded or transferred.
+The approximate Ethereum transaction fees to use these contracts follow, assuming a gas price of 0.00000002 Ether and USD ~ cost @ Jan 19 2017. These fees do not vary with the amount of ethers or tokens traded or transferred.
 
 Role  | Action | Gas | Cost ETH | Cost USD | Sample Transaction
 ----- | ------ | ---:| --------:| --------:| ------------------
