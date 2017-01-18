@@ -82,6 +82,16 @@ A simpler way to check your GNT balance is to navigate to https://etherscan.io/ 
 
 ## How To Transfer Your GNT Tokens In Ethereum Wallet / Mist
 
+[Watch the GNT Contract](#how-to-watch-the-gnt-contract-in-ethereum-wallet--mist) and [Watch the GNT Token](#how-to-watch-the-gnt-token-in-ethereum-wallet--mist) as described above. View the GNT contract, click on **SHOW CONTRACT INFO**. In the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select the **Transfer** function
+* Under **to**, enter the address you want to transfer your tokens to
+* Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified with 18 decimal places. e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` GNTs
+* Under **Execute from**, select the account you want to transfer your tokens from
+* Click on **Execute**, then confirm your transaction
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTransferTokens.png)
+
 <br />
 
 ---
