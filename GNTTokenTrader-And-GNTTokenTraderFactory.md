@@ -164,11 +164,13 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 If you now click on the newly created Watch Contract entry, you will see a screen like the following:
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreen1.png)
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreen1.png)
 
-You can see the methods the Market Maker and Market Taker are able to execute - the details are described in the next two sections.
+The **Golem Network Token** balance requires that you have created a **Watch Token** entry for the Golem Network Token as described in [How To Watch The GNT Token In Ethereum Wallet / Mist](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-watch-the-gnt-token-in-ethereum-wallet--mist).
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreen2.png)
+Click on the **SHOW CONTRACT INFO** button. You can now see the functions the Market Maker and Market Taker are able to execute - the details are described in the next two sections.
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreen2.png)
 
 <br />
 
