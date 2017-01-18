@@ -68,6 +68,10 @@ Under **Balance of**, enter the address you want to check the token balance of. 
 
 ### How To Check Your GNT Token Balance In EtherScan.io
 
+Navigate to https://etherscan.io/, select the menu **TOKEN** -> **View Tokens**. Select [GOLEM](https://etherscan.io/token/Golem). Select the **Read Contract** tab. In the **balanceOf** field, enter the address you want to check the token balance of. Click Query:
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTCheckTokenBalanceEtherScanIo.png)
+
 <br />
 
 ---
