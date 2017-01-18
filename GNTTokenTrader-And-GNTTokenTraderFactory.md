@@ -43,7 +43,7 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
 ---
 ## GNTTokenTrader And GNTTokenTraderFactory Contract Information
 
-* GNTTokenTraderFactory **Mainnet** Address: [`0xc4af56cd5254aef959d4bce2f75874007808b701`](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code)
+* GNTTokenTraderFactory Address: [`0xc4af56cd5254aef959d4bce2f75874007808b701`](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code)
 * TokenTrader Address: `This is generated dynamically by GNTTokenTraderFactory`
 * Taker can buy tokens? `Yes`
 * Taker can sell tokens? `NO` 
