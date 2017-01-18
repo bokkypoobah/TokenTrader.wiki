@@ -74,7 +74,7 @@ Navigate to https://etherscan.io/, select the menu **TOKEN** -> **View Tokens**.
 
 A simpler way to check your GNT balance is to navigate to https://etherscan.io/ and enter your address into the search box, then press ENTER. Then click on the **View Token Balances** dropdown:
 
-https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTCheckTokenBalanceEtherScanIoAddress.png
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTCheckTokenBalanceEtherScanIoAddress.png)
 
 <br />
 
