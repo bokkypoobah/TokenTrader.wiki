@@ -205,19 +205,8 @@ Click on the **SHOW CONTRACT INFO** button. You can now see the functions the Ma
 ---
 
 ## Market Taker Operations
-  * Buying Tokens From GNTTokenTrader Contracts
 
-<br />
-
----
-
-TokenTrader has the following methods:
-
-## `createTradeContract(...)`
-`createTradeContract(address _asset, uint256 _buyPrice, uint256 _sellPrice, uint256 _units, bool _buysTokens, bool _sellsTokens)`
-
-## `verify(...)`
-`verify(address tradeContract)`
+### Buying Tokens From GNTTokenTrader Contracts
 
 <br />
 
