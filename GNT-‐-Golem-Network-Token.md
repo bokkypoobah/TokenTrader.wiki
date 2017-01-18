@@ -58,6 +58,12 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ### How To Check Your GNT Token Balance In Ethereum Wallet / Mist
 
+[Watch the GNT Contract](#how-to-watch-the-gnt-contract-in-ethereum-wallet--mist) and [Watch the GNT Token](#how-to-watch-the-gnt-token-in-ethereum-wallet--mist) as described above. View the GNT contract, click on **SHOW CONTRACT INFO**. In the **READ FROM CONTRACT** section:
+
+Under **Balance of**, enter the address you want to check the token balance of. The token balance will be displayed with 18 decimal places. E.g., `806451612903225800000` is `806451612903225800000 / 1e18 = 0.8064516129032258` GNTs:
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTCheckTokenBalance.png)
+
 <br />
 
 ### How To Check Your GNT Token Balance In EtherScan.io
