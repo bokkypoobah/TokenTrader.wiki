@@ -10,6 +10,8 @@ There are two types of these contracts:
 * [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader) - Market **Maker** can **buy and/or sell** digital assets for ethers.
 * [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller) - Market **Maker** can **only sell** digital asset for ethers.
 
+There is also a soon-to-be-deprecated [GNTTokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/blob/3d5b4d69ad1be5816fd39b74bd0a40e7c31a2de0/contracts/TokenSellerFactory) contract deployed at [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code). This is the contract supported by the current https://cryptoderivatives.market/ site.
+
 You can find a list of compatible ERC20-compliant digital assets in [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens). A testing token has also been deployed to Testnet.
 
 The addresses of the latest contracts deployed on Jan 15 2017 are:
@@ -22,6 +24,10 @@ The addresses of the latest contracts deployed on Jan 15 2017 are:
   * [TestERC20Token.sol](https://github.com/bokkypoobah/TokenTrader/blob/f3e861ceaa0b9b98ba6003317ba3ef11c0d0e451/contracts/TestERC20Token.sol) at [0x8d569cc1632da880b5fce4766c499e68a50eff0f](https://testnet.etherscan.io/address/0x8d569cc1632da880b5fce4766c499e68a50eff0f#code).
   * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) at [0xc6f2afa746447f62f90042e95e49ce31dc7dcea1](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code).
   * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenSellerFactory.sol) at [0xad2b88af8f0bba78c47de71b994324b11227827b](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code).
+
+These new TokenTrader(Factory) and TokenSeller(Factory) can be used currently but do not have a listing mechanism yet. https://cryptoderivatives.market/ will be upgrade soon to support these contracts.
+
+A [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) on the TokenTrader(Factory) and TokenSeller(Factory) is currently active.
 
 See [History](https://github.com/bokkypoobah/TokenTrader/wiki/History) for previous deployments.
 
