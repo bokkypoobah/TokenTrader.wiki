@@ -27,7 +27,7 @@ The addresses of the latest contracts deployed on Jan 15 2017 are:
 
 These new TokenTrader(Factory) and TokenSeller(Factory) can be used currently but do not have a listing mechanism yet. https://cryptoderivatives.market/ will be upgrade soon to support these contracts.
 
-A [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) on the TokenTrader(Factory) and TokenSeller(Factory) is currently active.
+A [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) on the TokenTrader(Factory) and TokenSeller(Factory) contracts is currently active.
 
 See [History](https://github.com/bokkypoobah/TokenTrader/wiki/History) for previous deployments.
 
