@@ -230,6 +230,15 @@ To add tokens to the GNTTokenTrader contract, [Transfer Your GNT Tokens](https:/
 
 ### Withdrawing Tokens From The GNTTokenTrader Contract
 
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Withdraw Asset**
+* Under **value**, enter the number of GNTs to 18 decimal places. e.g., 1230000000000000000 is 1230000000000000000 / 1e18 = 1.23 GNT
+* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdrawAsset.png)
+
 <br />
 
 ### Withdrawing Other Tokens From The GNTTokenTrader Contract
