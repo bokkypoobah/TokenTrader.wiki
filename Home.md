@@ -35,14 +35,6 @@ See [History](https://github.com/bokkypoobah/TokenTrader/wiki/History) for previ
 
 ---
 
-**Table of contents**
-
-* [Actions Outstanding](https://github.com/bokkypoobah/TokenTrader/wiki#actions-outstanding)
-
-<br />
-
----
-
 ## Actions Outstanding
 
 * Completed - Security Testing. [Result Jan 15 2017](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Jan-15-2017-16:19) 
