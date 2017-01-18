@@ -13,6 +13,17 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
 
 <br />
 
+### Fees
+
+The fees to use these contracts follow, assuming a gas price of 0.00000002 Ether:
+
+Role | Action | Gas | Cost ETH | Sample Transaction
+---- | ------ | ---:| --------:| ------------------
+Taker| Buy Token | 40874 | 0.00081748 | [0x78e4ca4a...](https://etherscan.io/tx/0x78e4ca4af8de36fb5c9729249581f6b86bfd4799e3a8f0edbfbd57805560cb9f)
+Maker| Create Sale Contract | 761317 | 0.031213997 | [0x6feb16a4...](https://etherscan.io/tx/0x6feb16a41c68d1a94bdbaf5308692fd94981ef01a6362c25a54a287f884345b8)
+
+<br />
+
 ---
 ## Table of contents
 
