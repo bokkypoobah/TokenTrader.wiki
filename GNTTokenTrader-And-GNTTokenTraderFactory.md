@@ -22,7 +22,9 @@ The Market Taker simply sends ETHs to the GNTTokenTrader contracts to receive th
   * [Finding GNTTokenTrader Contracts In Ethereum Wallet](#finding-gnttokentrader-contracts-in-ethereum-wallet)
   * [Finding GNTTokenTrader Contracts On EtherScan.io](#finding-gnttokentrader-contracts-on-etherscanio)
   * [Finding GNTTokenTrader Contracts On `Geth` Script](#finding-gnttokentrader-contracts-on-geth-script)
-
+* [How To Verify GNTTokenTrader Contracts](#how-to-verify-gnttokentrader-contracts)
+  * [Verifying GNTTokenTrader Contracts In Ethereum Wallet](#verifying-gnttokentrader-contracts-in-ethereum-wallet)
+  * [Verifying GNTTokenTrader Contracts On EtherScan.io](#finding-gnttokentrader-contracts-on-etherscanio)
 * [How To Watch A GNTTokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
 * Market Maker
   * Create GNTTokenTrader Contract
@@ -112,6 +114,20 @@ Here is some sample output from https://github.com/bokkypoobah/FindGNTTokenTrade
     11,0x42be3b481f25b0148cd1a144d8ca22cda5b677e7,TRUE,2.33,9.00E-12
     2,0x4104e4b12e73bc99dd4f20a39525d07aa395c0d4,TRUE,3,1794.833333
     19,0x593fd4a14f64282891a1369442462361a1908b01,TRUE,3.75,900
+
+<br />
+
+---
+
+## How To Verify GNTTokenTrader Contracts
+
+### Verifying GNTTokenTrader Contracts In Ethereum Wallet
+
+View the GNTTokenTraderFactory contract in Ethereum Wallet (see above). Scroll to the bottom of the page. You may have to click on **Watch contract events** to trigger the loading of the events. In the first event on the page, the GNTTokenTrader address is listed in the field **addr**, and in this case is `0x1a22bb6827dbb7df60a6de726519c2a509271695`.
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFindContractEthereumWallet.png)
+
+### Verifying GNTTokenTrader Contracts On EtherScan.io
 
 <br />
 
