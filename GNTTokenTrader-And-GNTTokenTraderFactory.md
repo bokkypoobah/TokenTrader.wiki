@@ -123,7 +123,7 @@ Here is some sample output from https://github.com/bokkypoobah/FindGNTTokenTrade
 
 ### Verifying GNTTokenTrader Contracts In Ethereum Wallet
 
-View the GNTTokenTraderFactory contract in Ethereum Wallet (see above). Scroll to the bottom of the page. You may have to click on **Watch contract events** to trigger the loading of the events. In the first event on the page, the GNTTokenTrader address is listed in the field **addr**, and in this case is `0x1a22bb6827dbb7df60a6de726519c2a509271695`.
+View the GNTTokenTraderFactory contract in Ethereum Wallet (see above). You may have to click on **SHOW CONTRACT INFO**. In the **READ FROM CONTRACT** section, enter the address of the GNTTokenTrader contract you want to verify. I have used `0x1a22bb6827dbb7df60a6de726519c2a509271695` in the following screen. The status of the contract at the address entered will be displayed.
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderVerifyContractEthereumWallet.png)
 
