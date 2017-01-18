@@ -220,7 +220,7 @@ To add tokens to the GNTTokenTrader contract, [Transfer Your GNT Tokens](https:/
 [Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
 
 * Under **Select function**, select **Withdraw**
-* Under **value**, enter the number of ethers to 18 decimal places. e.g., 1230000000000000000 is 1230000000000000000 / 1e18 = 1.23 ETH
+* Under **value**, enter the number of ethers to 18 decimal places. e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` ETH
 * Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
 * Click on **Execute**, then confirm your transaction.
 
@@ -233,7 +233,7 @@ To add tokens to the GNTTokenTrader contract, [Transfer Your GNT Tokens](https:/
 [Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
 
 * Under **Select function**, select **Withdraw Asset**
-* Under **value**, enter the number of GNTs to 18 decimal places. e.g., 1230000000000000000 is 1230000000000000000 / 1e18 = 1.23 GNT
+* Under **value**, enter the number of GNTs to 18 decimal places. e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` GNT
 * Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
 * Click on **Execute**, then confirm your transaction.
 
@@ -242,6 +242,18 @@ To add tokens to the GNTTokenTrader contract, [Transfer Your GNT Tokens](https:/
 <br />
 
 ### Withdrawing Other Tokens From The GNTTokenTrader Contract
+
+This function is to allow the owner to withdraw tokens OTHER than GNTs that have been accidentally sent to the GNTTokenTrader contract.
+
+[Watch the GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist) as described above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Withdraw Token**
+* Under **token - address**, enter the address of the token contract. e.g., the address for [Augur REP](https://github.com/bokkypoobah/TokenTrader/wiki/REP-%E2%80%90-Augur#token-contract-information) is [0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5)
+* Under **value**, enter the number of tokens. Note that you will have to take into account the number of decimal places the tokens are denominated in. For Augur REP this is 18 decimal places. e.g., `2340000000000000000` is `2340000000000000000 / 1e18 = 2.34` REP
+* Under **Execute from**, select your account that is the owner of this GNTTokenTrader contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenWithdrawToken.png)
 
 <br />
 
