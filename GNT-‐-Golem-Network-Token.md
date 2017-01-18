@@ -56,7 +56,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ## How To Check Your GNT Token Balance
 
-### [How To Check Your GNT Token Balance In Ethereum Wallet / Mist]()
+### How To Check Your GNT Token Balance In Ethereum Wallet / Mist
 
 <br />
 
