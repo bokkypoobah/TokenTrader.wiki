@@ -67,7 +67,7 @@ Maker | Withdraw Ethers From Contract | 30516 | 0.00061032 | $0.0062 | [0xf70bbf
 Maker | Withdraw Tokens From Contract | 39504 | 0.00079008 | $0.008 | [0x3bf83f5e...](https://etherscan.io/tx/0x3bf83f5e949f99e8085f9d24b47fd890dcee3d1f5ffb568dda19f49ef6820d18)
 Maker | Withdraw Other Tokens From Contract | | | | No sample yet
 
-Compare these fees with other exchanges, and remember to send some of your huge savings in feesto [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) to help keep this site running.
+Compare these fees with other exchanges, and remember to send some of your huge savings in fees to [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) to help keep this site running.
 
 <br />
 
