@@ -179,6 +179,8 @@ Click on the **SHOW CONTRACT INFO** button. You can now see the functions the Ma
 
 ## Market Maker Operations
 
+The operations documented below are for use with Ethereum Wallet / Mist.
+
 ### Create GNTTokenTrader Contract
 
 * Watch the GNTTokenTraderFactory as described above
@@ -189,11 +191,21 @@ Click on the **SHOW CONTRACT INFO** button. You can now see the functions the Ma
 * Under **units**, enter the units. The recommended value to use is **`100,000`**
 * Under **sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
 * Click on **Execute**, then confirm your transaction.
+
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFactoryCreateTradeContract.png)
+* After creating the new GNTTokenTrader contract, use the methods documented above to find and verify your newly created contract. Then add a watch on your new GNTTokenTrader contract using the method documented above.
 
 <br />
 
 ### (De)Activate GNTTokenTrader Contract
+
+To activate or deactivate your GNTTokenTrader contract, add a watch on your GNTTokenTrader contract using the method documented above. View the contract and under the **WRITE TO CONTRACT** section:
+
+* Under **Select function**, select **Activate**
+* Under **sells tokens**, tick the **Yes** checkbox to activate the contract or untick the checkbox to deactivate the contract
+* Click on **Execute**, then confirm your transaction.
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderWatchContractScreenActivate.png)
 
 <br />
 
