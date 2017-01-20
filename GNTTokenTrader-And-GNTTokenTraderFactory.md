@@ -120,6 +120,18 @@ When the Market Taker sends ethers to the GNTTokenTrader contract, the `function
     }
 ```
 
+The code above has the effect of:
+
+1. Transferring `numberOfEthersSentByTaker x sellPrice / units` tokens to the Taker's account
+2. Transferring `numberOfEthersSentByTaker` to the Maker's contract
+3. If there are insufficient tokens in the Maker's contract, the number of tokens transferred to the Taker's account will be limited by this amount. The excess amount of ethers over the amount required to purchase the limited number of tokens in the contract will be sent back to the Taker's account
+
+So, if `sellPrice` is `194` and `units` is `100,000`, the effective price is `0.00194` ETH per GNT. If if `sellPrice` is `1939` and `units` is `1,000,000`, the effective price is `0.001939` ETH per GNT.
+
+<br />
+
+---
+
 ## Market Maker Operations
 
 The operations documented below are for use with Ethereum Wallet / Mist.
