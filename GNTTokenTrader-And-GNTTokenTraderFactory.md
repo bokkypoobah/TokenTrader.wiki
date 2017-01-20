@@ -87,9 +87,9 @@ If you send more ethers than there are tokens owned by the contract at the excha
 
 <br />
 
----
-
 ### The Price Calculations
+
+When the Market Taker sends ethers to the GNTTokenTrader contract, the `function () payable` in the code below is called. This function then calls `function buy() payable`.
 
 ```javascript
     //user buys token with ETH
