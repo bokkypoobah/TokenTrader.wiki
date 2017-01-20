@@ -19,6 +19,7 @@ A Market Taker simply sends ethers to the GNTTokenTrader contracts to receive th
 * [**Fees**](#fees)
 * [**Market Taker Operations**](#market-taker-operations)
   * [Buying Tokens From GNTTokenTrader Contracts](#buying-tokens-from-gnttokentrader-contracts)
+  * [The Price Calculations](#the-price-calculations)
 * [**Market Maker Operations**](#market-maker-operations)
   * [Create GNTTokenTrader Contract](#create-gnttokentrader-contract)
   * [(De)Activate GNTTokenTrader Contract](#deactivate-gnttokentrader-contract)
