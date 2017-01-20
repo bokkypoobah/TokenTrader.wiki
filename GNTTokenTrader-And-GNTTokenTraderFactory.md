@@ -122,7 +122,7 @@ When the Market Taker sends ethers to the GNTTokenTrader contract, the `function
 
 The code above has the effect of:
 
-1. Transferring `numberOfEthersSentByTaker x sellPrice / units` tokens to the Taker's account
+1. Transferring `numberOfEthersSentByTaker / sellPrice x units` tokens to the Taker's account
 2. Transferring `numberOfEthersSentByTaker` to the Maker's contract
 3. If there are insufficient tokens in the Maker's contract, the number of tokens transferred to the Taker's account will be limited by this amount. The excess amount of ethers over the amount required to purchase the limited number of tokens in the contract will be sent back to the Taker's account
 
