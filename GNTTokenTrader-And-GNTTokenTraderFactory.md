@@ -82,11 +82,42 @@ Send a small amount of ethers first and [Check Your GNT Balance](https://github.
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderExecutedTradeReport.png)
 
-If you send more ethers than there are tokens at the exchange rate, you will receive a refund of the excess ethers you paid back to your address.
+If you send more ethers than there are tokens owned by the contract at the exchange rate, you will receive a refund of the excess ethers you paid back to your address.
 
 <br />
 
 ---
+
+### The Price Calculations
+
+```javascript
+    //user buys token with ETH
+    function buy() payable {
+        if(sellsTokens || msg.sender == owner) 
+        {
+            uint order   = msg.value / sellPrice; 
+            uint can_sell = ERC20(asset).balanceOf(address(this)) / units;
+
+            if(order > can_sell)
+            {
+                uint256 change = msg.value - (can_sell * sellPrice);
+                order = can_sell;
+                if(!msg.sender.send(change)) throw;
+            }
+
+            if(order > 0) {
+                if(!ERC20(asset).transfer(msg.sender,order * units)) throw;
+            }
+            UpdateEvent();
+        }
+        else if(!msg.sender.send(msg.value)) throw;  // return user funds if the contract is not selling
+    }
+
+    // sending ETH to contract sells GNT to user
+    function () payable {
+        buy();
+    }
+```
 
 ## Market Maker Operations
 
