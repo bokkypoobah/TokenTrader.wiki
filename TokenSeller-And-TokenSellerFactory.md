@@ -96,8 +96,8 @@ TokenSellerFactory has the following methods:
 ## Source Code
 
 Following is the source code for **TokenSellerFactory** contract (which includes **TokenSeller**) on:
-* Mainnet - [0x49ecdc2ca8052a73f2d785b635db0ea711da9423](https://etherscan.io/address/0x49ecdc2ca8052a73f2d785b635db0ea711da9423#code)
-* Testnet - [0xad2b88af8f0bba78c47de71b994324b11227827b](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code)
+* Mainnet - [0x49ecdc2ca8052a73f2d785b635db0ea711da9423](https://etherscan.io/address/0x49ecdc2ca8052a73f2d785b635db0ea711da9423#code) - ** DO NOT USE THIS AS I WILL BE REDEPLOYING WITH A BUG FIX**
+* Testnet - [0xad2b88af8f0bba78c47de71b994324b11227827b](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code) - ** DO NOT USE THIS AS I WILL BE REDEPLOYING WITH A BUG FIX**
 
 ```javascript
 pragma solidity ^0.4.4;
@@ -261,7 +261,7 @@ contract TokenSeller is Owned {
             if (order > 0) {
                 if(!ERC20Partial(asset).transfer(msg.sender, order * units)) throw;
             }
-            TakerBoughtAsset(msg.sender, msg.value, order * units, change);
+            TakerBoughtAsset(msg.sender, msg.value, change, order * units);
         }
         // Return user funds if the contract is not selling
         else if (!msg.sender.send(msg.value)) throw;
