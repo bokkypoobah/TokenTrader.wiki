@@ -141,7 +141,7 @@ The operations documented below are for use with Ethereum Wallet / Mist.
 * [Watch the GNTTokenTraderFactory contract](#how-to-watch-the-gnttokentraderfactory-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
 * Under **Select function**, select **Create Trade Contract**
-* Under **asset - address**, enter the GNT token address [0xa74476443119a942de498590fe1f2454d7d4ac0d](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) as listed in [GNT - Token Contract Information](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#token-contract-information)
+* Under **asset - address**, enter the GNT token address `0xa74476443119a942de498590fe1f2454d7d4ac0d` as listed in [GNT - Token Contract Information](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#token-contract-information)
 * Under **sell price**, enter the sell price per unit. sellPrice/unit is the ETH rate per GNT. For example `194 / 100,000 = 0.00194` which is `0.00194` ETH per GNT token.
 * Under **units**, enter the units. The recommended value to use is **`100,000`**
 * Under **sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
@@ -161,6 +161,7 @@ Address | asset | sellPrice |   units | ETH per GNT
 [`0x45ff5e9d...`](https://etherscan.io/address/0x45ff5e9dc324550d18c68339f094d2bff72ff771) | [`0xa7447644...`](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code) | `193` | `100000` | `0.00193000`
 [`0x32ed5652...`](https://etherscan.io/address/0x32ed565290420e48585112d86be0e87b0827edd2) | [`0xa7447644...`](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code) | `2109` | `999977` | `0.00210905`
 [`0x66712798...`](https://etherscan.io/address/0x66712798c40f87ea35fb6627c6b543916bbef13a) | [`0xa7447644...`](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code) | `190` | `90000` | `0.00211111`
+(sample) | [`0xa7447644...`](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code) | `2345` | `1000000` | `0.00234500`
 
 Note that asset must always be the GNT contract address which is [`0xa74476443119a942de498590fe1f2454d7d4ac0d`](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code).
 
