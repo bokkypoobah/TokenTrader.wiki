@@ -151,7 +151,7 @@ The operations documented below are for use with Ethereum Wallet / Mist.
 * After creating the new GNTTokenTrader contract:
   * [Find your new GNTTokenTrader contract](#how-to-find-gnttokentrader-contracts)
   * [Verify your new GNTTokenTrader contract](#how-to-verify-gnttokentrader-contracts)
-  * [Watch your new GNTTokenTrader contract](#how-to-watch-the-gnttokentraderfactory-contract-in-ethereum-wallet--mist)
+  * [Watch your new GNTTokenTrader contract](#how-to-watch-a-gnttokentrader-contract-in-ethereum-wallet--mist)
   * [Transfer GNT tokens to your new GNTTokenTraderContract](#adding-tokens-to-gnttokentrader-contract)
 
 Here are some sample contracts. Enter the contract address into the [GNTTokenTraderFactory](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#readContract) **verify** field and click **Query** to view the contract data:
