@@ -150,6 +150,13 @@ The operations documented below are for use with Ethereum Wallet / Mist.
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTokenTraderFactoryCreateTradeContract.png)
 * After creating the new GNTTokenTrader contract, use the methods documented above to find and verify your newly created contract. Then add a watch on your new GNTTokenTrader contract using the method documented above.
 
+Here are some sample contracts. Enter the contract address into the [GNTTokenTraderFactory](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#readContract) **verify** field and click **Query** to view the contract data:
+
+Address | asset (GNT contract address | sellPrice |   units | ETH per GNT
+------- | ----------------------------| ---------:| -------:| -----------:
+[0x45ff5e9dc324550d18c68339f094d2bff72ff771](https://etherscan.io/address/0x45ff5e9dc324550d18c68339f094d2bff72ff771) | [0xa74476443119a942de498590fe1f2454d7d4ac0d](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code) | 193 | 100000 | 0.00193
+[0x32ed565290420e48585112d86be0e87b0827edd2](https://etherscan.io/address/0x32ed565290420e48585112d86be0e87b0827edd2) | [0xa74476443119a942de498590fe1f2454d7d4ac0d](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code) | 2109 | 999977 | 0.00210905
+
 <br />
 
 ### (De)Activate GNTTokenTrader Contract
