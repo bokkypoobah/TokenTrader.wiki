@@ -18,7 +18,7 @@ Run the following in a separate terminal window:
 # Testing Details
 
 * [01_deployERC20Token.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/01_deployERC20Token.sh)
-  * Deploys test ERC20 tokens A, B and C. This contract is not being tested, it is just used for testing.
+  * Deploys test ERC20 tokens A, B and C. This contract is not being tested, it is just used for testing
   * Sets up accounts 0, 1 and 2 with 1000 tokens
   * Results in [tokenResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/tokenResults.txt), details in [tokenOutput.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/tokenOutput.txt)
 * [02_deployTokenTraderFactory.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/02_deployTokenTraderFactory.sh)
@@ -31,9 +31,9 @@ Run the following in a separate terminal window:
 * [03_executeOrder.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/03_executeOrder.sh)
   * Results in [executionResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/executionResults.txt), details in [executionOutput.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/executionOutput.txt)
 * [04_testOther.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/04_testOther.sh)
-  * Results in [otherResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/otherResults.txt), details in [otherOutput.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/otherOutput.txt).
+  * Results in [otherResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/otherResults.txt), details in [otherOutput.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/otherOutput.txt)
 * [05_checkEvents.sh](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/05_checkEvents.sh)
-  * Results in [eventResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/eventResults.txt), details in [eventOutput.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/eventOutput.txt).
+  * Results in [eventResults.txt](https://github.com/bokkypoobah/TokenTrader/blob/master/testing/test_20170125_0829/eventResults.txt)
 
 Note:
 * Balances are checked to 0.01 differences so I can ignore the minute changes due to gas cost.
