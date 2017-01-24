@@ -92,6 +92,8 @@ A simpler way to check your GNT balance is to navigate to https://etherscan.io/ 
 
 ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTransferTokens.png)
 
+* If you want to transfer all of your token balance, [Check Your GNT Token Balance In Ethereum Wallet / Mist](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-check-your-gnt-token-balance-in-ethereum-wallet--mist). Copy the **balance of** amount and paste it into the **value** field in the screen above.
+
 <br />
 
 ---
