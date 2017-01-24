@@ -1,1 +1,1 @@
-The testing scripts and results are available in testing/test_20170125_0829.
+The testing scripts and results are available in [testing/test_20170125_0829](https://github.com/bokkypoobah/TokenTrader/tree/master/testing/test_20170125_0829).
