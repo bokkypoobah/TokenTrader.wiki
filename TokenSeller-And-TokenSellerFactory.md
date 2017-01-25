@@ -24,8 +24,8 @@ The user that executes a trade against a smart contract is called the market **T
 ---
 ## TokenSeller And TokenSellerFactory Contract Information
 
-* TokenSellerFactory **Mainnet** Address: [`0x49ecdc2ca8052a73f2d785b635db0ea711da9423`](https://etherscan.io/address/0x49ecdc2ca8052a73f2d785b635db0ea711da9423#code)
-* TokenSellerFactory Testnet Address: [`0xad2b88af8f0bba78c47de71b994324b11227827b`](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code)
+* TokenSellerFactory **Mainnet** Address: [`0x8a628e600c9e170a73cc140b5f5770bd05f102e3`](https://etherscan.io/address/0x8a628e600c9e170a73cc140b5f5770bd05f102e3#code)
+* TokenSellerFactory Testnet Address: [`0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7`](https://testnet.etherscan.io/address/0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7#code)
 * TokenSeller Address: `This is generated dynamically by TokenSellerFactory`
 * Maker can buy tokens? `No`
 * Maker can sell tokens? `Yes` 
