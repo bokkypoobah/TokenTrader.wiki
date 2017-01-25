@@ -167,6 +167,10 @@ The [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff
 
 
 To be deployed to Testnet:
+* [TestERC20Token.sol](https://github.com/bokkypoobah/TokenTrader/blob/d12e5a16f9ec8c99d0706e814a2f4b778eb86463/contracts/TestERC20Token.sol) to [0x583cbbb8a8443b38abcc0c956bece47340ea1367](https://testnet.etherscan.io/address/0x583cbbb8a8443b38abcc0c956bece47340ea1367#code):
+  * Name: BokkyPooBah Test Token
+  * Symbol: BOKKY
+  * Decimals: 18
 * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenTraderFactory.sol) to [0x??]()
 * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenSellerFactory.sol) to [0x??]()
 
