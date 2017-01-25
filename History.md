@@ -171,8 +171,9 @@ To be deployed to Testnet:
   * Name: BokkyPooBah Test Token
   * Symbol: BOKKY
   * Decimals: 18
-* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenTraderFactory.sol) to [0x??]()
-* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenSellerFactory.sol) to [0x??]()
+  * Simply send a Testnet ETH to the contract address and receive the equivalent numbers of Testnet BOKKIES
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenTraderFactory.sol) to [0x17ffa2733ed84daacb340016c9ae2feeff196308](https://testnet.etherscan.io/address/0x17ffa2733ed84daacb340016c9ae2feeff196308#code)
+* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenSellerFactory.sol) to [0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7](https://testnet.etherscan.io/address/0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7#code)
 
 Deployed the following to Mainnet:
 
