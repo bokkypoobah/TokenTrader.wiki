@@ -100,8 +100,8 @@ TokenTrader has the following methods:
 ## Source Code
 
 Following is the source code for the **TokenTraderFactory** contract (which includes **TokenTrader**) on:
-* Mainnet - [0x03563574b3839e2cdd6281d8741497ba82fd6739](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code)
-* Testnet - [0xc6f2afa746447f62f90042e95e49ce31dc7dcea1](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code)
+* Mainnet - [0xa9fba193140acb3dbae1da75d4a466cdd314d036](https://etherscan.io/address/0xa9fba193140acb3dbae1da75d4a466cdd314d036#code)
+* Testnet - [0x17ffa2733ed84daacb340016c9ae2feeff196308](https://testnet.etherscan.io/address/0x17ffa2733ed84daacb340016c9ae2feeff196308#code)
 
 ```javascript
 pragma solidity ^0.4.4;
