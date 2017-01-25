@@ -1,16 +1,17 @@
 A bug bounty is on offer for bugs in the following smart contracts:
 
-* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/1328590fa6f26f15100774b04f1da14c459d707a/contracts/TokenTraderFactory.sol) (379 lines of code) that has been deployed to [Testnet](https://testnet.etherscan.io/address/0xc6f2afa746447f62f90042e95e49ce31dc7dcea1#code) and [Mainnet](https://etherscan.io/address/0x03563574b3839e2cdd6281d8741497ba82fd6739#code).
-* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/ed9ed40e795f8fd0fb0620334bc19a5460b0315b/contracts/TokenSellerFactory.sol) (283 lines of code) that has been deployed to [Testnet](https://testnet.etherscan.io/address/0xad2b88af8f0bba78c47de71b994324b11227827b#code) and [Mainnet](https://etherscan.io/address/0x49ecdc2ca8052a73f2d785b635db0ea711da9423#code) - **A bug fixed version will soon be redeployed to Testnet and Mainnet**.
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenTraderFactory.sol) (443 lines of code) that has been deployed to **Mainnet** at [0xa9fba193140acb3dbae1da75d4a466cdd314d036](https://etherscan.io/address/0xa9fba193140acb3dbae1da75d4a466cdd314d036#code) and Testnet at [0x17ffa2733ed84daacb340016c9ae2feeff196308](https://testnet.etherscan.io/address/0x17ffa2733ed84daacb340016c9ae2feeff196308#code)
+* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenSellerFactory.sol) (311 lines of code) that has been deployed to **Mainnet** at [0x8a628e600c9e170a73cc140b5f5770bd05f102e3](https://etherscan.io/address/0x8a628e600c9e170a73cc140b5f5770bd05f102e3#code) and Testnet at [0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7](https://testnet.etherscan.io/address/0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7#code)
 
-If you want to test the contracts above on Testnet, I have deployed a [TestERC20Token](https://github.com/bokkypoobah/TokenTrader/blob/f3e861ceaa0b9b98ba6003317ba3ef11c0d0e451/contracts/TestERC20Token.sol) at [0x8d569cc1632da880b5fce4766c499e68a50eff0f](https://testnet.etherscan.io/address/0x8d569cc1632da880b5fce4766c499e68a50eff0f#code). Simply send some Testnet ethers to the test token and your account will receive a 1-to-1 equivalent test token.
+If you want to test the contracts above on Testnet, I have deployed a [TestERC20Token](https://github.com/bokkypoobah/TokenTrader/blob/d12e5a16f9ec8c99d0706e814a2f4b778eb86463/contracts/TestERC20Token.sol) at [0x583cbbb8a8443b38abcc0c956bece47340ea1367](https://testnet.etherscan.io/address/0x583cbbb8a8443b38abcc0c956bece47340ea1367#code). Send some Testnet ethers to the test token contract and your account will receive the equivalent number of Testnet BOKKY tokens.
 
 <br />
 
-## The Bug Bounty
+## The Bug Bounty - 105 ETH Reward
 The maximum reward paid under this bounty is **50 ethers** for bugs that would result in the loss of ethers and/or tokens. In addition to the bounty reward, you will be entered into The BokkyPooBah Hall of Fame.
 
-This amount will be supplemented by any donations to the [https://cryptoderivatives.market/](https://cryptoderivatives.market/) donation address [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) during the months of January and February 2017.
+This amount will be supplemented by any donations to the [https://cryptoderivatives.market/](https://cryptoderivatives.market/) donation address [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) during the months of January and February 2017. Donations so far are:
+* [0xcc9226e3c6cb5c3564dc5cc0cd99ef2bcfda3a60afe28d64082d3e2614219e2b](https://etherscan.io/tx/0xcc9226e3c6cb5c3564dc5cc0cd99ef2bcfda3a60afe28d64082d3e2614219e2b) of 55 ETH. The maximum reward is now **105 ETH**
 
 Please email [bugbounty@cryptoderivatives.market](mailto:bugbounty@cryptoderivatives.market) to report any bugs you find in the contracts.
 
