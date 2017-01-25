@@ -163,6 +163,7 @@ Deployed the following to Mainnet:
 The [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenTraderFactory.sol) and [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenSellerFactory.sol) contracts have been updated with the following changes:
 * Methods for a safer transfer of tokens (`makerTransferAsset(...)`) and ethers (`makerTransferEther(...)`) from one TokenTrader contract to another
 * Method for a safer transfer of tokens (`makerTransferAsset(...)`) from one TokenSeller contract to another
+* Here are the [diffs](https://github.com/bokkypoobah/TokenTrader/commit/bff53acd33b07c85aa611d5011816c069cebcc54) in `TokenTraderFactory` and `TokenSellerFactory`
 
 
 To be deployed to Testnet:
