@@ -6,7 +6,7 @@
 * [How To Check Your GNT Token Balance](#how-to-check-your-gnt-token-balance)
   * [How To Check Your GNT Token Balance In Ethereum Wallet / Mist](#how-to-check-your-gnt-token-balance-in-ethereum-wallet--mist)
   * [How To Check Your GNT Token Balance In EtherScan.io](#how-to-check-your-gnt-token-balance-in-etherscanio)
-  * [Script To Check Your GNT And ETH Portfolio Balances]()
+  * [Script To Check Your GNT And ETH Portfolio Balances](#script-to-check-your-gnt-and-eth-portfolio-balances)
 * [How To Transfer Your GNT Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-gnt-tokens-in-ethereum-wallet--mist)
 * [The GNT Token Source Code](#the-gnt-token-source-code)
 
@@ -81,7 +81,7 @@ A simpler way to check your GNT balance is to navigate to https://etherscan.io/ 
 
 ### Script To Check Your GNT And ETH Portfolio Balances
 
-Run the `getGNTBalances` script in [TokenTrader/scripts](https://github.com/bokkypoobah/TokenTrader/tree/master/scripts) to produce the following type of output:
+Download and run the `getGNTBalances` script in [TokenTrader/scripts](https://github.com/bokkypoobah/TokenTrader/tree/master/scripts) to produce the following type of output:
 
       #     Account                                                             GNT                        ETH
     ------- ------------------------------------------ ---------------------------- --------------------------
@@ -90,6 +90,8 @@ Run the `getGNTBalances` script in [TokenTrader/scripts](https://github.com/bokk
       2     0xd39379d7887c6a9ebd01007e2b96efc774652047  57459993.000000000000000000  106160.984854218882216845
     ------- ------------------------------------------ ---------------------------- --------------------------
       3     Total                                      337460992.999999991611392000  117878.203731762890505352
+
+Further instructions are available at the top of the `getGNTBalances` file. 
 
 <br />
 
