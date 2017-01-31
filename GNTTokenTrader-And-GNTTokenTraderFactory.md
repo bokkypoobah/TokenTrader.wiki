@@ -170,8 +170,8 @@ For a contract to be listed on https://cryptoderivatives.market/, the following 
 * sellsTokens = true
 * units >= 1 
 * units <= 100,000,000
-* sellPrice / units >= 0.0000001
-* sellPrice / units <= 1,000,000
+* (sellPrice / units) >= 0.0000001
+* (sellPrice / units) <= 1,000,000
 * tokenBalance >= 0.00000001
 
 
