@@ -165,6 +165,16 @@ Address | asset | sellPrice |   units | ETH per GNT
 
 Note that asset must always be the GNT contract address which is [`0xa74476443119a942de498590fe1f2454d7d4ac0d`](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d#code).
 
+For a contract to be listed on https://cryptoderivatives.market/, the following conditions need to be met:
+
+* sellsTokens = true
+* units >= 1 
+* units <= 100,000,000
+* sellPrice / units >= 0.0000001
+* sellPrice / units <= 1,000,000
+* tokenBalance >= 0.00000001
+
+
 <br />
 
 ### (De)Activate GNTTokenTrader Contract
