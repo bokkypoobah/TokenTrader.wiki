@@ -16,6 +16,7 @@
 * Address: [`0xac709fcb44a43c35f0da4e3163b117a17f3770f5`](https://etherscan.io/address/0xac709fcb44a43c35f0da4e3163b117a17f3770f5)
 * Decimal places: `18`
 * Total supply: `9,525,397.921984591306133876`
+* Note: There is some dispute around the Arcade City crowdfunding as the organisation has split into Swarm City
 
 <br />
 
