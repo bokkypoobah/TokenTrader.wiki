@@ -3,7 +3,7 @@
 ### [Market Taking](https://github.com/bokkypoobah/TokenTrader/wiki/Market-Taking)
 ### [Market Making](https://github.com/bokkypoobah/TokenTrader/wiki/Market-Making)
 ### [Fees](https://github.com/bokkypoobah/TokenTrader/wiki/Fees)
-### [Supported Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-Tokens)
+### [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens)
 ### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
 ### [Frequently Asked Questions](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions)
 ### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
