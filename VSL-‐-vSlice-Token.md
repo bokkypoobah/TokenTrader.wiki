@@ -13,9 +13,9 @@
 
 * Symbol: `VSL`
 * Name: `vSlice`
-* Address: [`0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5`](https://etherscan.io/address/0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5)
-* Decimal places: `18`
-* Total supply: `9,525,397.921984591306133876`
+* Address: [`0x5c543e7ae0a1104f78406c340e9c64fd9fce5170`](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170)
+* Decimal places: `16` (TODO: To check again)
+* Total supply: `33,390,496`
 
 <br />
 
@@ -25,14 +25,14 @@
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `VSL`
-* Under **CONTRACT ADDRESS**, enter `0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5`
+* Under **CONTRACT ADDRESS**, enter `0x5c543e7ae0a1104f78406c340e9c64fd9fce5170`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
-  > [{"constant":false,"inputs":[],"name":"allocateTokens","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"name","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"endBlock","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_spender","type":"address"},{"name":"_value","type":"uint256"}],"name":"approve","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"recipient","type":"address"}],"name":"buyRecipient","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"totalSupply","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_from","type":"address"},{"name":"_to","type":"address"},{"name":"_value","type":"uint256"}],"name":"transferFrom","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"blockNumber","type":"uint256"}],"name":"testPrice","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"decimals","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"presaleEtherRaised","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"multisig","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"startBlock","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"rewardsAllocation","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"founder","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"halt","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"developerAllocation","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"}],"name":"balanceOf","outputs":[{"name":"balance","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"etherCap","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"founderInput","type":"address"},{"name":"developerInput","type":"address"},{"name":"rewardsInput","type":"address"}],"name":"setRewardAddresses","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"founderAllocation","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"symbol","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"rewards","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"price","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_to","type":"address"},{"name":"_value","type":"uint256"}],"name":"transfer","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"allocated","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"halted","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"presaleTokenSupply","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"marketactive","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"developer","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"unhalt","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"},{"name":"_spender","type":"address"}],"name":"allowance","outputs":[{"name":"remaining","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"rewardAddressesSet","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"inputs":[{"name":"multisigInput","type":"address"},{"name":"startBlockInput","type":"uint256"},{"name":"endBlockInput","type":"uint256"}],"type":"constructor"},{"payable":true,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":true,"name":"sender","type":"address"},{"indexed":false,"name":"eth","type":"uint256"},{"indexed":false,"name":"fbt","type":"uint256"}],"name":"Buy","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Transfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_owner","type":"address"},{"indexed":true,"name":"_spender","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Approval","type":"event"}]
+  > [{"constant":true,"inputs":[],"name":"numOfCurrentEpoch","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"spender","type":"address"},{"name":"value","type":"uint256"}],"name":"approve","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"totalSupply","outputs":[{"name":"supply","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"from","type":"address"},{"name":"to","type":"address"},{"name":"value","type":"uint256"}],"name":"transferFrom","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[],"name":"disableTokenSwapLock","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"currentSwapRate","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"walletAddress","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"who","type":"address"}],"name":"balanceOf","outputs":[{"name":"value","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"to","type":"address"},{"name":"value","type":"uint256"}],"name":"transfer","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"EPOCH_LENGTH","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"UNLOCKED_TIME","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"LOCKED_TIME","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"creationTime","outputs":[{"name":"","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"owner","type":"address"},{"name":"spender","type":"address"}],"name":"allowance","outputs":[{"name":"_allowance","type":"uint256"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"tokenSwapLock","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newTokenHolder","type":"address"},{"name":"etherAmount","type":"uint256"}],"name":"mintTokens","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"lock","outputs":[{"name":"","type":"bool"}],"payable":false,"type":"function"},{"inputs":[{"name":"initial_balance","type":"uint256"},{"name":"wallet","type":"address"}],"type":"constructor"},{"anonymous":false,"inputs":[{"indexed":false,"name":"newTokenHolder","type":"address"},{"indexed":false,"name":"amountOfTokens","type":"uint256"}],"name":"TokenMint","type":"event"},{"anonymous":false,"inputs":[],"name":"TokenSwapOver","type":"event"},{"anonymous":false,"inputs":[],"name":"Locked","type":"event"},{"anonymous":false,"inputs":[],"name":"Unlocked","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"from","type":"address"},{"indexed":true,"name":"to","type":"address"},{"indexed":false,"name":"value","type":"uint256"}],"name":"Transfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"owner","type":"address"},{"indexed":true,"name":"spender","type":"address"},{"indexed":false,"name":"value","type":"uint256"}],"name":"Approval","type":"event"}]
 
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/ARCWatchContract.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/VSLWatchContract.png)
 
 <br />
 
@@ -41,10 +41,10 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 ## How To Watch The VSL Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
-* Under **TOKEN CONTRACT ADDRESS**, enter `0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5`. The additional fields should automatically be filled in.
+* Under **TOKEN CONTRACT ADDRESS**, enter `0x5c543e7ae0a1104f78406c340e9c64fd9fce5170`. The additional fields should automatically be filled in.
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/ARCWatchToken.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/VSLWatchToken.png)
 
 <br />
 
@@ -52,330 +52,225 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ## The VSL Token Source Code
 
-The verified source code can be found at [0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5](https://etherscan.io/address/0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5#code) and follows:
+The verified source code can be found at [0x5c543e7ae0a1104f78406c340e9c64fd9fce5170](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170#code) and follows:
 
 ```javascript
-/**
- * Overflow aware uint math functions.
- *
- * Inspired by https://github.com/MakerDAO/maker-otc/blob/master/contracts/simple_market.sol
- */
-pragma solidity ^0.4.2;
+pragma solidity ^0.4.0;
+/*
+This vSlice token contract is based on the ERC20 token contract. Additional
+functionality has been integrated:
+* the contract Lockable, which is used as a parent of the Token contract
+* the function mintTokens(), which makes use of the currentSwapRate() and safeToAdd() helpers
+* the function disableTokenSwapLock()
+*/
 
-contract SafeMath {
-  //internals
+contract Lockable {
+    uint public numOfCurrentEpoch;
+    uint public creationTime;
+    uint public constant UNLOCKED_TIME = 25 days;
+    uint public constant LOCKED_TIME = 5 days;
+    uint public constant EPOCH_LENGTH = 30 days;
+    bool public lock;
+    bool public tokenSwapLock;
 
-  function safeMul(uint a, uint b) internal returns (uint) {
-    uint c = a * b;
-    assert(a == 0 || c / a == b);
-    return c;
-  }
+    event Locked();
+    event Unlocked();
 
-  function safeSub(uint a, uint b) internal returns (uint) {
-    assert(b <= a);
-    return a - b;
-  }
-
-  function safeAdd(uint a, uint b) internal returns (uint) {
-    uint c = a + b;
-    assert(c>=a && c>=b);
-    return c;
-  }
-
-  function assert(bool assertion) internal {
-    if (!assertion) throw;
-  }
-}
-
-/**
- * ERC 20 token
- *
- * https://github.com/ethereum/EIPs/issues/20
- */
-contract Token {
-
-    /// @return total amount of tokens
-    function totalSupply() constant returns (uint256 supply) {}
-
-    /// @param _owner The address from which the balance will be retrieved
-    /// @return The balance
-    function balanceOf(address _owner) constant returns (uint256 balance) {}
-
-    /// @notice send `_value` token to `_to` from `msg.sender`
-    /// @param _to The address of the recipient
-    /// @param _value The amount of token to be transferred
-    /// @return Whether the transfer was successful or not
-    function transfer(address _to, uint256 _value) returns (bool success) {}
-
-    /// @notice send `_value` token to `_to` from `_from` on the condition it is approved by `_from`
-    /// @param _from The address of the sender
-    /// @param _to The address of the recipient
-    /// @param _value The amount of token to be transferred
-    /// @return Whether the transfer was successful or not
-    function transferFrom(address _from, address _to, uint256 _value) returns (bool success) {}
-
-    /// @notice `msg.sender` approves `_addr` to spend `_value` tokens
-    /// @param _spender The address of the account able to transfer the tokens
-    /// @param _value The amount of wei to be approved for transfer
-    /// @return Whether the approval was successful or not
-    function approve(address _spender, uint256 _value) returns (bool success) {}
-
-    /// @param _owner The address of the account owning tokens
-    /// @param _spender The address of the account able to transfer the tokens
-    /// @return Amount of remaining tokens allowed to spent
-    function allowance(address _owner, address _spender) constant returns (uint256 remaining) {}
-
-    event Transfer(address indexed _from, address indexed _to, uint256 _value);
-    event Approval(address indexed _owner, address indexed _spender, uint256 _value);
-
-}
-
-/**
- * ERC 20 token
- *
- * https://github.com/ethereum/EIPs/issues/20
- */
-contract StandardToken is Token {
-
-    /**
-     * Reviewed:
-     * - Interger overflow = OK, checked
-     */
-    function transfer(address _to, uint256 _value) returns (bool success) {
-        //Default assumes totalSupply can't be over max (2^256 - 1).
-        //If your token leaves out totalSupply and can issue more tokens as time goes on, you need to check if it doesn't wrap.
-        //Replace the if with this one instead.
-        if (balances[msg.sender] >= _value && balances[_to] + _value > balances[_to]) {
-        //if (balances[msg.sender] >= _value && _value > 0) {
-            balances[msg.sender] -= _value;
-            balances[_to] += _value;
-            Transfer(msg.sender, _to, _value);
-            return true;
-        } else { return false; }
+    // This modifier should prevent tokens transfers while the tokenswap
+    // is still ongoing
+    modifier isTokenSwapOn {
+        if (tokenSwapLock) throw;
+        _;
     }
 
-    function transferFrom(address _from, address _to, uint256 _value) returns (bool success) {
-        //same as above. Replace this line with the following if you want to protect against wrapping uints.
-        if (balances[_from] >= _value && allowed[_from][msg.sender] >= _value && balances[_to] + _value > balances[_to]) {
-        //if (balances[_from] >= _value && allowed[_from][msg.sender] >= _value && _value > 0) {
-            balances[_to] += _value;
-            balances[_from] -= _value;
-            allowed[_from][msg.sender] -= _value;
-            Transfer(_from, _to, _value);
-            return true;
-        } else { return false; }
-    }
-
-    function balanceOf(address _owner) constant returns (uint256 balance) {
-        return balances[_owner];
-    }
-
-    function approve(address _spender, uint256 _value) returns (bool success) {
-        allowed[msg.sender][_spender] = _value;
-        Approval(msg.sender, _spender, _value);
-        return true;
-    }
-
-    function allowance(address _owner, address _spender) constant returns (uint256 remaining) {
-      return allowed[_owner][_spender];
-    }
-
-    mapping(address => uint256) balances;
-
-    mapping (address => mapping (address => uint256)) allowed;
-
-    uint256 public totalSupply;
-
-}
-
-
-/**
- * Arcade City crowdsale crowdsale contract.
- *
- * Security criteria evaluated against http://ethereum.stackexchange.com/questions/8551/methodological-security-review-of-a-smart-contract
- *
- *
- */
-contract ARCToken is StandardToken, SafeMath {
-
-    string public name = "Arcade Token";
-    string public symbol = "ARC";
-    uint public decimals = 18;
-    uint public startBlock; //crowdsale start block (set in constructor)
-    uint public endBlock; //crowdsale end block (set in constructor)
-
-    // Initial multisig address (set in constructor)
-    // All deposited ETH will be instantly forwarded to this address.
-    // Address is a multisig wallet.
-    address public multisig = 0x0;
-
-    address public founder = 0x0;
-    address public developer = 0x0;
-    address public rewards = 0x0;
-    bool public rewardAddressesSet = false;
-
-    address public owner = 0x0;
-    bool public marketactive = false;
-
-    uint public etherCap = 672000 * 10**18; //max amount raised during crowdsale (8.5M USD worth of ether will be measured with a moving average market price at beginning of the crowdsale)
-    uint public rewardsAllocation = 2; //2% tokens allocated post-crowdsale for swarm rewards
-    uint public developerAllocation = 6 ; //6% of token supply allocated post-crowdsale for the developer fund
-    uint public founderAllocation = 8; //8% of token supply allocated post-crowdsale for the founder allocation
-    bool public allocated = false; //this will change to true when the rewards are allocated
-    uint public presaleTokenSupply = 0; //this will keep track of the token supply created during the crowdsale
-    uint public presaleEtherRaised = 0; //this will keep track of the Ether raised during the crowdsale
-    bool public halted = false; //the founder address can set this to true to halt the crowdsale due to emergency
-    event Buy(address indexed sender, uint eth, uint fbt);
-
-    function ARCToken(address multisigInput, uint startBlockInput, uint endBlockInput) {
-        owner = msg.sender;
-        multisig = multisigInput;
-
-        startBlock = startBlockInput;
-        endBlock = endBlockInput;
-    }
-
-    function setRewardAddresses(address founderInput, address developerInput, address rewardsInput){
-        if (msg.sender != owner) throw;
-        if (rewardAddressesSet) throw;
-        founder = founderInput;
-        developer = developerInput;
-        rewards = rewardsInput;
-        rewardAddressesSet = true;
-    }
-
-    function price() constant returns(uint) {
-        return testPrice(block.number);        
-    }
-
-    // price() exposed for unit tests
-    function testPrice(uint blockNumber) constant returns(uint) {
-        if (blockNumber>=startBlock && blockNumber<startBlock+250) return 125; //power hour
-        if (blockNumber<startBlock || blockNumber>endBlock) return 75; //default price
-        return 75 + 4*(endBlock - blockNumber)/(endBlock - startBlock + 1)*34/4; //crowdsale price
-    }
-
-    /**
-     * Main token buy function.
-     *
-     * Security review
-     *
-     * - Integer math: ok - using SafeMath
-     *
-     * - halt flag added - ok
-     *
-     * Applicable tests:
-     *
-     * - Test halting, buying, and failing
-     * - Test buying on behalf of a recipient
-     * - Test buy
-     * - Test unhalting, buying, and succeeding
-     * - Test buying after the sale ends
-     *
-     */
-    function buyRecipient(address recipient) {
-        if (block.number<startBlock || block.number>endBlock || safeAdd(presaleEtherRaised,msg.value)>etherCap || halted) throw;
-        uint tokens = safeMul(msg.value, price());
-        balances[recipient] = safeAdd(balances[recipient], tokens);
-        totalSupply = safeAdd(totalSupply, tokens);
-        presaleEtherRaised = safeAdd(presaleEtherRaised, msg.value);
-
-        if (!multisig.send(msg.value)) throw; //immediately send Ether to multisig address
-
-        // if etherCap is reached - activate the market
-        if (presaleEtherRaised == etherCap && !marketactive){
-            marketactive = true;
+    // This modifier checks and, if needed, updates the value of current
+    // token contract epoch, before executing a token transfer of any
+    // kind
+    modifier isNewEpoch {
+        if (numOfCurrentEpoch * EPOCH_LENGTH + creationTime < now ) {
+            numOfCurrentEpoch = (now - creationTime) / EPOCH_LENGTH + 1;
         }
-
-        Buy(recipient, msg.value, tokens);
-
+        _;
     }
 
-    /**
-     * Set up founder address token balance.
-     *
-     * allocateBountyAndEcosystemTokens() must be calld first.
-     *
-     * Security review
-     *
-     * - Integer math: ok - only called once with fixed parameters
-     *
-     * Applicable tests:
-     *
-     * - Test bounty and ecosystem allocation
-     * - Test bounty and ecosystem allocation twice
-     *
-     */
-    function allocateTokens() {
-        // make sure founder/developer/rewards addresses are configured
-        if(founder == 0x0 || developer == 0x0 || rewards == 0x0) throw;
-        // owner/founder/developer/rewards addresses can call this function
-        if (msg.sender != owner && msg.sender != founder && msg.sender != developer && msg.sender != rewards ) throw;
-        // it should only continue if endBlock has passed OR presaleEtherRaised has reached the cap
-        if (block.number <= endBlock && presaleEtherRaised < etherCap) throw;
-        if (allocated) throw;
-        presaleTokenSupply = totalSupply;
-        // total token allocations add up to 16% of total coins, so formula is reward=allocation_in_percent/84 .
-        balances[founder] = safeAdd(balances[founder], presaleTokenSupply * founderAllocation / 84 );
-        totalSupply = safeAdd(totalSupply, presaleTokenSupply * founderAllocation / 84);
-        
-        balances[developer] = safeAdd(balances[developer], presaleTokenSupply * developerAllocation / 84);
-        totalSupply = safeAdd(totalSupply, presaleTokenSupply * developerAllocation / 84);
-        
-        balances[rewards] = safeAdd(balances[rewards], presaleTokenSupply * rewardsAllocation / 84);
-        totalSupply = safeAdd(totalSupply, presaleTokenSupply * rewardsAllocation / 84);
+    // This modifier check whether the contract should be in a locked
+    // or unlocked state, then acts and updates accordingly if
+    // necessary
+    modifier checkLock {
+        if ((creationTime + numOfCurrentEpoch * UNLOCKED_TIME) +
+        (numOfCurrentEpoch - 1) * LOCKED_TIME < now) {
+            // avoids needless lock state change and event spamming
+            if (lock) throw;
 
-        allocated = true;
-
+            lock = true;
+            Locked();
+            return;
+        }
+        else {
+            // only set to false if in a locked state, to avoid
+            // needless state change and event spam
+            if (lock) {
+                lock = false;
+                Unlocked();
+            }
+        }
+        _;
     }
 
-    /**
-     * Emergency Stop crowdsale.
-     *
-     *  Applicable tests:
-     *
-     * - Test unhalting, buying, and succeeding
-     */
-    function halt() {
-        if (msg.sender!=founder && msg.sender != developer) throw;
-        halted = true;
+    function Lockable() {
+        creationTime = now;
+        numOfCurrentEpoch = 1;
+        tokenSwapLock = true;
+    }
+}
+
+
+contract ERC20 {
+    function totalSupply() constant returns (uint);
+    function balanceOf(address who) constant returns (uint);
+    function allowance(address owner, address spender) constant returns (uint);
+
+    function transfer(address to, uint value) returns (bool ok);
+    function transferFrom(address from, address to, uint value) returns (bool ok);
+    function approve(address spender, uint value) returns (bool ok);
+
+    event Transfer(address indexed from, address indexed to, uint value);
+    event Approval(address indexed owner, address indexed spender, uint value);
+}
+
+contract Token is ERC20, Lockable {
+
+  mapping( address => uint ) _balances;
+  mapping( address => mapping( address => uint ) ) _approvals;
+  uint _supply;
+  address public walletAddress;
+
+  event TokenMint(address newTokenHolder, uint amountOfTokens);
+  event TokenSwapOver();
+
+  modifier onlyFromWallet {
+      if (msg.sender != walletAddress) throw;
+      _;
+  }
+
+  function Token( uint initial_balance, address wallet) {
+    _balances[msg.sender] = initial_balance;
+    _supply = initial_balance;
+    walletAddress = wallet;
+  }
+
+  function totalSupply() constant returns (uint supply) {
+    return _supply;
+  }
+
+  function balanceOf( address who ) constant returns (uint value) {
+    return _balances[who];
+  }
+
+  function allowance(address owner, address spender) constant returns (uint _allowance) {
+    return _approvals[owner][spender];
+  }
+
+  // A helper to notify if overflow occurs
+  function safeToAdd(uint a, uint b) internal returns (bool) {
+    return (a + b >= a && a + b >= b);
+  }
+
+  function transfer( address to, uint value)
+    isTokenSwapOn
+    isNewEpoch
+    checkLock
+    returns (bool ok) {
+
+    if( _balances[msg.sender] < value ) {
+        throw;
+    }
+    if( !safeToAdd(_balances[to], value) ) {
+        throw;
     }
 
-    function unhalt() {
-        if (msg.sender!=founder && msg.sender != developer) throw;
-        halted = false;
-    }
+    _balances[msg.sender] -= value;
+    _balances[to] += value;
+    Transfer( msg.sender, to, value );
+    return true;
+  }
 
-    /**
-     * ERC 20 Standard Token interface transfer function
-     *
-     * Prevent transfers until token sale is over.
-     *
-     * Applicable tests:
-     *
-     * - Test transfer after restricted period
-     * - Test transfer after market activated
-     */
-    function transfer(address _to, uint256 _value) returns (bool success) {
-        if (block.number <= endBlock && marketactive == false) throw;
-        return super.transfer(_to, _value);
+  function transferFrom( address from, address to, uint value)
+    isTokenSwapOn
+    isNewEpoch
+    checkLock
+    returns (bool ok) {
+    // if you don't have enough balance, throw
+    if( _balances[from] < value ) {
+        throw;
     }
-    /**
-     * ERC 20 Standard Token interface transfer function
-     *
-     * Prevent transfers until token sale is over.
-     */
-    function transferFrom(address _from, address _to, uint256 _value) returns (bool success) {
-        if (block.number <= endBlock && marketactive == false) throw;
-        return super.transferFrom(_from, _to, _value);
+    // if you don't have approval, throw
+    if( _approvals[from][msg.sender] < value ) {
+        throw;
     }
+    if( !safeToAdd(_balances[to], value) ) {
+        throw;
+    }
+    // transfer and return true
+    _approvals[from][msg.sender] -= value;
+    _balances[from] -= value;
+    _balances[to] += value;
+    Transfer( from, to, value );
+    return true;
+  }
 
-    /**
-     * Direct deposits buys tokens
-     */
-    function() payable {
-        buyRecipient(msg.sender);
-    }
+  function approve(address spender, uint value)
+    isTokenSwapOn
+    isNewEpoch
+    checkLock
+    returns (bool ok) {
+    _approvals[msg.sender][spender] = value;
+    Approval( msg.sender, spender, value );
+    return true;
+  }
 
+  // The function currentSwapRate() returns the current exchange rate
+  // between vSlice tokens and Ether during the token swap period
+  function currentSwapRate() constant returns(uint) {
+      if (creationTime + 1 weeks > now) {
+          return 130;
+      }
+      else if (creationTime + 2 weeks > now) {
+          return 120;
+      }
+      else if (creationTime + 4 weeks > now) {
+          return 100;
+      }
+      else {
+          return 0;
+      }
+  }
+
+  // The function mintTokens is only usable by the chosen wallet
+  // contract to mint a number of tokens proportional to the
+  // amount of ether sent to the wallet contract. The function
+  // can only be called during the tokenswap period
+  function mintTokens(address newTokenHolder, uint etherAmount)
+    external
+    onlyFromWallet {
+
+        uint tokensAmount = currentSwapRate() * etherAmount;
+        if(!safeToAdd(_balances[newTokenHolder],tokensAmount )) throw;
+        if(!safeToAdd(_supply,tokensAmount)) throw;
+
+        _balances[newTokenHolder] += tokensAmount;
+        _supply += tokensAmount;
+
+        TokenMint(newTokenHolder, tokensAmount);
+  }
+
+  // The function disableTokenSwapLock() is called by the wallet
+  // contract once the token swap has reached its end conditions
+  function disableTokenSwapLock()
+    external
+    onlyFromWallet {
+        tokenSwapLock = false;
+        TokenSwapOver();
+  }
 }
 ```
