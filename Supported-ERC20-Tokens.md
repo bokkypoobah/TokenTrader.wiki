@@ -1,1 +1,1 @@
-Supported ERC20 Tokens
+Work in progress. See [this](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens) in the meantime.
