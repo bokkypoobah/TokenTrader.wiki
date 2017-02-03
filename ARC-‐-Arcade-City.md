@@ -32,7 +32,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/1STWatchContract.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/ARCWatchContract.png)
 
 <br />
 
@@ -44,7 +44,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5`. The additional fields should automatically be filled in.
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/1STWatchToken.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/ARCWatchToken.png)
 
 <br />
 
@@ -52,7 +52,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ## The ARC Token Source Code
 
-The verified source code can be found at [0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7#code) and follows:
+The verified source code can be found at [0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5](https://etherscan.io/address/0xAc709FcB44a43c35F0DA4e3163b117A17F3770f5#code) and follows:
 
 ```javascript
 /**
