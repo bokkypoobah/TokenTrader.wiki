@@ -14,8 +14,8 @@
 * Symbol: `🦄`
 * Name: `Unicorn` (Ethereum Foundation Donation)
 * Address: [`0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7`](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7)
-* Decimal places: `16` (TODO: To check again)
-* Total supply: `33,390,496`
+* Decimal places: `0` (TODO: To check again)
+* Total supply: `Not fixed`
 
 <br />
 
