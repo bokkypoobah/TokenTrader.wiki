@@ -34,6 +34,7 @@
 
 ### [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens)
 * [1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood)
+* [ARC ‐ Arcade City](https://github.com/bokkypoobah/TokenTrader/wiki/ARC-‐-Arcade-City)
 * [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO)
 * [DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO)
 * [GNT ‐ Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-‐-Golem-Network-Token)
