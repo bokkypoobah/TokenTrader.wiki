@@ -16,6 +16,7 @@
 * Address: [`0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7`](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7)
 * Decimal places: `0` (TODO: To check again)
 * Total supply: `1913` (Not fixed)
+* Note: These tokens are not divisible, and you may lose your tokens trading these on the decentralised exchange - refer to [Announcing the Great Unicorn Meat Grinder](https://gist.github.com/alexvandesande/eca0b87da89ab28fa50c#gistcomment-1733953) for more information.
 
 <br />
 
