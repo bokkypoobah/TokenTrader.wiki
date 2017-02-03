@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The 🦄 Contract In Ethereum Wallet / Mist](#how-to-watch-the-vsl-contract-in-ethereum-wallet--mist)
-* [How To Watch The 🦄 Token In Ethereum Wallet / Mist](#how-to-watch-the-vsl-token-in-ethereum-wallet--mist)
-* [The 🦄 Token Source Code](#the-vsl-token-source-code)
+* [How To Watch The 🦄 Contract In Ethereum Wallet / Mist](#how-to-watch-the--contract-in-ethereum-wallet--mist)
+* [How To Watch The 🦄 Token In Ethereum Wallet / Mist](#how-to-watch-the--token-in-ethereum-wallet--mist)
+* [The 🦄 Token Source Code](#the--token-source-code)
 
 <br />
 
