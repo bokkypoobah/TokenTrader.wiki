@@ -60,6 +60,8 @@ The verified source code can be found at [0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f1
  *
  * Inspired by https://github.com/MakerDAO/maker-otc/blob/master/contracts/simple_market.sol
  */
+pragma solidity ^0.4.2;
+
 contract SafeMath {
   //internals
 
@@ -188,76 +190,69 @@ contract StandardToken is Token {
 
 
 /**
- * First blood crowdsale crowdsale contract.
+ * Arcade City crowdsale crowdsale contract.
  *
  * Security criteria evaluated against http://ethereum.stackexchange.com/questions/8551/methodological-security-review-of-a-smart-contract
  *
  *
  */
-contract FirstBloodToken is StandardToken, SafeMath {
+contract ARCToken is StandardToken, SafeMath {
 
-    string public name = "FirstBlood Token";
-    string public symbol = "1ST";
+    string public name = "Arcade Token";
+    string public symbol = "ARC";
     uint public decimals = 18;
     uint public startBlock; //crowdsale start block (set in constructor)
     uint public endBlock; //crowdsale end block (set in constructor)
 
-    // Initial founder address (set in constructor)
+    // Initial multisig address (set in constructor)
     // All deposited ETH will be instantly forwarded to this address.
     // Address is a multisig wallet.
+    address public multisig = 0x0;
+
     address public founder = 0x0;
+    address public developer = 0x0;
+    address public rewards = 0x0;
+    bool public rewardAddressesSet = false;
 
-    // signer address (for clickwrap agreement)
-    // see function() {} for comments
-    address public signer = 0x0;
+    address public owner = 0x0;
+    bool public marketactive = false;
 
-    uint public etherCap = 465313 * 10**18; //max amount raised during crowdsale (5.5M USD worth of ether will be measured with a moving average market price at beginning of the crowdsale)
-    uint public transferLockup = 370285; //transfers are locked for this many blocks after endBlock (assuming 14 second blocks, this is 2 months)
-    uint public founderLockup = 2252571; //founder allocation cannot be created until this many blocks after endBlock (assuming 14 second blocks, this is 1 year)
-    uint public bountyAllocation = 2500000 * 10**18; //2.5M tokens allocated post-crowdsale for the bounty fund
-    uint public ecosystemAllocation = 5 * 10**16; //5% of token supply allocated post-crowdsale for the ecosystem fund
-    uint public founderAllocation = 10 * 10**16; //10% of token supply allocated post-crowdsale for the founder allocation
-    bool public bountyAllocated = false; //this will change to true when the bounty fund is allocated
-    bool public ecosystemAllocated = false; //this will change to true when the ecosystem fund is allocated
-    bool public founderAllocated = false; //this will change to true when the founder fund is allocated
+    uint public etherCap = 672000 * 10**18; //max amount raised during crowdsale (8.5M USD worth of ether will be measured with a moving average market price at beginning of the crowdsale)
+    uint public rewardsAllocation = 2; //2% tokens allocated post-crowdsale for swarm rewards
+    uint public developerAllocation = 6 ; //6% of token supply allocated post-crowdsale for the developer fund
+    uint public founderAllocation = 8; //8% of token supply allocated post-crowdsale for the founder allocation
+    bool public allocated = false; //this will change to true when the rewards are allocated
     uint public presaleTokenSupply = 0; //this will keep track of the token supply created during the crowdsale
     uint public presaleEtherRaised = 0; //this will keep track of the Ether raised during the crowdsale
     bool public halted = false; //the founder address can set this to true to halt the crowdsale due to emergency
     event Buy(address indexed sender, uint eth, uint fbt);
-    event Withdraw(address indexed sender, address to, uint eth);
-    event AllocateFounderTokens(address indexed sender);
-    event AllocateBountyAndEcosystemTokens(address indexed sender);
 
-    function FirstBloodToken(address founderInput, address signerInput, uint startBlockInput, uint endBlockInput) {
-        founder = founderInput;
-        signer = signerInput;
+    function ARCToken(address multisigInput, uint startBlockInput, uint endBlockInput) {
+        owner = msg.sender;
+        multisig = multisigInput;
+
         startBlock = startBlockInput;
         endBlock = endBlockInput;
     }
 
-    /**
-     * Security review
-     *
-     * - Integer overflow: does not apply, blocknumber can't grow that high
-     * - Division is the last operation and constant, should not cause issues
-     * - Price function plotted https://github.com/Firstbloodio/token/issues/2
-     */
+    function setRewardAddresses(address founderInput, address developerInput, address rewardsInput){
+        if (msg.sender != owner) throw;
+        if (rewardAddressesSet) throw;
+        founder = founderInput;
+        developer = developerInput;
+        rewards = rewardsInput;
+        rewardAddressesSet = true;
+    }
+
     function price() constant returns(uint) {
-        if (block.number>=startBlock && block.number<startBlock+250) return 170; //power hour
-        if (block.number<startBlock || block.number>endBlock) return 100; //default price
-        return 100 + 4*(endBlock - block.number)/(endBlock - startBlock + 1)*67/4; //crowdsale price
+        return testPrice(block.number);        
     }
 
     // price() exposed for unit tests
     function testPrice(uint blockNumber) constant returns(uint) {
-        if (blockNumber>=startBlock && blockNumber<startBlock+250) return 170; //power hour
-        if (blockNumber<startBlock || blockNumber>endBlock) return 100; //default price
-        return 100 + 4*(endBlock - blockNumber)/(endBlock - startBlock + 1)*67/4; //crowdsale price
-    }
-
-    // Buy entry point
-    function buy(uint8 v, bytes32 r, bytes32 s) {
-        buyRecipient(msg.sender, v, r, s);
+        if (blockNumber>=startBlock && blockNumber<startBlock+250) return 125; //power hour
+        if (blockNumber<startBlock || blockNumber>endBlock) return 75; //default price
+        return 75 + 4*(endBlock - blockNumber)/(endBlock - startBlock + 1)*34/4; //crowdsale price
     }
 
     /**
@@ -278,18 +273,22 @@ contract FirstBloodToken is StandardToken, SafeMath {
      * - Test buying after the sale ends
      *
      */
-    function buyRecipient(address recipient, uint8 v, bytes32 r, bytes32 s) {
-        bytes32 hash = sha256(msg.sender);
-        if (ecrecover(hash,v,r,s) != signer) throw;
+    function buyRecipient(address recipient) {
         if (block.number<startBlock || block.number>endBlock || safeAdd(presaleEtherRaised,msg.value)>etherCap || halted) throw;
         uint tokens = safeMul(msg.value, price());
         balances[recipient] = safeAdd(balances[recipient], tokens);
         totalSupply = safeAdd(totalSupply, tokens);
         presaleEtherRaised = safeAdd(presaleEtherRaised, msg.value);
 
-        if (!founder.call.value(msg.value)()) throw; //immediately send Ether to founder address
+        if (!multisig.send(msg.value)) throw; //immediately send Ether to multisig address
+
+        // if etherCap is reached - activate the market
+        if (presaleEtherRaised == etherCap && !marketactive){
+            marketactive = true;
+        }
 
         Buy(recipient, msg.value, tokens);
+
     }
 
     /**
@@ -307,45 +306,27 @@ contract FirstBloodToken is StandardToken, SafeMath {
      * - Test bounty and ecosystem allocation twice
      *
      */
-    function allocateFounderTokens() {
-        if (msg.sender!=founder) throw;
-        if (block.number <= endBlock + founderLockup) throw;
-        if (founderAllocated) throw;
-        if (!bountyAllocated || !ecosystemAllocated) throw;
-        balances[founder] = safeAdd(balances[founder], presaleTokenSupply * founderAllocation / (1 ether));
-        totalSupply = safeAdd(totalSupply, presaleTokenSupply * founderAllocation / (1 ether));
-        founderAllocated = true;
-        AllocateFounderTokens(msg.sender);
-    }
-
-    /**
-     * Set up founder address token balance.
-     *
-     * Set up bounty pool.
-     *
-     * Security review
-     *
-     * - Integer math: ok - only called once with fixed parameters
-     *
-     * Applicable tests:
-     *
-     * - Test founder token allocation too early
-     * - Test founder token allocation on time
-     * - Test founder token allocation twice
-     *
-     */
-    function allocateBountyAndEcosystemTokens() {
-        if (msg.sender!=founder) throw;
-        if (block.number <= endBlock) throw;
-        if (bountyAllocated || ecosystemAllocated) throw;
+    function allocateTokens() {
+        // make sure founder/developer/rewards addresses are configured
+        if(founder == 0x0 || developer == 0x0 || rewards == 0x0) throw;
+        // owner/founder/developer/rewards addresses can call this function
+        if (msg.sender != owner && msg.sender != founder && msg.sender != developer && msg.sender != rewards ) throw;
+        // it should only continue if endBlock has passed OR presaleEtherRaised has reached the cap
+        if (block.number <= endBlock && presaleEtherRaised < etherCap) throw;
+        if (allocated) throw;
         presaleTokenSupply = totalSupply;
-        balances[founder] = safeAdd(balances[founder], presaleTokenSupply * ecosystemAllocation / (1 ether));
-        totalSupply = safeAdd(totalSupply, presaleTokenSupply * ecosystemAllocation / (1 ether));
-        balances[founder] = safeAdd(balances[founder], bountyAllocation);
-        totalSupply = safeAdd(totalSupply, bountyAllocation);
-        bountyAllocated = true;
-        ecosystemAllocated = true;
-        AllocateBountyAndEcosystemTokens(msg.sender);
+        // total token allocations add up to 16% of total coins, so formula is reward=allocation_in_percent/84 .
+        balances[founder] = safeAdd(balances[founder], presaleTokenSupply * founderAllocation / 84 );
+        totalSupply = safeAdd(totalSupply, presaleTokenSupply * founderAllocation / 84);
+        
+        balances[developer] = safeAdd(balances[developer], presaleTokenSupply * developerAllocation / 84);
+        totalSupply = safeAdd(totalSupply, presaleTokenSupply * developerAllocation / 84);
+        
+        balances[rewards] = safeAdd(balances[rewards], presaleTokenSupply * rewardsAllocation / 84);
+        totalSupply = safeAdd(totalSupply, presaleTokenSupply * rewardsAllocation / 84);
+
+        allocated = true;
+
     }
 
     /**
@@ -356,68 +337,44 @@ contract FirstBloodToken is StandardToken, SafeMath {
      * - Test unhalting, buying, and succeeding
      */
     function halt() {
-        if (msg.sender!=founder) throw;
+        if (msg.sender!=founder && msg.sender != developer) throw;
         halted = true;
     }
 
     function unhalt() {
-        if (msg.sender!=founder) throw;
+        if (msg.sender!=founder && msg.sender != developer) throw;
         halted = false;
-    }
-
-    /**
-     * Change founder address (where crowdsale ETH is being forwarded).
-     *
-     * Applicable tests:
-     *
-     * - Test founder change by hacker
-     * - Test founder change
-     * - Test founder token allocation twice
-     *
-     */
-
-    function changeFounder(address newFounder) {
-        if (msg.sender!=founder) throw;
-        founder = newFounder;
     }
 
     /**
      * ERC 20 Standard Token interface transfer function
      *
-     * Prevent transfers until freeze period is over.
+     * Prevent transfers until token sale is over.
      *
      * Applicable tests:
      *
-     * - Test restricted early transfer
      * - Test transfer after restricted period
+     * - Test transfer after market activated
      */
     function transfer(address _to, uint256 _value) returns (bool success) {
-        if (block.number <= endBlock + transferLockup && msg.sender!=founder) throw;
+        if (block.number <= endBlock && marketactive == false) throw;
         return super.transfer(_to, _value);
     }
     /**
      * ERC 20 Standard Token interface transfer function
      *
-     * Prevent transfers until freeze period is over.
+     * Prevent transfers until token sale is over.
      */
     function transferFrom(address _from, address _to, uint256 _value) returns (bool success) {
-        if (block.number <= endBlock + transferLockup && msg.sender!=founder) throw;
+        if (block.number <= endBlock && marketactive == false) throw;
         return super.transferFrom(_from, _to, _value);
     }
 
     /**
-     * Do not allow direct deposits.
-     *
-     * All crowdsale depositors must have read the legal agreement.
-     * This is confirmed by having them signing the terms of service on the website.
-     * They give their crowdsale Ethereum source address on the website.
-     * Website signs this address using crowdsale private key (different from founders key).
-     * buy() takes this signature as input and rejects all deposits that do not have
-     * signature you receive after reading terms of service.
-     *
+     * Direct deposits buys tokens
      */
-    function() {
-        throw;
+    function() payable {
+        buyRecipient(msg.sender);
     }
 
 }
