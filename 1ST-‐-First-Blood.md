@@ -25,7 +25,7 @@
 ## How To Watch The 1ST Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `GNT`
+* Under **CONTRACT NAME**, enter `1ST`
 * Under **CONTRACT ADDRESS**, enter `0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
