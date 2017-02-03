@@ -1,1 +1,1 @@
-Fees
+Work in progress. See [this](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#fees) in the meantime.
