@@ -45,7 +45,7 @@
 * [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton)
 * [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur)
 * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
-
+* [VSL - vSlice / vDice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice)
 
 ### Testing Results
 * [Jan 25 2017](https://github.com/bokkypoobah/TokenTrader/wiki/Testing-Results-%E2%80%90-Jan-25-2017-08:29)
