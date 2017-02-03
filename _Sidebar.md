@@ -5,7 +5,7 @@
 ### [Fees](https://github.com/bokkypoobah/TokenTrader/wiki/Fees)
 ### [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens)
 ### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
-### [Frequently Asked Questions](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions)
+### [FAQ](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions)
 ### [Why Donate](https://github.com/bokkypoobah/TokenTrader/wiki/Why-Donate)
 ### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
 ### [GNTTokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory)
