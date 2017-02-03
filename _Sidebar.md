@@ -2,6 +2,7 @@
 ### [Important Information!](https://github.com/bokkypoobah/TokenTrader/wiki/Important-Information!)
 ### [Market Taking](https://github.com/bokkypoobah/TokenTrader/wiki/Market-Taking)
 ### [Market Making](https://github.com/bokkypoobah/TokenTrader/wiki/Market-Making)
+### [Fees](https://github.com/bokkypoobah/TokenTrader/wiki/Fees)
 ### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
 ### [GNTTokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory)
 * [**Fees**](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#fees)
