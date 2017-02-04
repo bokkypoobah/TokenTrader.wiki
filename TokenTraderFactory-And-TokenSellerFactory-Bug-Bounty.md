@@ -35,13 +35,13 @@ If you want to support this bug bounty (and [https://cryptoderivatives.market/](
 
 ## The BokkyPooBah Hall of Fame
 
-1. [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte) has found a bug in the TokenTraderFactory code when it interacts with the [🦄 ‐ Unicorn](https://github.com/bokkypoobah/TokenTrader/wiki/🦄-‐-Unicorn) token where the natural unit is 1. Following is his message:
+1. Feb 05 2017 - [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte), the original TokenTraderFactory author, has found a bug in the TokenTraderFactory code when it interacts with the [🦄 ‐ Unicorn](https://github.com/bokkypoobah/TokenTrader/wiki/🦄-‐-Unicorn) token where the natural unit is 1. Following is his [message](https://www.reddit.com/message/messages/7i3jgf):
 
-![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/JonnyLatteTokenTraderBug_20170205.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/JonnyLatteTokenTraderBug_20170205.png)
 
-And here is the transaction [0x18ae0f10bd6bf48fd1ede144f58265b9df09a69522bec085548ef8b7e09542eb](https://etherscan.io/tx/0x18ae0f10bd6bf48fd1ede144f58265b9df09a69522bec085548ef8b7e09542eb):
+  And here is the transaction [0x18ae0f10bd6bf48fd1ede144f58265b9df09a69522bec085548ef8b7e09542eb](https://etherscan.io/tx/0x18ae0f10bd6bf48fd1ede144f58265b9df09a69522bec085548ef8b7e09542eb):
 
-![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/JonnyLatteTokenTraderBugTx_20170205.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/JonnyLatteTokenTraderBugTx_20170205.png)
 
 2. {{Your Name Here?}}
 
