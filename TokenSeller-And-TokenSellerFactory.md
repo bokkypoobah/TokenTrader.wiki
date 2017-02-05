@@ -24,10 +24,10 @@ The user that executes a trade against a smart contract is called the market **T
 ---
 ## TokenSeller And TokenSellerFactory Contract Information
 
-* TokenSellerFactory **Mainnet** Address: [`0x8a628e600c9e170a73cc140b5f5770bd05f102e3`](https://etherscan.io/address/0x8a628e600c9e170a73cc140b5f5770bd05f102e3#code)
-* TokenSellerFactory Testnet Address: [`0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7`](https://testnet.etherscan.io/address/0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7#code)
+* [TokenSellerFactory](https://github.com/bokkypoobah/TokenTrader/blob/376cdb1feccc4fb613daff9d6b0130b70cc942ce/contracts/TokenSellerFactory.sol) **Mainnet** Address: [`0xb1eb96f752c624dc784d80961a1accfaf348c923`](https://etherscan.io/address/0xb1eb96f752c624dc784d80961a1accfaf348c923#code)
+* TokenSellerFactory Testnet Address: [`0x2b8ce19465f35419e757e4458defc1c3fd0ffb40`](https://testnet.etherscan.io/address/0x2b8ce19465f35419e757e4458defc1c3fd0ffb40#code)
 * TokenSeller Address: `This is generated dynamically by TokenSellerFactory`
-* Maker can buy tokens? `No`
+* Maker can buy tokens? `NO`
 * Maker can sell tokens? `Yes` 
 
 <br />
@@ -40,8 +40,8 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 * Under **CONTRACT NAME**, enter `TokenSellerFactory`
 * Under **CONTRACT ADDRESS**:
-  * For **Mainnet**, enter `0x8a628e600c9e170a73cc140b5f5770bd05f102e3`
-  * For Testnet, enter `0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7`
+  * For **Mainnet**, enter `0xb1eb96f752c624dc784d80961a1accfaf348c923`
+  * For Testnet, enter `0x2b8ce19465f35419e757e4458defc1c3fd0ffb40`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
   > [{"constant":false,"inputs":[{"name":"tokenAddress","type":"address"},{"name":"tokens","type":"uint256"}],"name":"ownerWithdrawERC20Token","outputs":[{"name":"ok","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"tradeContract","type":"address"}],"name":"verify","outputs":[{"name":"valid","type":"bool"},{"name":"owner","type":"address"},{"name":"asset","type":"address"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"sellsTokens","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"asset","type":"address"},{"name":"sellPrice","type":"uint256"},{"name":"units","type":"uint256"},{"name":"sellsTokens","type":"bool"}],"name":"createSaleContract","outputs":[{"name":"seller","type":"address"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"newOwner","type":"address"}],"name":"transferOwnership","outputs":[],"payable":false,"type":"function"},{"payable":false,"type":"fallback"},{"anonymous":false,"inputs":[{"indexed":true,"name":"ownerAddress","type":"address"},{"indexed":true,"name":"tokenSellerAddress","type":"address"},{"indexed":true,"name":"asset","type":"address"},{"indexed":false,"name":"sellPrice","type":"uint256"},{"indexed":false,"name":"units","type":"uint256"},{"indexed":false,"name":"sellsTokens","type":"bool"}],"name":"TradeListing","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"tokenAddress","type":"address"},{"indexed":false,"name":"tokens","type":"uint256"}],"name":"OwnerWithdrewERC20Token","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"}],"name":"OwnershipTransferred","type":"event"}]
@@ -96,8 +96,8 @@ TokenSellerFactory has the following methods:
 ## Source Code
 
 Following is the source code for **TokenSellerFactory** contract (which includes **TokenSeller**) on:
-* Mainnet - [0x8a628e600c9e170a73cc140b5f5770bd05f102e3](https://etherscan.io/address/0x8a628e600c9e170a73cc140b5f5770bd05f102e3#code)
-* Testnet - [0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7](https://testnet.etherscan.io/address/0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7#code)
+* Mainnet - [0xb1eb96f752c624dc784d80961a1accfaf348c923](https://etherscan.io/address/0xb1eb96f752c624dc784d80961a1accfaf348c923#code)
+* Testnet - [0x2b8ce19465f35419e757e4458defc1c3fd0ffb40](https://testnet.etherscan.io/address/0x2b8ce19465f35419e757e4458defc1c3fd0ffb40#code)
 
 ```javascript
 pragma solidity ^0.4.4;
@@ -111,7 +111,12 @@ pragma solidity ^0.4.4;
 // This caters for the Golem Network Token which does not implement the
 // ERC20 transferFrom(...), approve(...) and allowance(...) methods
 //
-// Enjoy. (c) JonnyLatte, Cintix & BokkyPooBah 2016. The MIT licence.
+// History:
+//   Jan 25 2017 - BPB Added makerTransferAsset(...)
+//   Feb 05 2017 - BPB Bug fix in the change calculation for the Unicorn
+//                     token with natural number 1
+//
+// Enjoy. (c) JonnyLatte, Cintix & BokkyPooBah 2017. The MIT licence.
 // ------------------------------------------------------------------------
 
 // https://github.com/ethereum/EIPs/issues/20
@@ -170,7 +175,7 @@ contract TokenSeller is Owned {
         uint256 _sellPrice,
         uint256 _units,
         bool    _sellsTokens
-    ) internal {
+    ) {
         asset       = _asset;
         sellPrice   = _sellPrice;
         units       = _units;
@@ -280,13 +285,15 @@ contract TokenSeller is Owned {
             // Note that units has already been validated as > 0
             uint can_sell = ERC20Partial(asset).balanceOf(address(this)) / units;
             uint256 change = 0;
-            if (order > can_sell) {
-                change = msg.value - (can_sell * sellPrice);
+            if (msg.value > (can_sell * sellPrice)) {
+                change  = msg.value - (can_sell * sellPrice);
                 order = can_sell;
+            }
+            if (change > 0) {
                 if (!msg.sender.send(change)) throw;
             }
             if (order > 0) {
-                if(!ERC20Partial(asset).transfer(msg.sender, order * units)) throw;
+                if (!ERC20Partial(asset).transfer(msg.sender, order * units)) throw;
             }
             TakerBoughtAsset(msg.sender, msg.value, change, order * units);
         }
@@ -410,4 +417,5 @@ contract TokenSellerFactory is Owned {
         throw;
     }
 }
+
 ```
