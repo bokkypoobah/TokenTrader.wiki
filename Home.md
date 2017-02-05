@@ -7,7 +7,7 @@ The TokenTrader and TokenSeller decentralised trustless exchange contract allows
 
 These exchange contracts are **decentralised** as they execute on the winning miner's node, and then get executed on each node of the [5800+ computers](https://www.ethernodes.org/network/1) running the Ethereum network.
 
-These exchange contracts are **trustless** as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed.
+These exchange contracts are **trustless** as they perform an atomic swap between the ERC20 token and ethers in a single atomic transaction. If the transaction fails, both transfers in the ERC20 token and ether are not executed. You don't have to trust any third parties with your tokens or ethers.
 
 There are two types of these contracts:
 
