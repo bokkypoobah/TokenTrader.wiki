@@ -1,7 +1,7 @@
 A bug bounty is on offer for bugs in the following smart contracts:
 
-* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenTraderFactory.sol) (443 lines of code) that has been deployed to **Mainnet** at [0xa9fba193140acb3dbae1da75d4a466cdd314d036](https://etherscan.io/address/0xa9fba193140acb3dbae1da75d4a466cdd314d036#code) and Testnet at [0x17ffa2733ed84daacb340016c9ae2feeff196308](https://testnet.etherscan.io/address/0x17ffa2733ed84daacb340016c9ae2feeff196308#code). You can find the ABIs at [TokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory).
-* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/bff53acd33b07c85aa611d5011816c069cebcc54/contracts/TokenSellerFactory.sol) (311 lines of code) that has been deployed to **Mainnet** at [0x8a628e600c9e170a73cc140b5f5770bd05f102e3](https://etherscan.io/address/0x8a628e600c9e170a73cc140b5f5770bd05f102e3#code) and Testnet at [0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7](https://testnet.etherscan.io/address/0xa7c2a6647649f4b54d1d1e5e16aa1015eaff13f7#code). You can find the ABIs at [TokenSeller & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory).
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/376cdb1feccc4fb613daff9d6b0130b70cc942ce/contracts/TokenTraderFactory.sol) (443 lines of code) that has been deployed to **Mainnet** at [0x21ca8ee818f008692d3a6abd1a1beda5aaecf0e3](https://etherscan.io/address/0x21ca8ee818f008692d3a6abd1a1beda5aaecf0e3#code) and Testnet at [0xbc5424cbef24d71b955c6a714bf8720e762d09ca](https://testnet.etherscan.io/address/0xbc5424cbef24d71b955c6a714bf8720e762d09ca#code). You can find the ABIs at [TokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory).
+* [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/376cdb1feccc4fb613daff9d6b0130b70cc942ce/contracts/TokenSellerFactory.sol) (311 lines of code) that has been deployed to **Mainnet** at [0xb1eb96f752c624dc784d80961a1accfaf348c923](https://etherscan.io/address/0xb1eb96f752c624dc784d80961a1accfaf348c923#code) and Testnet at [0x2b8ce19465f35419e757e4458defc1c3fd0ffb40](https://testnet.etherscan.io/address/0x2b8ce19465f35419e757e4458defc1c3fd0ffb40#code). You can find the ABIs at [TokenSeller & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory).
 
 If you want to test the contracts above on Testnet, I have deployed a [TestERC20Token](https://github.com/bokkypoobah/TokenTrader/blob/d12e5a16f9ec8c99d0706e814a2f4b778eb86463/contracts/TestERC20Token.sol) at [0x583cbbb8a8443b38abcc0c956bece47340ea1367](https://testnet.etherscan.io/address/0x583cbbb8a8443b38abcc0c956bece47340ea1367#code). Send some Testnet ethers to the test token contract and your account will receive the equivalent number of Testnet BOKKY tokens. This TestERC20Token is not included in this bug bounty program.
 
@@ -45,6 +45,8 @@ If you want to support this bug bounty (and [https://cryptoderivatives.market/](
   And here is the transaction [0x18ae0f10bd6bf48fd1ede144f58265b9df09a69522bec085548ef8b7e09542eb](https://etherscan.io/tx/0x18ae0f10bd6bf48fd1ede144f58265b9df09a69522bec085548ef8b7e09542eb):
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/JonnyLatteTokenTraderBugTx_20170205.png)
+
+  Here are the [diffs](https://github.com/bokkypoobah/TokenTrader/commit/376cdb1feccc4fb613daff9d6b0130b70cc942ce) of the fixed bug in in `TokenTraderFactory` and `TokenSellerFactory`
 
 2. {{Your Name Here?}}
 
