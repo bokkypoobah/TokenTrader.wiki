@@ -192,3 +192,17 @@ Deployed the following to Mainnet:
 Deployed the following to Testnet:
 * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/376cdb1feccc4fb613daff9d6b0130b70cc942ce/contracts/TokenTraderFactory.sol) to [0xbc5424cbef24d71b955c6a714bf8720e762d09ca](https://testnet.etherscan.io/address/0xbc5424cbef24d71b955c6a714bf8720e762d09ca#code)
 * [TokenSellerFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/376cdb1feccc4fb613daff9d6b0130b70cc942ce/contracts/TokenSellerFactory.sol) to [0x2b8ce19465f35419e757e4458defc1c3fd0ffb40](https://testnet.etherscan.io/address/0x2b8ce19465f35419e757e4458defc1c3fd0ffb40#code)
+
+### Feb 08 2016
+The [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/9cd66845617bd059c6bcfeec2b1f88c66060d3a1/contracts/TokenTraderFactory.sol) have been updated with the following changes:
+* Change in `takerSellAsset(...)` parameter from `etherValueOfTokensToSell` to `amountOfTokensToSell` to better describe the parameter, as suggested by JonnyLatte
+* Additional check in `createTradeContract(...)` to prevent GNTs from being used with this contract. The asset token will need to have an `allowance(...)` function.
+* Here are the [diffs](https://github.com/bokkypoobah/TokenTrader/commit/9cd66845617bd059c6bcfeec2b1f88c66060d3a1) in `TokenTraderFactory`
+
+Deployed the following to Mainnet:
+
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/9cd66845617bd059c6bcfeec2b1f88c66060d3a1/contracts/TokenTraderFactory.sol) to [0x3cd9b53eab1f941ac39b7a5689d9f516d82f28a9](https://etherscan.io/address/0x3cd9b53eab1f941ac39b7a5689d9f516d82f28a9#code)
+
+TODO: Deploy the following to Testnet:
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/9cd66845617bd059c6bcfeec2b1f88c66060d3a1/contracts/TokenTraderFactory.sol) to [?](https://testnet.etherscan.io/address/0xbc5424cbef24d71b955c6a714bf8720e762d09ca#code)
+
