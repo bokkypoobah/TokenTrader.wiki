@@ -233,8 +233,8 @@ Deployed the following to Mainnet:
 
 * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/a857c585b22eb75b38a5250bb5141e27bdd8dcf5/contracts/TokenTraderFactory.sol) v1.0 to [0xa9f801f160fe6a866dd3404599350abbcaa95274](https://etherscan.io/address/0xa9f801f160fe6a866dd3404599350abbcaa95274#code)
 
-TODO: Deploy the following to Testnet:
-* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/9cd66845617bd059c6bcfeec2b1f88c66060d3a1/contracts/TokenTraderFactory.sol) to [?](https://testnet.etherscan.io/address/0xbc5424cbef24d71b955c6a714bf8720e762d09ca#code)
+Deployed the following to Testnet:
+* [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/a857c585b22eb75b38a5250bb5141e27bdd8dcf5/contracts/TokenTraderFactory.sol) v1.0 to [0x66bdad9baac0deed299bcd6331e02bc92865db8d](https://testnet.etherscan.io/address/0x66bdad9baac0deed299bcd6331e02bc92865db8d#code)
 
 <br />
 
