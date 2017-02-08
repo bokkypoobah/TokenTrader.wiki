@@ -26,6 +26,8 @@
 
 * https://www.myetherwallet.com/ is a client-side JavaScript wallet run within your web browser. Always check that you have the correct URL for this site as there are phishers that copy this software and run it from similar named websites, with modifications to steal your private keys.
 
+<br />
+
 **Q** How are the ERC20 tokens stored in the wallets?
 
 **A** Your account's token balance is actually stored in the token contract. If you check out the source code any of these tokens, you will find a data structure within the contract like `mapping (address => uint256) balances`. This data structure holds the balances for each account that has a token balance.
