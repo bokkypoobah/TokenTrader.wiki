@@ -238,6 +238,10 @@ Deployed the following to Testnet:
 
 <br />
 
+---
+
+### Supported Contracts
+
 The contracts supported by https://cryptoderivatives.market/ are:
 * [TokenTraderFactory.sol](https://github.com/bokkypoobah/TokenTrader/blob/376cdb1feccc4fb613daff9d6b0130b70cc942ce/contracts/TokenTraderFactory.sol) v0.9 at [0x21ca8ee818f008692d3a6abd1a1beda5aaecf0e3](https://etherscan.io/address/0x21ca8ee818f008692d3a6abd1a1beda5aaecf0e3#code)
   * Makers, please move these contracts to TokenTraderFactory v1.0 below when convenient.
