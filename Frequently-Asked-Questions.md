@@ -28,6 +28,14 @@ The standard wallets are:
 
 <br />
 
+#### Why can't I buy or sell tokens from/to the smart contracts using an Exchange wallet?
+
+When you buy tokens from a smart contract, you send ethers to the smart contract and the smart contract sends back tokens to your sending account. If you use your exchange ether wallet to by tokens from a smart contract, the tokens will be sent back to your exchange wallet. Your exchange ether wallet may NOT be able to handle the tokens and your tokens may be stuck at your exchange wallet.
+
+When you sell tokens to a smart contract, you will firstly have to call the token's `approve(...)` function to authorise the transfer of your tokens to the smart contract. Your exchange token wallet will not be able to call the token's `approve(...)` function.
+
+<br />
+
 #### How are the ERC20 tokens stored in the wallets?
 
 Your account's token balance is stored as a mapping table in the token contract. View the source code any of the [ERC20 tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens) and you will find a data structure within the contract like `mapping (address => uint256) balances`. This data structure holds the balances for each account that has a token balance.
