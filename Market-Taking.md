@@ -44,5 +44,7 @@ Send funds from a wallet that you control. Do not send funds from exchange walle
 
 If you try to sell more tokens to the smart contract than there are ethers to fulfil the trade, only the correct number of tokens will be transferred from your wallet address. Refer to the [FAQ](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions#when-selling-tokens-what-happens-if-i-sell-more-tokens-than-there-are-ethers-held-by-the-smart-contract).
 
+You will have to be aware of the natural units of the token you are selling. Refer to the [FAQ](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions#what-are-natural-units).
+
 You are responsible for your own trades. We accept no liability for errors or ommissions.
 
