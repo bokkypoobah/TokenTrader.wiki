@@ -62,3 +62,15 @@ If there are insufficient tokens held by the smart contract to fulfil the trade 
 #### When selling tokens, what happens if I sell more tokens than there are ethers held by the smart contract?
 
 If there are insufficient ethers held by the smart contract to fulfil the trade corresponding to the amount of tokens you sent, only the correct number of tokens will be transferred from your wallet address. 
+
+<br />
+
+#### What are natural units?
+
+Ethers have a natural unit with 18 decimal places. 1.23 ether is represented as `1,230,000,000,000,000,000` or `1.23e18` or `123e16` natural units.
+
+Tokens can have different natural units, as specified by the number of decimal places encoded into the smart contract. 
+
+For example, the [GNT](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token) and [REP](https://github.com/bokkypoobah/TokenTrader/wiki/REP-%E2%80%90-Augur) tokens both have 18 decimal places. 2.34 tokens is represented as `2,340,000,000,000,000,000` or `2.34e18` or `234e16` natural units.
+
+The [SNGLS](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-%E2%80%90-SingularDTV) and [UNI](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) tokens both have 0 decimal places. 345 tokens is represented as 345 natural units. You cannot trade fractions of these tokens.
