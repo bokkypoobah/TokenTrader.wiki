@@ -39,3 +39,14 @@ When you sell tokens to a smart contract, you will firstly have to call the toke
 #### How are the ERC20 tokens stored in the wallets?
 
 Your account's token balance is stored as a mapping table in the token contract. View the source code any of the [ERC20 tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens) and you will find a data structure within the contract like `mapping (address => uint256) balances`. This data structure holds the balances for each account that has a token balance.
+
+<br />
+
+#### Why is it advisable to initially send a small transaction to the smart contract?
+
+Whether you are buying tokens from a smart contract or selling tokens to a smart contract, you should always start by testing the smart contract with a small transaction amount. Check that you receive the correct amount of tokens (when you are buying tokens) or ethers (when you are selling tokens) before committing your larger transaction amount. 
+
+This process will help you confirm that:
+
+* You have specified the correct contract address
+* You have used the correct amounts in the transaction. Tokens have a natural unit, e.g., GNT uses 18 decimal places where 1.23 GNT is 1,230,000,000,000,000,000 in the natural unit
