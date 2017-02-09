@@ -50,3 +50,15 @@ This process will help you confirm that:
 
 * You have specified the correct contract address
 * You have used the correct amounts in the transaction. Tokens have a natural unit, e.g., GNT uses 18 decimal places where 1.23 GNT is 1,230,000,000,000,000,000 in the natural unit
+
+<br />
+
+#### When buying tokens, what happens if I send more ethers than there are tokens held by the smart contract?
+
+If there are insufficient tokens held by the smart contract to fulfil the trade corresponding to the amount of ethers you have sent to the smart contract, the excess ethers you sent will be refunded to your wallet address.
+
+<br />
+
+#### When selling tokens, what happens if I sell more tokens than there are ethers held by the smart contract?
+
+If there are insufficient ethers held by the smart contract to fulfil the trade corresponding to the amount of tokens you sent, only the correct number of tokens will be transferred from your wallet address. 
