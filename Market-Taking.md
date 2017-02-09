@@ -1,9 +1,3 @@
-Work in progress. See [this](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#market-maker-operations) in the meantime.
-
-<br />
-
----
-
 A Market Taker can:
 * [Buy Tokens]() from a listed TokenTrader contract by sending ethers to the smart contract address
 * [Sell Tokens]() to a listed TokenTrader contract by approving and then executing the smart contract's [Taker Sell Asset]() function
@@ -23,6 +17,8 @@ Send funds from a wallet that you control. Do not send funds from exchange walle
 If you send more ethers to the smart contract than there are tokens to fulfil the trade, a refund of your excess ethers will be sent to your wallet address. Refer to the [FAQ](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions#when-buying-tokens-what-happens-if-i-send-more-ethers-than-there-are-tokens-held-by-the-smart-contract).
 
 You are responsible for your own trades. We accept no liability for errors or ommissions.
+
+See also [this](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory#market-maker-operations).
 
 <br />
 
