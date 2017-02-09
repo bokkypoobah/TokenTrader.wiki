@@ -1,6 +1,6 @@
 A Market Taker can:
-* [Buy Tokens]() from a listed TokenTrader contract by sending ethers to the smart contract address
-* [Sell Tokens]() to a listed TokenTrader contract by approving and then executing the smart contract's [Taker Sell Asset]() function
+* [Buy Tokens]() from a listed TokenTrader smart contract by sending ethers to the smart contract address
+* [Sell Tokens]() to a listed TokenTrader smart contract by approving and then executing the smart contract's [Taker Sell Asset]() function
 
 <br />
 
