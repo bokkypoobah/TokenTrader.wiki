@@ -46,6 +46,7 @@
 * [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton)
 * [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur)
 * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
+* [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-‐-Swarm-City)
 * [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice)
 * [UNI - Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84)
 
