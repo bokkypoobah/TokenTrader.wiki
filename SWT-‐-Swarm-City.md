@@ -33,9 +33,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 * Click **OK**
 
-  TODO: Update image
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/ARCWatchContract.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/SWTWatchContract.png)
 
 <br />
 
@@ -47,9 +45,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xb9e7f8568e08d5659f5d29c4997173d84cdf2607`. The additional fields should automatically be filled in.
 * Click **OK**
 
-  TODO: Update image
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/ARCWatchToken.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/SWTWatchToken.png)
 
 <br />
 
