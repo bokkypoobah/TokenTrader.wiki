@@ -1,8 +1,20 @@
 Work in progress. See [this](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens) in the meantime.
 
-### ERC20 Tokens And TokenTrader Compatibility
+### ERC20 Tokens And TokenTrader/TokenSeller Compatibility
 
-
+| Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory) or <br /> [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory) | Decimals | Notes |
+| ------ | ---- |:-------:| :------------: | :--------------:| ----- |
+| [1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood) | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | TokenTrader | 18
+| [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO) | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | TokenTrader | 16 | Discontinued
+| [DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO) | [0xe0b7927c...](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a) | TokenTrader | 9
+| [GNT ‐ Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-‐-Golem-Network-Token) | [0xa7447644](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) | **TokenSeller** | 18 | ERC20 Partial
+| [GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token) | [0x936f78b9...](https://etherscan.io/address/0x936f78b9852d12f5cb93177c1f84fb8513d06263) | TokenTrader | 18 | Use to wrap GNT
+| [HKG ‐ Hacker Gold](https://github.com/bokkypoobah/TokenTrader/wiki/HKG-‐-Hacker-Gold) | [0x14f37b57...](https://etherscan.io/address/0x14f37b574242d366558db61f3335289a5035c506#code) | TokenTrader | 3 | This is the new version WITHOUT the [significant bug](https://www.reddit.com/r/ethereum/comments/5lzw0e/psa_hackergolds_hkg_token_has_a_bug_and_will_need/)
+| [ICN ‐ Iconomi](https://github.com/bokkypoobah/TokenTrader/wiki/ICN-‐-Iconomi) | [0x888666ca...](https://etherscan.io/address/0x888666ca69e0f178ded6d75b5726cee99a87d698) | TokenTrader | 18
+| [MKR ‐ Maker DAO](https://github.com/bokkypoobah/TokenTrader/wiki/MKR-‐-Maker-DAO) | [0xc66ea802...](https://etherscan.io/address/0xc66ea802717bfb9833400264dd12c2bceaa34a6d) | TokenTrader | 18
+| [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton) | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | TokenTrader | 18
+| [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur) | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | TokenTrader | 18
+| [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV) | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | TokenTrader | 0
 
 ### What Is Required For A Token To Be ERC20-Compliant?
 
