@@ -10,7 +10,8 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * You don't have to worry that exchange ABC is going to get hacked, fail, get closed down, or run off with your tokens or ethers
 * You have instant control of your tokens and ethers - you don't have to transfer your tokens and ethers to exchange ABC and wait for the deposit to confirm
 * You don't have to be identified and verified by exchange ABC to withdraw your tokens or ethers
-* You don't have deposit, withdrawal or trading limits
+* You don't have a maximum or time-restricted deposit, withdrawal or trading limits
+* You don't have the possibility of your withdrawals being suspended for a month
 * The transactions fees are 0 apart from the Ethereum network transaction fees (remember to donate some of your savings from the 0 transaction fees)
 * The exchange of your tokens (ethers) for ethers (tokens) is instantaneous (yeah, there is a 14 second average Ethereum block time)
 * The exchange of your tokens (ethers) for ethers (tokens) will either succeed or fail in one atomic swap transaction
@@ -20,6 +21,7 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 
 #### What are the disadvantages to using this exchange compared to exchange ABC?
 
+* This exchange contract market only operates on the Ethereum network, with ethers and Ethereum based tokens (but this is the only blockchain worth working on :-))
 * There are more steps required to execute list the trade contracts
 * There are more steps required to sell tokens to the trade contracts. Note that buying tokens from the trade contracts is very very easy
 * All your transaction history is stored in the blockchain, instead of being hidden away in exchange ABC's internal databases
