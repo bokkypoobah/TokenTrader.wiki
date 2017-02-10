@@ -27,7 +27,7 @@ Following is a table of current fully or partially ERC20-compliant tokens, along
 | [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton) | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | TokenTrader | 18
 | [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur) | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | TokenTrader | 18
 | [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV) | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | TokenTrader | 0
-| [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-%E2%80%90-Swarm-City) | [0xb9e7f856...](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607) | TokenTrader | 18
+| [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-%E2%80%90-Swarm-City) | [0xb9e7f856...](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607) | TokenTrader | 18 | Convert from ARC - Arcade City tokens
 | [UNI ‐ Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) | [0x89205a3a...](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7) | TokenTrader | 0
 | [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice) | [0x5c543e7a...](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170) | TokenTrader | 18
 
