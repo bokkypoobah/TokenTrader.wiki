@@ -9,10 +9,18 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * You are always in control of your tokens and ethers
 * You don't have to worry that exchange ABC is going to get hacked, fail, get closed down, or run off with your tokens or ethers
 * You have instant control of your tokens and ethers - you don't have to transfer your tokens and ethers to exchange ABC and wait for the deposit to confirm
-* You don't have to get verified by exchange ABC to withdraw your tokens or ethers
+* You don't have to be identified and verified by exchange ABC to withdraw your tokens or ethers
 * You don't have deposit, withdrawal or trading limits
 * The transactions fees are 0 apart from the Ethereum network transaction fees (remember to donate some of your savings from the 0 transaction fees)
 * This market cannot be taken down. CryptoDerivatives.Market may disappear, but if we do disappear we will leave you with the `geth` JavaScript to query the Ethereum blockchain for the trade contract listings
+
+<br />
+
+#### What are the disadvantages to using this exchange compared to exchange ABC?
+
+* There are more steps required to execute list the trade contracts
+* There are more steps required to sell tokens to the trade contracts. Note that buying tokens from the trade contracts is very very easy
+* All your transaction history is stored in the blockchain, instead of being hidden away in exchange ABC's internal databases
 
 <br />
 
