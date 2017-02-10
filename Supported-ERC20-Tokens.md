@@ -1,8 +1,9 @@
 ### ERC20 Tokens And TokenTrader/TokenSeller Compatibility
 
 | Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory) or <br /> [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory) | Decimals | Notes |
-| ------ | ---- |:-------:| :------------: | :--------------:| ----- |
+| ------ | ---- |:------- | ------------: | :-------------- | ----- |
 | [1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood) | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | TokenTrader | 18
+| [ARC ‐ Arcade City](https://github.com/bokkypoobah/TokenTrader/wiki/ARC-%E2%80%90-Arcade-City) | [0xac709fcb...](https://etherscan.io/address/0xac709fcb44a43c35f0da4e3163b117a17f3770f5) | TokenTrader | 18 | [Convert to SWM - Swarm City](https://www.reddit.com/r/ethtrader/comments/5s24h8/swarm_city_token_now_on_etherdelta/)
 | [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO) | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | TokenTrader | 16 | Discontinued
 | [DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO) | [0xe0b7927c...](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a) | TokenTrader | 9
 | [GNT ‐ Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-‐-Golem-Network-Token) | [0xa7447644](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) | **TokenSeller** | 18 | ERC20 Partial
