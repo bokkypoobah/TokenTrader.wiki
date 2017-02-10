@@ -48,3 +48,13 @@ The `balanceOf(...)`, `transfer(...)` and `transferFrom(...)` functions are used
 The `balanceOf(...)` and `transfer(...)` functions are used in the TokenSeller smart contract.
 
 Currently, only the [GNT - Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token) does not implement the `transferFrom(...)` and `approve(...)` function and therefore can only be used with the TokenSeller smart contract.
+
+<br />
+
+---
+
+### Can Other Tokens Be Listed On CryptoDerivatives.Market?
+
+If the token is fully ERC20-compliant, just go ahead and create your trade contracts. This website will automatically pick up the new token. If there are any errors with the display or decimal places, please email [Support](mailto:support@cryptoderivatives.market) and it will be adjusted.
+
+Refer to [FAQ](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions#i-am-interested-in-trading-token-xyz-and-it-is-not-listed-on-the-website-can-you-list-it).
