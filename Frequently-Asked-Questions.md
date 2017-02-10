@@ -4,6 +4,17 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 
 <br />
 
+#### What makes this exchange contract market better than exchange ABC?
+
+* You are always in control of your tokens and ethers
+* You don't have to trust that exchange ABC is going to get hacked, fail, or run off with your tokens or ethers
+* You have instant control of your tokens and ethers - you don't have to transfer your tokens and ethers to exchange ABC and wait for the deposit to confirm
+* You don't have to get verified by exchange ABC to withdraw your tokens or ethers
+* You don't have deposit, withdrawal or trading limits
+* The transactions fees are 0 apart from the Ethereum network transaction fees (remember to donate some of your savings from the 0 transaction fees)
+
+<br />
+
 #### I am interested in trading token XYZ and it is not listed on the website. Can you list it?
 
 If the token is fully ERC20-compliant, just go ahead and create your trade contracts. This website will automatically pick up the new token. If there are any errors with the display or decimal places, please email [Support](mailto:support@cryptoderivatives.market) and it will be adjusted.
