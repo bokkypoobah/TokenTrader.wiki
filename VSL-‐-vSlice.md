@@ -14,7 +14,7 @@
 * Symbol: `VSL`
 * Name: `vSlice` (vDice token)
 * Address: [`0x5c543e7ae0a1104f78406c340e9c64fd9fce5170`](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170)
-* Decimal places: `16` (TODO: To check again)
+* Decimal places: `18`
 * Total supply: `33,390,496`
 
 <br />
