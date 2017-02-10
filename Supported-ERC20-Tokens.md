@@ -1,3 +1,14 @@
+**Table of contents**
+* [ERC20 Tokens And TokenTrader/TokenSeller Compatibility](#erc20-tokens-and-tokentradertokenseller-compatibility)
+* [What Is Required For A Token To Be ERC20-Compliant?](#what-is-required-for-a-token-to-be-erc20-compliant)
+  * [ERC20 Functions Required For The TokenTrader Smart Contract](#erc20-functions-required-for-the-tokentrader-smart-contract)
+  * [ERC20 Functions Required For The TokenSeller Smart Contract](#erc20-functions-required-for-the-tokenseller-smart-contract)
+* [Can Other Tokens Be Listed On CryptoDerivatives.Market?](#can-other-tokens-be-listed-on-cryptoderivativesmarket)
+
+<br />
+
+---
+
 ### ERC20 Tokens And TokenTrader/TokenSeller Compatibility
 
 | Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory) or <br /> [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory) | Decimals | Notes |
