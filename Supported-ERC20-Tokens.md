@@ -22,7 +22,7 @@
 
 ### What Is Required For A Token To Be ERC20-Compliant?
 
-For a token to be ERC20-compliant, the following functions will need to be implemented in the token contract.
+For a token to be [ERC20](https://github.com/ethereum/EIPs/issues/20)-compliant, the following functions will need to be implemented in the token contract.
 
 ```javascript
 // https://github.com/ethereum/EIPs/issues/20
