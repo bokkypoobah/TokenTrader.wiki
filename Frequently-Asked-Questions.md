@@ -12,6 +12,7 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * You don't have to get verified by exchange ABC to withdraw your tokens or ethers
 * You don't have deposit, withdrawal or trading limits
 * The transactions fees are 0 apart from the Ethereum network transaction fees (remember to donate some of your savings from the 0 transaction fees)
+* This market cannot be taken down. CryptoDerivatives.Market may disappear, but if we do disappear we will leave you with the `geth` JavaScript to query the Ethereum blockchain for the trade contract listings
 
 <br />
 
