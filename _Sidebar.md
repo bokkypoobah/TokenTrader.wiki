@@ -19,6 +19,7 @@
 * [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-‐-Swarm-City)
 * [UNI - Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84)
 * [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice)
+
 ### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
 ### [FAQ](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions)
 ### [Why Donate](https://github.com/bokkypoobah/TokenTrader/wiki/Why-Donate)
