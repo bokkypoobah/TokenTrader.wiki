@@ -12,6 +12,8 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * You don't have to be identified and verified by exchange ABC to withdraw your tokens or ethers
 * You don't have deposit, withdrawal or trading limits
 * The transactions fees are 0 apart from the Ethereum network transaction fees (remember to donate some of your savings from the 0 transaction fees)
+* The exchange of your tokens (ethers) for ethers (tokens) is instantaneous (yeah, there is a 14 second average Ethereum block time)
+* The exchange of your tokens (ethers) for ethers (tokens) will either succeed or fail in one atomic swap transaction
 * This market cannot be taken down. CryptoDerivatives.Market may disappear, but if we do disappear we will leave you with the `geth` JavaScript to query the Ethereum blockchain for the trade contract listings
 
 <br />
