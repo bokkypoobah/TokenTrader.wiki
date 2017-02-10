@@ -1,5 +1,3 @@
-Work in progress. See [this](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens) in the meantime.
-
 ### ERC20 Tokens And TokenTrader/TokenSeller Compatibility
 
 | Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory) or <br /> [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory) | Decimals | Notes |
@@ -19,7 +17,7 @@ Work in progress. See [this](https://github.com/bokkypoobah/TokenTrader/wiki/ERC
 | [UNI ‐ Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) | TokenTrader | 0
 | [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice) | TokenTrader | 18
 
-33390496.033375600026660590
+<br />
 
 ### What Is Required For A Token To Be ERC20-Compliant?
 
@@ -38,9 +36,12 @@ contract ERC20 {
     event Approval(address indexed _owner, address indexed _spender, uint _value);
 }
 ```
+<br />
 
 #### ERC20 Functions Required For The TokenTrader Smart Contract
 The `balanceOf(...)`, `transfer(...)` and `transferFrom(...)` functions are used in the TokenTrader smart contract. Additionally, before selling tokens to a TokenTrader smart contract, the user has to call `approve(...)` to approve the transfer of tokens from the user's wallet address to the smart contract address.
+
+<br />
 
 #### ERC20 Functions Required For The TokenSeller Smart Contract
 The `balanceOf(...)` and `transfer(...)` functions are used in the TokenSeller smart contract.
