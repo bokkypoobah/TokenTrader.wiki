@@ -7,7 +7,7 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 #### What makes this exchange contract market better than exchange ABC?
 
 * You are always in control of your tokens and ethers
-* You don't have to trust that exchange ABC is going to get hacked, fail, or run off with your tokens or ethers
+* You don't have to worry that exchange ABC is going to get hacked, fail, get closed down, or run off with your tokens or ethers
 * You have instant control of your tokens and ethers - you don't have to transfer your tokens and ethers to exchange ABC and wait for the deposit to confirm
 * You don't have to get verified by exchange ABC to withdraw your tokens or ethers
 * You don't have deposit, withdrawal or trading limits
