@@ -61,8 +61,9 @@ See [History](https://github.com/bokkypoobah/TokenTrader/wiki/History) for previ
 * Completed - Document usage of the [GNTTokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory) contracts
 * Completed - Announce the [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
 * Completed - List the new contracts on the fully-functional Test site https://cryptoderivatives.market/test/
-* Document usage of the TokenTraderFactory and TokenSellerFactory contracts in this wiki
-* Deploy the new site to https://cryptoderivatives.market
+* Completed - Deploy the new site to https://cryptoderivatives.market
+* In Progress - Document usage of the TokenTraderFactory and TokenSellerFactory contracts in this wiki
+* In Progress - Ongoing improvements to site
 * Rewrite https://github.com/bokkypoobah/FindGNTTokenTrader to list the new TokenTraderFactory and TokenSellerFactory contracts
 
 <br />
