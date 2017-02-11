@@ -8,7 +8,7 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 
 * You are always in control of your tokens and ethers
 * You don't have to worry that exchange ABC is going to get hacked, fail, get closed down, or run off with your tokens or ethers
-* You have instant control of your tokens and ethers - you don't have to transfer your tokens and ethers to exchange ABC and wait for the deposit to confirm
+* You have instant control of your tokens and ethers - you don't have to transfer your tokens and ethers to exchange ABC and wait 30 minutes for your deposit to be confirmed
 * You don't have to be identified and verified by exchange ABC to withdraw your tokens or ethers
 * You don't have a maximum or time-restricted deposit, withdrawal or trading limits
 * You don't have the possibility of your withdrawals being suspended for a month
