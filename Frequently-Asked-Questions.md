@@ -13,9 +13,9 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * You don't have a maximum or time-restricted deposit, withdrawal or trading limits
 * You don't have the possibility of your withdrawals being suspended for a month
 * The transactions fees are 0 apart from the Ethereum network transaction fees (remember to donate some of your savings from the 0 transaction fees)
-* The exchange of your tokens (ethers) for ethers (tokens) is instantaneous (yeah, there is a 14 second average Ethereum block time)
+* The exchange of your tokens (ethers) for ethers (tokens) is instantaneous (there is a 14 second average Ethereum block time)
 * The exchange of your tokens (ethers) for ethers (tokens) will either succeed or fail in one atomic swap transaction
-* This market cannot be taken down. CryptoDerivatives.Market may disappear, but if we do disappear we will leave you with the `geth` JavaScript to query the Ethereum blockchain for the trade contract listings
+* This market cannot be taken down. CryptoDerivatives.Market may disappear, but if we do disappear we will leave you with the `geth` JavaScript to query the Ethereum blockchain for the trade contract listings - see [FindGNTTokenTrader](https://github.com/bokkypoobah/FindGNTTokenTrader) for an old version of this script
 
 <br />
 
@@ -24,6 +24,7 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * This exchange contract market only operates on the Ethereum network, with ethers and Ethereum based tokens (but this is the only blockchain worth working on)
 * There are more steps required to execute list the trade contracts
 * There are more steps required to sell tokens to the trade contracts. Note that buying tokens from the trade contracts is very very easy
+* You may have to execute your trades against different contracts for the volume you want to trade
 * All your transaction history is stored in the blockchain, instead of being hidden away in exchange ABC's internal databases
 
 <br />
