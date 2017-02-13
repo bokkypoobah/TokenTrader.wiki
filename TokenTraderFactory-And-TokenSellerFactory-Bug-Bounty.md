@@ -7,12 +7,15 @@ If you want to test the contracts above on Testnet, I have deployed a [TestERC20
 
 <br />
 
-## The Bug Bounty - Reward Now 108 ETH
+## The Bug Bounty - Reward Now 216 ETH
 The maximum reward paid under this bounty is **50 ethers** for bugs that would result in the loss of ethers and/or tokens. In addition to the bounty reward, you will be entered into The BokkyPooBah Hall of Fame.
 
 This amount will be supplemented by any donations to the [https://cryptoderivatives.market/](https://cryptoderivatives.market/) donation address [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) during the months of January and February 2017. Donations so far are:
 * Jan 21 2017 - [Tx #0xeecd2155](https://etherscan.io/tx/0xeecd2155f697786c82ee4ee109a96f092e662469b622dbfe874b2622be51f2a7) 3 ETH. The maximum reward is now 53 ETH.
 * Jan 23 2017 - A very generous donation [Tx #0xcc9226e3...](https://etherscan.io/tx/0xcc9226e3c6cb5c3564dc5cc0cd99ef2bcfda3a60afe28d64082d3e2614219e2b) of 55 ETH. The maximum reward is now **108 ETH**
+* Feb 12 2017 - [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte), the original TokenTraderFactory author, has matched the 108 ETH bug bountry with an additional 108 ETH - [0x4ddb6065...](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d).
+* Feb 14 2017 - [Bartosz Ocytko](https://github.com/bocytko) has been awarded [40 ETH](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d) for finding some (impossible in real-life, but very useful to know) overflow conditions - see below for details. 
+  I will add another 40 ETH to the bug bounty, bringing the new balance to 216 ETH.
 
 Note: 
 * Feb 05 2017 - [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte), the original TokenTraderFactory author, has found a bug in the TokenTraderFactory (see below) but has decided not to claim the bounty.
@@ -42,5 +45,18 @@ If you want to support this bug bounty (and [https://cryptoderivatives.market/](
 
   Here are the [diffs](https://github.com/bokkypoobah/TokenTrader/commit/376cdb1feccc4fb613daff9d6b0130b70cc942ce) of the fixed bug in in `TokenTraderFactory` and `TokenSellerFactory`
 
-2. {{Your Name Here?}}
+2. Feb 14 2017 - [Bartosz Ocytko](https://github.com/bocytko) has found an overflow condition that allows the GNTTokenTrader, TokenTrader and TokenSeller contracts to exchange the tokens for very little ethers. The conditions for this situation to occur are very very unlikely as it requires:
+  * the ERC20 token supply to be at least 2^255
+  * the Maker creates a TokenTrader or TokenSeller contract with `sellPrice = 2^256` and `units = 1`
+  * transfers 2^255 tokens to the newly created contract
+  * the Taker can then receive 2^255 tokens from the newly created contract.
+
+  **All** the existing GNTTokenTrader, TokenTrader and TokenSeller contracts as listed on the https://cryptoderivatives.market/ site are **safe** from the **overflow bug described above** as:
+  * The are no tokens with supply >= 2^255
+  * If there was a token with supply >= 2^255, it is even more unlikely that the Maker would own this whole amount
+  * The GNTTokenTrader, TokenTrader and TokenSeller with `sellPrice = 2^256` will automatically get filtered out from the existing "reasonableness" checks
+
+For his efforts of pointing out this condition and suggesting a fix, [40 ETH](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d) has been awarded to Bartosz. Thanks Bartosz!
+
+3. {{Your Name Here?}}
 
