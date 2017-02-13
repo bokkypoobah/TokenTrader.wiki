@@ -21,6 +21,7 @@
 * [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice)
 
 ### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
+* [BokkyPooBah Hall of Fame](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty#the-bokkypoobah-hall-of-fame)
 ### [FAQ](https://github.com/bokkypoobah/TokenTrader/wiki/Frequently-Asked-Questions)
 ### [Why Donate](https://github.com/bokkypoobah/TokenTrader/wiki/Why-Donate)
 ### [History](https://github.com/bokkypoobah/TokenTrader/wiki/History)
