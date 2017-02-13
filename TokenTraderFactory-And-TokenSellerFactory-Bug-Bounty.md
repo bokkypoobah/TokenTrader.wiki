@@ -56,7 +56,7 @@ If you want to support this bug bounty (and [https://cryptoderivatives.market/](
   * If there was a token with supply >= 2^255, it is even more unlikely that the Maker would own this whole amount
   * The GNTTokenTrader, TokenTrader and TokenSeller with `sellPrice = 2^256` will automatically get filtered out from the existing "reasonableness" checks
 
-  For his efforts of pointing out this condition and suggesting a fix, [40 ETH](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d) has been awarded to Bartosz. Thanks Bartosz!
+  For his efforts of pointing out this condition and suggesting a fix, [40 ETH](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d) has been awarded to Bartosz. Thanks Bartosz for auditing the contracts and helping keep it safe!
 
 3. {{Your Name Here?}}
 
