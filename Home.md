@@ -16,7 +16,7 @@ There are two types of these contracts:
 
 There is also a soon-to-be-deprecated [GNTTokenTrader & Factory](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-And-GNTTokenTraderFactory) contract deployed at [0xc4af56cd5254aef959d4bce2f75874007808b701](https://etherscan.io/address/0xc4af56cd5254aef959d4bce2f75874007808b701#code). Market Makers should move their existing GNTTokenTrader contracts to the new TokenSeller contracts when convenient.
 
-You can find a list of compatible ERC20-compliant digital assets in [ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/ERC20-Tokens). A testing token has also been deployed to Testnet.
+You can find a list of compatible ERC20-compliant digital assets in [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens). ERC20-compliant tokens that are not in this list can be added to this exchange market by deploying TokenTrader contracts on the token and your new listing will automagically appear as a new market. 
 
 <br />
 
@@ -43,7 +43,7 @@ Deployed the following to Testnet:
 
 ### Bug Bounty
 
-A [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) on the TokenTrader(Factory) and TokenSeller(Factory) contracts is currently active.
+A [216 ETH Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) on the TokenTrader(Factory) and TokenSeller(Factory) contracts is currently active. Scrutinise the source code as this will help improve the smart contracts that hold many tokens and ethers.
 
 <br />
 
