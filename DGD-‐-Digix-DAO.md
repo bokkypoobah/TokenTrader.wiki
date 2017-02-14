@@ -16,6 +16,8 @@
 * Address: [`0xe0b7927c4af23765cb51314a0e0521a9645f0e2a`](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a)
 * Decimal places: `9`
 * Total supply: `1,983,346.5433`
+* Further information:
+  * [DigixDAO Mist Configuration](https://gist.github.com/tymat/2ff26770af751f71456c9dc90e9cd5fb#i-digixdao-mist-configuration)
 
 <br />
 
