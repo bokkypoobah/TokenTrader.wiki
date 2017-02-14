@@ -15,7 +15,7 @@ This amount will be supplemented by any donations to the [https://cryptoderivati
 * Jan 23 2017 - A very generous donation [Tx #0xcc9226e3...](https://etherscan.io/tx/0xcc9226e3c6cb5c3564dc5cc0cd99ef2bcfda3a60afe28d64082d3e2614219e2b) of 55 ETH. The maximum reward is now **108 ETH**
 * Feb 12 2017 - [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte), the original TokenTraderFactory author, has matched the 108 ETH bug bountry with an additional 108 ETH - [0x4ddb6065...](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d).
 * Feb 14 2017 - [Bartosz Ocytko](https://github.com/bocytko) has been awarded [40 ETH](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d) for finding some (impossible in real-life, but very useful to know) overflow conditions - see below for details. 
-  I will add another 40 ETH to the bug bounty, bringing the new balance to 216 ETH.
+  I will add another 40 ETH to the bug bounty, bringing the new balance to **216 ETH**.
 
 Note: 
 * Feb 05 2017 - [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte), the original TokenTraderFactory author, has found a bug in the TokenTraderFactory (see below) but has decided not to claim the bounty.
