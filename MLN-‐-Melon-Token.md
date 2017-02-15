@@ -15,7 +15,7 @@
 * Name: `Melon Token`
 * Address: [`0xbeb9ef514a379b997e0798fdcc901ee474b6d9a1`](https://etherscan.io/address/0xbeb9ef514a379b997e0798fdcc901ee474b6d9a1)
 * Decimal places: `18`
-* Total supply: `227,000`
+* Total supply: `749,400`
 * Note: MLN tokens cannot be transferred before `endTime = 1489575600` or Mar 15 2017 @ 11:00am (UTC)
 
 <br />
