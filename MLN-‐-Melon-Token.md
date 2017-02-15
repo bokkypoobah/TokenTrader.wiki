@@ -16,6 +16,7 @@
 * Address: [`0x3bf541f87056d134e0109be1be92978b26cb09e0`](https://etherscan.io/address/0x3bf541f87056d134e0109be1be92978b26cb09e0)
 * Decimal places: `18`
 * Total supply: `227,000`
+* Note: MLN tokens cannot be transferred before `endTime = 1489575600` or Mar 15 2017 @ 11:00am (UTC)
 
 <br />
 
