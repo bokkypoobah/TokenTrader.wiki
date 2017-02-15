@@ -24,7 +24,7 @@
 ## How To Watch The MLN Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `SNGLS`
+* Under **CONTRACT NAME**, enter `MLN`
 * Under **CONTRACT ADDRESS**, enter `0x3bf541f87056d134e0109be1be92978b26cb09e0`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
