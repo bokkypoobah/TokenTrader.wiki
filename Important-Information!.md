@@ -50,7 +50,7 @@ This site is run by donations, so please consider donating to so we can spend ti
 
 ## Where Are The Smart Contracts?
 
-You can find the source code and deployment address of the latest deployed contracts at [Latest Deployed Contracts - Jan 25 2017](https://github.com/bokkypoobah/TokenTrader/wiki#latest-deployed-contracts---jan-25-2017).
+You can find the source code and deployment address of the latest deployed contracts at [History - Supported Contracts - Jan 25 2017](https://github.com/bokkypoobah/TokenTrader/wiki/History#supported-contracts).
 
 <br />
 
