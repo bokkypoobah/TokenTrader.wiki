@@ -26,7 +26,7 @@ As a Market Taker, you send ethers to the smart contracts to receive the tokens,
 
 The source code is available for you to scrutinise, and the validated source code is available at the deployment address of the smart contract. Don't trust me. Trust the code. 
 
-And I am offering a [108 ETH Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) so you and other people can scrutinise the code for bugs.
+And I am offering a [216 ETH Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) so you and other people can scrutinise the code for bugs.
 
 <br />
 
