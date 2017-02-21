@@ -111,6 +111,12 @@ Further instructions are available at the top of the `getGNTBalances` file.
 
 * If you want to transfer all of your token balance, [Check Your GNT Token Balance In Ethereum Wallet / Mist](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-%E2%80%90-Golem-Network-Token#how-to-check-your-gnt-token-balance-in-ethereum-wallet--mist). Copy the **balance of** amount and paste it into the **value** field in the screen above.
 
+If your transfers are failing:
+* Check that the amount of gas sent is sufficient to execute the transaction.
+* Check that the amount you are specifying is in the natural unit, e.g., `1230000000000000000` is `1230000000000000000 / 1e18 = 1.23` GNTs .
+
+![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/GNTTransferTokensCheckGas.png)
+
 <br />
 
 ---
