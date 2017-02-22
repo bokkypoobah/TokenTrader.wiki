@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The SWT Contract In Ethereum Wallet / Mist](#how-to-watch-the-swm-contract-in-ethereum-wallet--mist)
-* [How To Watch The SWT Token In Ethereum Wallet / Mist](#how-to-watch-the-swm-token-in-ethereum-wallet--mist)
-* [The SWT Token Source Code](#the-swm-token-source-code)
+* [How To Watch The SWT Contract In Ethereum Wallet / Mist](#how-to-watch-the-swt-contract-in-ethereum-wallet--mist)
+* [How To Watch The SWT Token In Ethereum Wallet / Mist](#how-to-watch-the-swt-token-in-ethereum-wallet--mist)
+* [The SWT Token Source Code](#the-swt-token-source-code)
 
 <br />
 
