@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The SWM Contract In Ethereum Wallet / Mist](#how-to-watch-the-swm-contract-in-ethereum-wallet--mist)
-* [How To Watch The SWM Token In Ethereum Wallet / Mist](#how-to-watch-the-swm-token-in-ethereum-wallet--mist)
-* [The SWM Token Source Code](#the-swm-token-source-code)
+* [How To Watch The SWT Contract In Ethereum Wallet / Mist](#how-to-watch-the-swm-contract-in-ethereum-wallet--mist)
+* [How To Watch The SWT Token In Ethereum Wallet / Mist](#how-to-watch-the-swm-token-in-ethereum-wallet--mist)
+* [The SWT Token Source Code](#the-swm-token-source-code)
 
 <br />
 
@@ -11,21 +11,21 @@
 
 ## Token Contract Information
 
-* Symbol: `SWM`
+* Symbol: `SWT`
 * Name: `Swarm City`
 * Address: [`0xb9e7f8568e08d5659f5d29c4997173d84cdf2607`](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607)
 * Decimal places: `18`
-* Total supply: `45,843.786745088055003568` currently. 
-* Note: ARC Arcade City can be converted into SWM Swarm City - see [Swarm City Token now on EtherDelta](https://www.reddit.com/r/ethtrader/comments/5s24h8/swarm_city_token_now_on_etherdelta/)
+* Total supply: `45,843.786745088055003568` currently.
+* Note: ARC Arcade City can be converted into SWT Swarm City - see [Swarm City Token now on EtherDelta](https://www.reddit.com/r/ethtrader/comments/5s24h8/swarm_city_token_now_on_etherdelta/)
 
 <br />
 
 ---
 
-## How To Watch The SWM Contract In Ethereum Wallet / Mist
+## How To Watch The SWT Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `SWM`
+* Under **CONTRACT NAME**, enter `SWT`
 * Under **CONTRACT ADDRESS**, enter `0xb9e7f8568e08d5659f5d29c4997173d84cdf2607`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
