@@ -64,6 +64,14 @@ You can find the history of the REP TokenTraderFactory, GNT TokenTraderFactory a
 
 All information on the blockchain is available for anyone to see, and will be for the future. CryptoDerivatives.Market respects your privacy and does not want to collect any information other that what is required to run the site smoothly. And we will purge this information when it is no longer required.
 
+We like our privacy and expect you to do so too.
+
+<br />
+
+## Is This Site Affected By Cloudbleed?
+
+No. This site is not affected by Cloudbleed. No passwords are required or requested, and this service does not use Cloudflare. For further information on Cloudbleed, see https://techcrunch.com/2017/02/23/major-cloudflare-bug-leaked-sensitive-data-from-customers-websites/ and https://www.reddit.com/r/ethereum/comments/5vwb2l/cloudbleed_cloudflare_leaked_passwords_2fa/ .
+
 <br />
 
 Enjoy. Check the code to satisfy yourself. We accept no responsibility for any losses!!!
