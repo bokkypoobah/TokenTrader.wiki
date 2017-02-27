@@ -40,6 +40,22 @@ If you send more tokens that there are ethers in the smart contract, the smart c
 
 <br />
 
+## Do Not Transfer Tokens Directly To The Contract When Trying To Sell Your Tokens To The Contract
+
+Do NOT directly transfer your tokens to the contract address!
+
+Instead:
+
+* Watch the token contract in your wallet
+* Watch the TokenTrader contract in your wallet
+* Execute the token contract's `approve(address _spender, uint256 _value)` function specifying the contract address as the `_spender` and the amount of tokens as `_value`
+* Execute the TokenTrader's `takerSellAsset(uint256 amountOfTokensToSell)` function specifying the number of tokens you intend to sell
+* The amounts specified in the `approve(...)` and `takerSellAsset(...)` above are in the natural units. You will have to take into account the number of decimal places specified for the token. GNT, for example, has 18 decimal places. 1.23 GNT is 1,230,000,000,000,000,000 in the natural unit
+* See [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens) for information on the decimal places
+
+
+<br />
+
 ## What Are The Fees?
 
 There are no fees from executing these contracts other for the standard Ethereum transaction fee. See [Fees](https://github.com/bokkypoobah/TokenTrader/wiki/Fees) for further information.
