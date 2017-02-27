@@ -42,7 +42,7 @@ If you send more tokens that there are ethers in the smart contract, the smart c
 
 ## Do Not Transfer Tokens Directly To The Contract When Trying To Sell Your Tokens To The Contract
 
-Do NOT directly transfer your tokens to the contract address!
+If you want to sell your tokens to a TokenTrader contract, **do NOT directly transfer your tokens to the contract address!**
 
 Instead:
 
