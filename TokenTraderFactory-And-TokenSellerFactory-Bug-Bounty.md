@@ -7,7 +7,7 @@ If you want to test the contracts above on Testnet, I have deployed a [TestERC20
 
 <br />
 
-## The Bug Bounty - Reward Now 216 ETH
+## The Bug Bounty - Reward Now 220 ETH
 The maximum reward paid under this bounty is **50 ethers** for bugs that would result in the loss of ethers and/or tokens. In addition to the bounty reward, you will be entered into The BokkyPooBah Hall of Fame.
 
 This amount will be supplemented by any donations to the [https://cryptoderivatives.market/](https://cryptoderivatives.market/) donation address [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) during the months of January and February 2017. Donations so far are:
@@ -16,6 +16,7 @@ This amount will be supplemented by any donations to the [https://cryptoderivati
 * Feb 12 2017 - [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte), the original TokenTraderFactory author, has matched the 108 ETH bug bountry with an additional 108 ETH - [0x4ddb6065...](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d).
 * Feb 14 2017 - [Bartosz Ocytko](https://github.com/bocytko) has been awarded [40 ETH](https://etherscan.io/tx/0x4ddb60659cee7ef4c65616325c1f31fcba8787fa9a751f5480770c498e7c999d) for finding some (impossible in real-life, but very useful to know) overflow conditions - see below for details. 
   I will add another 40 ETH to the bug bounty, bringing the new balance to **216 ETH**.
+* Feb 26 2017 - Another donation [Tx 0xc3468cd4...](https://etherscan.io/tx/0xc3468cd4a0360e7c8f4e8bd4a4213fc7c9c0570de46a14d1f7427abf1b0c202a) of 4 ETH. Thank you! The new bug bounty balances is **220 ETH**
 
 Note: 
 * Feb 05 2017 - [/u/JonnyLatte](https://www.reddit.com/user/JonnyLatte), the original TokenTraderFactory author, has found a bug in the TokenTraderFactory (see below) but has decided not to claim the bounty.
