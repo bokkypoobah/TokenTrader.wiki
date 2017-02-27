@@ -1,0 +1,1 @@
+Moved to [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens).
