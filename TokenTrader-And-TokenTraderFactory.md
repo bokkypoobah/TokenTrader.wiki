@@ -1,9 +1,16 @@
-The TokenTrader contract is created by a user on the Ethereum blockchain. This contract allows them to buy a digital asset for a specified price in ethers, and/or to sell a digital asset for a specified price in ethers.
+The TokenTrader contract enables users to trade fully ERC20 compliant tokens on the Ethereum blockchain. 
 
-The user creating the smart contract to list the buy and/or sell trade is called the market **Maker**.
+A Market Maker calls the TokenTraderFactory `createTradeContract(...)` function to deploy a new TokenTrader contract that the Maker owns. The Market Maker specifies the rate at which tokens will be bought and sold by the contract. The Market Maker then load up the new TokenTrader contract with ERC20 compliant tokens and/or ethers.
 
-The user that executes a trade against a smart contract is called the market **Taker**.
+If the TokenTrader contract has a positive token balance, a Market Taker can send ethers to the TokenTrader contract and the contract will send the number of tokens bought to the Taker's account.
 
+If the TokenTrader contract has a positive ether balance, a Taker can `approve(...)` the transfer of their tokens to the TokenTrader contract, and then call the TokenTrader contract's `takerSellAsset(...)` function that will transfer the number of tokens sold to the TokenTrader contract and send ethers to the Taker's ccount.
+
+### Notes
+1. Always test the use of these contracts with small amounts of ethers and/or tokens before committing larger amounts.
+2. You are responsible for your own trades. We accept no liability for errors or ommissions. Methods are provided on this page for you to independently verify the correctness of these contracts, and always test first with small amounts.
+3. The [TokenTraderFactory And TokenSellerFactory Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) is now active. Please consider checking the contracts for bugs.
+4. Do **NOT** use the TokenTrader contracts for Golem Network Tokens (GNTs) as the GNT contract does not implement the `approve(...)` and `transferFrom(...)` functions. There is a check in the TokenTraderFactory `createTraderContract(...)` function to prevent users accidentally listing GNTs with the TokenTrader contracts anyway.
 
 <br />
 
