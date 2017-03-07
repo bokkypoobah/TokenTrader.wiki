@@ -28,7 +28,7 @@
 ## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `RBX`
+* Under **CONTRACT NAME**, enter `WBTC`
 * Under **CONTRACT ADDRESS**, enter `0x9453be6fd512c7d4c97658f856c863bdc88496f3`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
@@ -57,11 +57,11 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Check Your Token Balance In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `RBX` contract
+* Click on the `WBTC` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **READ FROM CONTRACT** section and under **Balance of**:
  * Enter the address you want to check the token balance of
- * The token balance will be displayed in the Natural Units with 2 decimal places, e.g., 1230 is 12.30 / 1e8 = 12.40 token units
+ * The token balance will be displayed in the Natural Units with 2 decimal places, e.g., 1230 is 1230 / 1e2 = 12.30 token units
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCCheckTokenBalance.png)
 
@@ -77,7 +77,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Transfer** function
  * Under **to**, enter the address you want to transfer the token to
- * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, 2 decimal places, e.g., 1230 is 12.30 / 1e8 = 12.40 token units
+ * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 2 decimal places, e.g., 1230 is 1230 / 1e2 = 12.30 token units
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
 
@@ -95,7 +95,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Move To Waves** function
  * Under **Waves address**, enter the correct Waves address you want to transfer the token to
- * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+ * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 2 decimal places, e.g., 1230 is 1230 / 1e2 = 12.30 token units
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCMoveToWaves.png)
