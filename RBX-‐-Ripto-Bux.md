@@ -57,7 +57,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Check Your Token Balance In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the RBX contract
+* Click on the `RBX` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **READ FROM CONTRACT** section and under **Balance of**:
  * Enter the address you want to check the token balance of
@@ -72,7 +72,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Transfer Your Tokens In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the RBX contract
+* Click on the `RBX` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Transfer** function
@@ -90,7 +90,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the RBX contract
+* Click on the `RBX` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Move To Waves** function
