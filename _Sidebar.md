@@ -16,7 +16,7 @@
 * [MKR ‐ Maker DAO](https://github.com/bokkypoobah/TokenTrader/wiki/MKR-‐-Maker-DAO)
 * [MLN ‐ Melon Token](https://github.com/bokkypoobah/TokenTrader/wiki/MLN-%E2%80%90-Melon-Token)
 * [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton)
-* [RBUX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBUX-‐-Ripto-Bux)
+* [RBX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBX-‐-Ripto-Bux)
 * [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur)
 * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
 * [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-‐-Swarm-City)
