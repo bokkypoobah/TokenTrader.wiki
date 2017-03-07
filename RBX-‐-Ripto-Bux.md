@@ -60,8 +60,9 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Click on the RBX contract
 * Click on **SHOW CONTRACT INFO**
 * In the **READ FROM CONTRACT** section and under **Balance of**:
-** Enter the address you want to check the token balance of
-** The token balance will be displayed in the Natural Units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+ * Enter the address you want to check the token balance of
+ * The token balance will be displayed in the Natural Units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXCheckTokenBalance.png)
 
 <br />
@@ -74,11 +75,12 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Click on the RBX contract
 * Click on **SHOW CONTRACT INFO**
 * In the **WRITE TO CONTRACT** section and under **Select function**:
-** Select the **Transfer** function
-** Under **to**, enter the address you want to transfer the token to
-** Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
-** Under **Execute from**, select the account you want to transfer your tokens from
-** Click on **Execute**, then confirm your transaction
+ * Select the **Transfer** function
+ * Under **to**, enter the address you want to transfer the token to
+ * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+ * Under **Execute from**, select the account you want to transfer your tokens from
+ * Click on **Execute**, then confirm your transaction
+
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXTransferTokens.png)
 
 <br />
@@ -87,11 +89,15 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ## How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
 
-TODO: Update text
-In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
-* Under **TOKEN CONTRACT ADDRESS**, enter `0x74aca0f1a40f7e0f3845dadf52c65060de7749af`. The additional fields should automatically be filled in.
-* Click **OK**
-
+[Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
+* Click on the RBX contract
+* Click on **SHOW CONTRACT INFO**
+* In the **WRITE TO CONTRACT** section and under **Select function**:
+ * Select the **Move To Waves** function
+ * Under **Waves address**, enter the correct Waves address you want to transfer the token to
+ * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+ * Under **Execute from**, select the account you want to transfer your tokens from
+ * Click on **Execute**, then confirm your transaction
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXMoveToWaves.png)
 
 <br />
