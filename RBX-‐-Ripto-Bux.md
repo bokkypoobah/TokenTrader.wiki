@@ -2,7 +2,10 @@
 
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
-* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-rbx-token-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-token-in-ethereum-wallet--mist)
+* [How To Check Your Token Balance In Ethereum Wallet / Mist](#how-to-check-your-token-balance-in-ethereum-wallet--mist)
+* [How To Transfer Your Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-tokens-in-ethereum-wallet--mist)
+* [How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist]()
 * [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
@@ -77,7 +80,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## How To Swap Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
+## How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
 
 TODO: Update text
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
