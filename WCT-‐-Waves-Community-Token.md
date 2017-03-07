@@ -72,7 +72,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Transfer Your Tokens In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `BTC` contract
+* Click on the `WCT` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Transfer** function
