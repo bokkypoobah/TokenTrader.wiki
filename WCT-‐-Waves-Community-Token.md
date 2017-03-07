@@ -18,7 +18,7 @@
 * Name: `Waves Community Token`
 * Address: [`0x9453be6fd512c7d4c97658f856c863bdc88496f3`](https://etherscan.io/address/0x9453be6fd512c7d4c97658f856c863bdc88496f3)
 * Decimal places: `2`
-* Total supply: `1,000,000,000`
+* Total supply: `10,000,000`
 * Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`DHgwrRvVyqJsepd32YbBqUeDH4GJ1N984X8QoekjgH8J`](http://wavesexplorer.com/tx/DHgwrRvVyqJsepd32YbBqUeDH4GJ1N984X8QoekjgH8J)). See https://blockswap.incentloyalty.com/ for further information.
 
 <br />
@@ -28,7 +28,7 @@
 ## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `WBTC`
+* Under **CONTRACT NAME**, enter `WCT`
 * Under **CONTRACT ADDRESS**, enter `0x9453be6fd512c7d4c97658f856c863bdc88496f3`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
@@ -36,7 +36,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCWatchContract.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WCTWatchContract.png)
 
 <br />
 
@@ -48,7 +48,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Under **TOKEN CONTRACT ADDRESS**, enter `0x9453be6fd512c7d4c97658f856c863bdc88496f3`. The additional fields should automatically be filled in.
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCWatchToken.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WCTWatchToken.png)
 
 <br />
 
@@ -57,13 +57,13 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Check Your Token Balance In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `WBTC` contract
+* Click on the `WCT` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **READ FROM CONTRACT** section and under **Balance of**:
  * Enter the address you want to check the token balance of
  * The token balance will be displayed in the Natural Units with 2 decimal places, e.g., 1230 is 1230 / 1e2 = 12.30 token units
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCCheckTokenBalance.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WCTCheckTokenBalance.png)
 
 <br />
 
@@ -81,7 +81,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCTransferTokens.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WCTTransferTokens.png)
 
 <br />
 
@@ -90,7 +90,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `WBTC` contract
+* Click on the `WCT` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Move To Waves** function
@@ -98,7 +98,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
  * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 2 decimal places, e.g., 1230 is 1230 / 1e2 = 12.30 token units
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCMoveToWaves.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WCTMoveToWaves.png)
 
 <br />
 
