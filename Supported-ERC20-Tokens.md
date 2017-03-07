@@ -27,14 +27,14 @@ Following is a table of current fully or partially ERC20-compliant tokens, along
 | [MKR ‐ Maker DAO](https://github.com/bokkypoobah/TokenTrader/wiki/MKR-‐-Maker-DAO) | [0xc66ea802...](https://etherscan.io/address/0xc66ea802717bfb9833400264dd12c2bceaa34a6d) | TokenTrader | 18
 | [MLN ‐ Melon Token](https://github.com/bokkypoobah/TokenTrader/wiki/MLN-%E2%80%90-Melon-Token) | [0xbeb9ef51...](https://etherscan.io/address/0xbeb9ef514a379b997e0798fdcc901ee474b6d9a1) | TokenTrader | 18 | MLN tokens cannot be transferred before Mar 15 2017 @ 11:00am (UTC)
 | [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton) | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | TokenTrader | 18
-| [RBX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBX-‐-Ripto-Bux) | [0x74aca0f1...](https://etherscan.io/address/0x74aca0f1a40f7e0f3845dadf52c65060de7749af) | TokenTrader | 8
+| [RBX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBX-‐-Ripto-Bux) | [0x74aca0f1...](https://etherscan.io/address/0x74aca0f1a40f7e0f3845dadf52c65060de7749af) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 | [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur) | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | TokenTrader | 18
 | [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV) | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | TokenTrader | 0
 | [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-%E2%80%90-Swarm-City) | [0xb9e7f856...](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607) | TokenTrader | 18 | Convert from ARC - Arcade City tokens
 | [UNI ‐ Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) | [0x89205a3a...](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7) | TokenTrader | 0
 | [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice) | [0x5c543e7a...](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170) | TokenTrader | 18
-| [WBTC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBTC-‐-Waves-Bitcoin-Token) | [0xd23f2533...](https://etherscan.io/address/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e) | TokenTrader | 8
-| [WCT - Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token) | [0x9453be6f...](https://etherscan.io/address/0x9453be6fd512c7d4c97658f856c863bdc88496f3) | TokenTrader | 2
+| [WBTC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBTC-‐-Waves-Bitcoin-Token) | [0xd23f2533...](https://etherscan.io/address/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
+| [WCT - Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token) | [0x9453be6f...](https://etherscan.io/address/0x9453be6fd512c7d4c97658f856c863bdc88496f3) | TokenTrader | 2 | Note that this is a dual Waves/Ethereum token
 
 <br />
 
