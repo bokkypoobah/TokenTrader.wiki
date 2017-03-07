@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The RBX Contract In Ethereum Wallet / Mist](#how-to-watch-the-rbx-contract-in-ethereum-wallet--mist)
-* [How To Watch The RBX Token In Ethereum Wallet / Mist](#how-to-watch-the-rbx-token-in-ethereum-wallet--mist)
-* [The RBX Token Source Code](#the-rbx-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-rbx-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -22,7 +22,7 @@
 
 ---
 
-## How To Watch The RBX Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `RBX`
@@ -39,7 +39,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The RBX Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0x74aca0f1a40f7e0f3845dadf52c65060de7749af`. The additional fields should automatically be filled in.
@@ -64,7 +64,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## How To Transfer Your RBX Tokens In Ethereum Wallet / Mist
+## How To Transfer Your Tokens In Ethereum Wallet / Mist
 
 TODO: Update text
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
@@ -77,7 +77,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## How To Swap Your RBX Tokens To The Waves Blockchain In Ethereum Wallet / Mist
+## How To Swap Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
 
 TODO: Update text
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
@@ -90,7 +90,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The RBX Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://etherscan.io/address/0x74aca0f1a40f7e0f3845dadf52c65060de7749af#code) and follows:
 
