@@ -51,6 +51,42 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
+## How To Check Your Token Balance In Ethereum Wallet / Mist
+
+In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
+* Under **TOKEN CONTRACT ADDRESS**, enter `0x74aca0f1a40f7e0f3845dadf52c65060de7749af`. The additional fields should automatically be filled in.
+* Click **OK**
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXCheckTokenBalance.png)
+
+<br />
+
+---
+
+## How To Transfer Your RBX Tokens In Ethereum Wallet / Mist
+
+In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
+* Under **TOKEN CONTRACT ADDRESS**, enter `0x74aca0f1a40f7e0f3845dadf52c65060de7749af`. The additional fields should automatically be filled in.
+* Click **OK**
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXTransferTokens.png)
+
+<br />
+
+---
+
+## How To Swap Your RBX Tokens To The Waves Blockchain In Ethereum Wallet / Mist
+
+In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
+* Under **TOKEN CONTRACT ADDRESS**, enter `0x74aca0f1a40f7e0f3845dadf52c65060de7749af`. The additional fields should automatically be filled in.
+* Click **OK**
+
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXMoveToWaves.png)
+
+<br />
+
+---
+
 ## The RBX Token Source Code
 
 The verified source code can be found at [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://etherscan.io/address/0x74aca0f1a40f7e0f3845dadf52c65060de7749af#code) and follows:
