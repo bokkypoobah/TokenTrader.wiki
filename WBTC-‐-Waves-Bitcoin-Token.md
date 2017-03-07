@@ -28,7 +28,7 @@
 ## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `RBX`
+* Under **CONTRACT NAME**, enter `WBTC`
 * Under **CONTRACT ADDRESS**, enter `0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
