@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The RBUX Contract In Ethereum Wallet / Mist](#how-to-watch-the-rbux-contract-in-ethereum-wallet--mist)
-* [How To Watch The RBUX Token In Ethereum Wallet / Mist](#how-to-watch-the-rbux-token-in-ethereum-wallet--mist)
-* [The RBUX Token Source Code](#the-rbux-token-source-code)
+* [How To Watch The RBX Contract In Ethereum Wallet / Mist](#how-to-watch-the-rbx-contract-in-ethereum-wallet--mist)
+* [How To Watch The RBX Token In Ethereum Wallet / Mist](#how-to-watch-the-rbx-token-in-ethereum-wallet--mist)
+* [The RBX Token Source Code](#the-rbx-token-source-code)
 
 <br />
 
@@ -11,7 +11,7 @@
 
 ## Token Contract Information
 
-* Symbol: `RBUX`
+* Symbol: `RBX`
 * Name: `Ripto Bux`
 * Address: [`0x873c58020bcb114b4fea456cef93aaf58e8e305d`](https://etherscan.io/address/0x873c58020bcb114b4fea456cef93aaf58e8e305d)
 * Decimal places: `8`
@@ -22,10 +22,10 @@
 
 ---
 
-## How To Watch The RBUX Contract In Ethereum Wallet / Mist
+## How To Watch The RBX Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `RBUX`
+* Under **CONTRACT NAME**, enter `RBX`
 * Under **CONTRACT ADDRESS**, enter `0x873c58020bcb114b4fea456cef93aaf58e8e305d`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
@@ -33,25 +33,25 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBUXWatchContract.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXWatchContract.png)
 
 <br />
 
 ---
 
-## How To Watch The RBUX Token In Ethereum Wallet / Mist
+## How To Watch The RBX Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0x873c58020bcb114b4fea456cef93aaf58e8e305d`. The additional fields should automatically be filled in.
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBUXWatchToken.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RBXWatchToken.png)
 
 <br />
 
 ---
 
-## The RBUX Token Source Code
+## The RBX Token Source Code
 
 The verified source code can be found at [0x873c58020bcb114b4fea456cef93aaf58e8e305d](https://etherscan.io/address/0x873c58020bcb114b4fea456cef93aaf58e8e305d#code) and follows:
 
@@ -66,7 +66,7 @@ pragma solidity ^0.4.8;
 
 // Contract configuration
 contract TokenConfig {
-    string public constant symbol = "RBUX";
+    string public constant symbol = "RBX";
     string public constant name = "Ripto Bux";
     uint8 public constant decimals = 8;  // 0 decimal places, the same as tokens on Wave
     uint256 _totalSupply = 100000000000000000;
