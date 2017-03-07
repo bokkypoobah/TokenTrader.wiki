@@ -16,7 +16,7 @@
 
 * Symbol: `WCT`
 * Name: `Waves Community Token`
-* Address: [`0x9453be6fd512c7d4c97658f856c863bdc88496f3`](https://etherscan.io/address/0x9453be6fd512c7d4c97658f856c863bdc88496f3)
+* Address: [`0x9453be6Fd512C7d4C97658F856c863BDc88496f3`](https://etherscan.io/address/0x9453be6Fd512C7d4C97658F856c863BDc88496f3)
 * Decimal places: `2`
 * Total supply: `10,000,000`
 * Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`DHgwrRvVyqJsepd32YbBqUeDH4GJ1N984X8QoekjgH8J`](http://wavesexplorer.com/tx/DHgwrRvVyqJsepd32YbBqUeDH4GJ1N984X8QoekjgH8J)). See https://blockswap.incentloyalty.com/ for further information.
@@ -29,7 +29,7 @@
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `WCT`
-* Under **CONTRACT ADDRESS**, enter `0x9453be6fd512c7d4c97658f856c863bdc88496f3`
+* Under **CONTRACT ADDRESS**, enter `0x9453be6Fd512C7d4C97658F856c863BDc88496f3`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
   > [{"constant":true,"inputs":[],"name":"name","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_spender","type":"address"},{"name":"_amount","type":"uint256"}],"name":"approve","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"totalSupply","outputs":[{"name":"totalSupply","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_from","type":"address"},{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transferFrom","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"decimals","outputs":[{"name":"","type":"uint8"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"}],"name":"balanceOf","outputs":[{"name":"balance","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"wavesAddress","type":"string"},{"name":"amount","type":"uint256"}],"name":"moveToWaves","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"symbol","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transfer","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"},{"name":"_spender","type":"address"}],"name":"allowance","outputs":[{"name":"remaining","type":"uint256"}],"payable":false,"type":"function"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":false,"name":"wavesAddress","type":"string"},{"indexed":false,"name":"amount","type":"uint256"}],"name":"WavesTransfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Transfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_owner","type":"address"},{"indexed":true,"name":"_spender","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Approval","type":"event"}]
@@ -45,7 +45,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 ## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
-* Under **TOKEN CONTRACT ADDRESS**, enter `0x9453be6fd512c7d4c97658f856c863bdc88496f3`. The additional fields should automatically be filled in.
+* Under **TOKEN CONTRACT ADDRESS**, enter `0x9453be6Fd512C7d4C97658F856c863BDc88496f3`. The additional fields should automatically be filled in.
 * Click **OK**
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WCTWatchToken.png)
@@ -106,7 +106,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ## The Token Contract Source Code
 
-The verified source code can be found at [0x9453be6fd512c7d4c97658f856c863bdc88496f3](https://etherscan.io/address/0x9453be6fd512c7d4c97658f856c863bdc88496f3#code) and follows:
+The verified source code can be found at [0x9453be6Fd512C7d4C97658F856c863BDc88496f3](https://etherscan.io/address/0x9453be6Fd512C7d4C97658F856c863BDc88496f3#code) and follows:
 
 ```javascript
 pragma solidity ^0.4.8;
