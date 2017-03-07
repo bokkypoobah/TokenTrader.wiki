@@ -19,7 +19,7 @@
 * Address: [`0x74aca0f1a40f7e0f3845dadf52c65060de7749af`](https://etherscan.io/address/0x74aca0f1a40f7e0f3845dadf52c65060de7749af)
 * Decimal places: `8`
 * Total supply: `1,000,000,000`
-* Note that this token exists both on the Ethereum blockchain (this contract) and the Waves blockchain as asset id [`AnERqFRffNVrCbviXbDEdzrU6ipXCP5Y1PKpFdRnyQAy`](http://wavesexplorer.com/tx/AnERqFRffNVrCbviXbDEdzrU6ipXCP5Y1PKpFdRnyQAy). See https://blockswap.incentloyalty.com/ for further information.
+* Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`AnERqFRffNVrCbviXbDEdzrU6ipXCP5Y1PKpFdRnyQAy`](http://wavesexplorer.com/tx/AnERqFRffNVrCbviXbDEdzrU6ipXCP5Y1PKpFdRnyQAy)). See https://blockswap.incentloyalty.com/ for further information.
 
 <br />
 
