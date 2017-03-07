@@ -1,6 +1,6 @@
 The TokenTrader contract enables users to trade fully ERC20 compliant tokens on the Ethereum blockchain. 
 
-A Market Maker calls the TokenTraderFactory `createTradeContract(...)` function to deploy a new TokenTrader contract that the Maker owns. The Market Maker specifies the rate at which tokens will be bought and sold by the contract. The Market Maker then load up the new TokenTrader contract with ERC20 compliant tokens and/or ethers.
+A Market Maker calls the TokenTraderFactory `createTradeContract(...)` function to deploy a new TokenTrader contract that the Maker owns. The Market Maker specifies the rate at which tokens will be bought and sold by the contract. The Market Maker then loads up the new TokenTrader contract with ERC20 compliant tokens and/or ethers.
 
 If the TokenTrader contract has a positive token balance, a Market Taker can send ethers to the TokenTrader contract and the contract will send the number of tokens bought to the Taker's account.
 
@@ -37,11 +37,34 @@ If the TokenTrader contract has a positive ether balance, a Taker can `approve(.
 ---
 ## TokenTrader And TokenTraderFactory Contract Information
 
-* [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/blob/a857c585b22eb75b38a5250bb5141e27bdd8dcf5/contracts/TokenTraderFactory.sol) **Mainnet** Address: [`0xa9f801f160fe6a866dd3404599350abbcaa95274`](https://etherscan.io/address/0xa9f801f160fe6a866dd3404599350abbcaa95274#code)
-* TokenTraderFactory Testnet Address: [`0x66bdad9baac0deed299bcd6331e02bc92865db8d`](https://testnet.etherscan.io/address/0x66bdad9baac0deed299bcd6331e02bc92865db8d#code)
+* [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/blob/a857c585b22eb75b38a5250bb5141e27bdd8dcf5/contracts/TokenTraderFactory.sol) Address: [`0xa9f801f160fe6a866dd3404599350abbcaa95274`](https://etherscan.io/address/0xa9f801f160fe6a866dd3404599350abbcaa95274#code)
 * TokenTrader Address: `This is generated dynamically by TokenTraderFactory`
-* Maker can buy tokens? `Yes`
-* Maker can sell tokens? `Yes` 
+* Taker can buy tokens? `Yes`
+* Taker can sell tokens? `Yes` 
+
+<br />
+
+---
+
+### Fees
+
+The approximate Ethereum transaction fees to use these contracts follow, assuming a gas price of 0.00000002 Ether and USD ~ cost @ Jan 19 2017. These fees do not vary with the amount of ethers or tokens traded or transferred.
+
+Role  | Action | Gas | Cost ETH | Cost USD | Sample Transaction
+----- | ------ | ---:| --------:| --------:| ------------------
+Taker | Buy Token | 75,927 | 0.001518540 | $0.03 | [0x2611e521...](https://etherscan.io/tx/0x2611e521211373165226ff84f6fb6c4f390158f1c516d49cf28110eef4c573ba)
+Taker | Approve Token Transfer | 45,182 | 0.001852462 | $0.04 | [0xa4447afb...](https://etherscan.io/tx/0xa4447afba836681227fd0f2766155cef8108249505e5887122ad60a348ee27fd)
+Taker | Sell Token | 58,035 | 0.002379435 | $0.05 | [0x2808bcca...](https://etherscan.io/tx/0x2808bcca37dc4b070621407da12eda477a4c3ff06abdffbb2cb1b46a9b3f4367)
+Maker | Create Trade Contract | 950,720 | 0.019014400 | $0.38 | [0x684a5f24...](https://etherscan.io/tx/0x684a5f24a10c89c2c826561cf38c2b2d1f4e70b91d108393787ec60da090b46b)
+Maker | (De)Activate Contract | | | | No sample yet
+Maker | Deposit Tokens To Contract | 84,317 | 0.00168634 | $0.03 | [0x73c5e8a1...](https://etherscan.io/tx/0x73c5e8a12b3e3009ebd61cefb4357988966f7b7dced6eacdf92758c545d1a0b4)
+Maker | Deposit Ethers To Contract | 22,979 | 0.000942139 | $0.02 | [0xba12caf2...](https://etherscan.io/tx/0xba12caf2ed6cedad4f2981565a12d4e800b0c5d8cd4c91e30a79d4498ce5335f)
+Maker | Transfer Tokens To Another Contract | 63,741 | 0.002613381 | $0.05 | [0x1415544e...](https://etherscan.io/tx/0x1415544e0fa20ffe31eee3e5f09cc20cda8933c21b7cd7525287e6f0a7383158)
+Maker | TODO Withdraw Ethers From Contract | 30,516 | 0.000610320 | $0.0062 | [0xf70bbfed...](https://etherscan.io/tx/0xf70bbfeda7ca6049ccfc2e8ca69c241320ec5d655b6684dff7101ba4dd9815e1)
+Maker | TODO Withdraw Tokens From Contract | 39,504 | 0.000790080 | $0.0081 | [0x3bf83f5e...](https://etherscan.io/tx/0x3bf83f5e949f99e8085f9d24b47fd890dcee3d1f5ffb568dda19f49ef6820d18)
+Maker | Withdraw Other Tokens From Contract | | | | No sample yet
+
+Compare these fees with other exchanges, and consider send some of your huge savings on exchange fees to [0x000001f568875f378bf6d170b790967fe429c81a](https://etherscan.io/address/0x000001f568875f378bf6d170b790967fe429c81a) to help keep this site running and improving.
 
 <br />
 
