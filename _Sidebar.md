@@ -23,6 +23,7 @@
 * [UNI - Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84)
 * [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice)
 * [WBTC ‐ Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBTC-‐-Waves Bitcoin Token)
+* [WCT ‐ Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves Community Token)
 
 ### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
 * [BokkyPooBah Hall of Fame](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty#the-bokkypoobah-hall-of-fame)
