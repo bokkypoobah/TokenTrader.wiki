@@ -5,7 +5,7 @@
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-token-in-ethereum-wallet--mist)
 * [How To Check Your Token Balance In Ethereum Wallet / Mist](#how-to-check-your-token-balance-in-ethereum-wallet--mist)
 * [How To Transfer Your Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-tokens-in-ethereum-wallet--mist)
-* [How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist]()
+* [How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist](#how-to-move-your-tokens-to-the-waves-blockchain-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
