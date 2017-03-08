@@ -16,7 +16,7 @@
 
 * Symbol: `WCT`
 * Name: `Waves Community Token`
-* Address: [`0x9453be6Fd512C7d4C97658F856c863BDc88496f3`](https://etherscan.io/address/0x9453be6Fd512C7d4C97658F856c863BDc88496f3)
+* Address: [`0x9453be6Fd512C7d4C97658F856c863BDc88496f3`](https://etherscan.io/token/0x9453be6Fd512C7d4C97658F856c863BDc88496f3)
 * Decimal places: `2`
 * Total supply: `10,000,000`
 * Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`DHgwrRvVyqJsepd32YbBqUeDH4GJ1N984X8QoekjgH8J`](http://wavesexplorer.com/tx/DHgwrRvVyqJsepd32YbBqUeDH4GJ1N984X8QoekjgH8J)). See https://blockswap.incentloyalty.com/ for further information.
