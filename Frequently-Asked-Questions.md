@@ -28,6 +28,7 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * There are more steps required to sell tokens to the trade contracts. Note that buying tokens from the trade contracts is very very easy
 * You may have to execute your trades against different contracts for the volume you want to trade
 * All your transaction history is stored in the blockchain, instead of being hidden away in exchange ABC's internal databases
+* You have to do some maths, converting BTC prices to ETH prices, converting ETH to natural units, converting token units to natural units
 
 <br />
 
