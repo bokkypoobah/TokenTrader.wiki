@@ -16,7 +16,7 @@
 
 * Symbol: `WBTC`
 * Name: `Waves Bitcoin Token`
-* Address: [`0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e`](https://etherscan.io/address/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e)
+* Address: [`0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e`](https://etherscan.io/token/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e)
 * Decimal places: `8`
 * Total supply: `21,000,000`
 * Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`8LQW8f7P5d5PZM7GtZEBgaqRPGSzS3DfPuiXrURJ4AJS`](http://wavesexplorer.com/tx/8LQW8f7P5d5PZM7GtZEBgaqRPGSzS3DfPuiXrURJ4AJS)). See https://blockswap.incentloyalty.com/ for further information.
