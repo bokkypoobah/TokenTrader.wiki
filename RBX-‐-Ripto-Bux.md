@@ -38,20 +38,21 @@ which is:
 
     rate = price / units * 10^(tokenDecimals - 18)
 
-and `tokenDecimals = 18`, so:
+and `tokenDecimals = 8`, so:
 
     rate = price / units * 10^-10
 
 The currently active RBX contract at [0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4](https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4) has:
 
-* sellPrice = 1000000
-* buyPrice = 950000
-* units = 1
+* `_asset = 0x74aca0f1a40f7e0f3845dadf52c65060de7749af`
+* `sellPrice = 1000000`
+* `buyPrice = 950000`
+* `units = 1`
 
-and:
+and so:
 
-* sellRate = 1000000 / 1 * 10^-10 = 0.0001
-* buyRate = 950000 / 1 * 10^-10 = 0.000095
+* `sellRate = 1000000 / 1 * 10^-10 = 0.0001`
+* `buyRate = 950000 / 1 * 10^-10 = 0.000095`
 
 
 <br />
