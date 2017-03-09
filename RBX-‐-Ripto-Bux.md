@@ -38,7 +38,7 @@ which is:
 
     rate = price / units * 10^(tokenDecimals - 18)
 
-so:
+and `tokenDecimals = 18`, so:
 
     rate = price / units * 10^-10
 
