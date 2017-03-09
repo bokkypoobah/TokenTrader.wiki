@@ -27,7 +27,7 @@
 
 ## Market Making Information
 
-If you want to list an RBX TokenTrader contract on https://cryptoderivatives.market, use the [https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist](TokenTraderFactory] contract.
+If you want to list an RBX TokenTrader contract on https://cryptoderivatives.market, use the [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist) contract.
 
 The formula for working out the `buyPrice` or `sellPrice` follows:
 
@@ -41,7 +41,8 @@ so:
 
     rate = price / units * 10^-10
 
-The currently active RBX contract at https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4 has
+The currently active RBX contract at https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4 has:
+
 * sellPrice = 1000000
 * buyPrice = 950000
 * units = 1
