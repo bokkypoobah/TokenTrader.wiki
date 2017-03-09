@@ -61,6 +61,10 @@ and so:
 * `sellRate = 1000000 / 1 * 10^-10 = 0.0001`
 * `buyRate = 950000 / 1 * 10^-10 = 0.000095`
 
+Check:
+
+* See [Tx 0xd2b6b4a2...](https://etherscan.io/tx/0xd2b6b4a2099fc7d28a74778ef1f151a5676c3af1fafd9e50bc8a89d85a9d0110) where 0.002511 ETH was sent to the contract above to purchase 25.11 RBX tokens.
+
 <br />
 
 ### Watching Your Trade Contract
