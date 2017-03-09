@@ -30,6 +30,8 @@
 
 If you want to list an RBX TokenTrader contract on https://cryptoderivatives.market, use the [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist) contract.
 
+Execute `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool    sellsTokens)` to create your RBX TokenTrader contract.
+
 The formula for working out the `buyPrice` or `sellPrice` follows:
 
     rate = price / units * 10^(tokenDecimals - etherDecimals)
