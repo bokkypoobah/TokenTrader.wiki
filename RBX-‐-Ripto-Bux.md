@@ -2,6 +2,10 @@
 
 * [Token Contract Information](#token-contract-information)
 * [Market Making Information](#market-making-information)
+** [Creating Trade Contract](#creating-trade-contract)
+** [Watching The Trade Contract](#watching-the-trade-contract)
+** [Depositing Tokens](#depositing-tokens)
+** [Depositing Ethers](#depositing-ethers)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [How To Check Your Token Balance In Ethereum Wallet / Mist](#how-to-check-your-token-balance-in-ethereum-wallet--mist)
@@ -28,6 +32,7 @@
 
 ## Market Making Information
 
+### Creating Trade Contract
 If you want to list an RBX TokenTrader contract on https://cryptoderivatives.market, use the [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist) contract.
 
 Execute `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool    sellsTokens)` to create your RBX TokenTrader contract.
@@ -56,6 +61,19 @@ and so:
 * `sellRate = 1000000 / 1 * 10^-10 = 0.0001`
 * `buyRate = 950000 / 1 * 10^-10 = 0.000095`
 
+<br />
+
+### Watching The Trade Contract
+
+Find your newly created Trade contract on https://cryptoderivatives.market/tokenTraderContracts. Watch this contract address using the ABI at [How To Watch A TokenTrader Contract In Ethereum Wallet / Mist](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist).
+
+### Depositing Tokens
+
+Use the RBX token contract to transfer your tokens to your newly created TokenTrader address.
+
+### Depositing Ethers
+
+Execute your `TokenTrader.makerDepositEther()` function, sending the amount of ethers.
 
 <br />
 
