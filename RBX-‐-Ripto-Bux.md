@@ -1,6 +1,7 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
+* [Market Making Information](#market-making-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [How To Check Your Token Balance In Ethereum Wallet / Mist](#how-to-check-your-token-balance-in-ethereum-wallet--mist)
