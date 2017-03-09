@@ -42,7 +42,7 @@ so:
 
     rate = price / units * 10^-10
 
-The currently active RBX contract at https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4 has:
+The currently active RBX contract at [0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4](https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4) has:
 
 * sellPrice = 1000000
 * buyPrice = 950000
