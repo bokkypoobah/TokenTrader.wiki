@@ -48,8 +48,9 @@ The currently active RBX contract at https://etherscan.io/address/0xa82a8dc964ef
 * units = 1
 
 and:
-    sellRate = 1000000 / 1 * 10^-10 = 0.0001
-    buyRate = 950000 / 1 * 10^-10 = 0.000095
+
+* sellRate = 1000000 / 1 * 10^-10 = 0.0001
+* buyRate = 950000 / 1 * 10^-10 = 0.000095
 
 
 <br />
