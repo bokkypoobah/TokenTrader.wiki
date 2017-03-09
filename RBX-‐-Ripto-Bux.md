@@ -44,7 +44,7 @@ and `tokenDecimals = 8`, so:
 
     rate = price / units * 10^-10
 
-The currently active RBX contract at [0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4](https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4) has:
+The currently active RBX contract at [0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4](https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4#readContract) has:
 
 * `_asset = 0x74aca0f1a40f7e0f3845dadf52c65060de7749af`
 * `sellPrice = 1000000`
