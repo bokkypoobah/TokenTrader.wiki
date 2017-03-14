@@ -13,30 +13,31 @@
 
 Following is a table of current fully or partially ERC20-compliant tokens, along with the TokenTrader/TokenSeller compatibility and the number of decimal places.
 
-| Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory) or <br /> [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory) | Decimals | Notes |
-| ------ | ---- |:------- | ------------: | :-------------- | ----- |
-| [1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood) | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | TokenTrader | 18
-| [ARC ‐ Arcade City](https://github.com/bokkypoobah/TokenTrader/wiki/ARC-%E2%80%90-Arcade-City) | [0xac709fcb...](https://etherscan.io/address/0xac709fcb44a43c35f0da4e3163b117a17f3770f5) | TokenTrader | 18 | [Convert to SWM - Swarm City](https://www.reddit.com/r/ethtrader/comments/5s24h8/swarm_city_token_now_on_etherdelta/)
-| [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO) | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | TokenTrader | 16 | Discontinued
-| [DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO) | [0xe0b7927c...](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a) | TokenTrader | 9
-| [DGDb ‐ Digix DAO Badge](https://github.com/bokkypoobah/TokenTrader/wiki/DGDb-%E2%80%90-Digix-DAO-Badge) | [0x54bda709...](https://etherscan.io/address/0x54bda709fed875224eae569bb6817d96ef7ed9ad) | TokenTrader | 0
-| [EDG ‐ Edgeless](https://github.com/bokkypoobah/TokenTrader/wiki/EDG-%E2%80%90-Edgeless) | [0x08711d3b...](https://etherscan.io/address/0x08711d3b02c8758f2fb3ab4e80228418a7f8e39c) | TokenTrader | 0 | Cannot be transferred before 16:00 Mar 21 2017 UTC
-| [GNT ‐ Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-‐-Golem-Network-Token) | [0xa7447644](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) | **TokenSeller** | 18 | ERC20 Partial
-| [GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token) | [0x936f78b9...](https://etherscan.io/address/0x936f78b9852d12f5cb93177c1f84fb8513d06263) | TokenTrader | 18 | Use to wrap GNT
-| [HKG ‐ Hacker Gold](https://github.com/bokkypoobah/TokenTrader/wiki/HKG-‐-Hacker-Gold) | [0x14f37b57...](https://etherscan.io/address/0x14f37b574242d366558db61f3335289a5035c506#code) | TokenTrader | 3 | This is the new version WITHOUT the [significant bug](https://www.reddit.com/r/ethereum/comments/5lzw0e/psa_hackergolds_hkg_token_has_a_bug_and_will_need/)
-| [ICN ‐ Iconomi](https://github.com/bokkypoobah/TokenTrader/wiki/ICN-‐-Iconomi) | [0x888666ca...](https://etherscan.io/address/0x888666ca69e0f178ded6d75b5726cee99a87d698) | TokenTrader | 18
-| [MKR ‐ Maker DAO](https://github.com/bokkypoobah/TokenTrader/wiki/MKR-‐-Maker-DAO) | [0xc66ea802...](https://etherscan.io/address/0xc66ea802717bfb9833400264dd12c2bceaa34a6d) | TokenTrader | 18
-| [MLN ‐ Melon Token](https://github.com/bokkypoobah/TokenTrader/wiki/MLN-%E2%80%90-Melon-Token) | [0xbeb9ef51...](https://etherscan.io/address/0xbeb9ef514a379b997e0798fdcc901ee474b6d9a1) | TokenTrader | 18 | MLN tokens cannot be transferred before Mar 15 2017 @ 11:00am (UTC)
-| [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton) | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | TokenTrader | 18
-| [RBX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBX-‐-Ripto-Bux) | [0x74aca0f1...](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
-| [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur) | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | TokenTrader | 18
-| [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV) | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | TokenTrader | 0
-| [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-%E2%80%90-Swarm-City) | [0xb9e7f856...](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607) | TokenTrader | 18 | Convert from ARC - Arcade City tokens
-| [TIME ‐ Time](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Time) | [0x6531f133...](https://etherscan.io/address/0x6531f133e6DeeBe7F2dcE5A0441aA7ef330B4e53) | TokenTrader | 8
-| [UNI ‐ Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) | [0x89205a3a...](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7) | TokenTrader | 0
-| [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice) | [0x5c543e7a...](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170) | TokenTrader | 18
-| [WBTC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBTC-‐-Waves-Bitcoin-Token) | [0xd23f2533...](https://etherscan.io/token/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
-| [WCT - Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token) | [0x9453be6f...](https://etherscan.io/token/0x9453be6fd512c7d4c97658f856c863bdc88496f3) | TokenTrader | 2 | Note that this is a dual Waves/Ethereum token
+Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory) or <br /> [TokenSeller](https://github.com/bokkypoobah/TokenTrader/wiki/TokenSeller-And-TokenSellerFactory) | Decimals | Notes |
+------ | ---- |:------- | ------------: | :-------------- 
+[1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood) | [0xaf30d2a7...](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7) | TokenTrader | 18
+[ARC ‐ Arcade City](https://github.com/bokkypoobah/TokenTrader/wiki/ARC-%E2%80%90-Arcade-City) | [0xac709fcb...](https://etherscan.io/address/0xac709fcb44a43c35f0da4e3163b117a17f3770f5) | TokenTrader | 18 | [Convert to SWM - Swarm City](https://www.reddit.com/r/ethtrader/comments/5s24h8/swarm_city_token_now_on_etherdelta/)
+[DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO) | [0xbb9bc244...](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413) | TokenTrader | 16 | Discontinued
+[DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO) | [0xe0b7927c...](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a) | TokenTrader | 9
+[DGDb ‐ Digix DAO Badge](https://github.com/bokkypoobah/TokenTrader/wiki/DGDb-%E2%80%90-Digix-DAO-Badge) | [0x54bda709...](https://etherscan.io/address/0x54bda709fed875224eae569bb6817d96ef7ed9ad) | TokenTrader | 0
+[EDG ‐ Edgeless](https://github.com/bokkypoobah/TokenTrader/wiki/EDG-%E2%80%90-Edgeless) | [0x08711d3b...](https://etherscan.io/address/0x08711d3b02c8758f2fb3ab4e80228418a7f8e39c) | TokenTrader | 0 | Cannot be transferred before 16:00 Mar 21 2017 UTC
+[GNT ‐ Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-‐-Golem-Network-Token) | [0xa7447644](https://etherscan.io/address/0xa74476443119a942de498590fe1f2454d7d4ac0d) | **TokenSeller** | 18 | ERC20 Partial
+[GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token) | [0x936f78b9...](https://etherscan.io/address/0x936f78b9852d12f5cb93177c1f84fb8513d06263) | TokenTrader | 18 | Use to wrap GNT
+[HKG ‐ Hacker Gold](https://github.com/bokkypoobah/TokenTrader/wiki/HKG-‐-Hacker-Gold) | [0x14f37b57...](https://etherscan.io/address/0x14f37b574242d366558db61f3335289a5035c506#code) | TokenTrader | 3 | This is the new version WITHOUT the [significant bug](https://www.reddit.com/r/ethereum/comments/5lzw0e/psa_hackergolds_hkg_token_has_a_bug_and_will_need/)
+[ICN ‐ Iconomi](https://github.com/bokkypoobah/TokenTrader/wiki/ICN-‐-Iconomi) | [0x888666ca...](https://etherscan.io/address/0x888666ca69e0f178ded6d75b5726cee99a87d698) | TokenTrader | 18
+[MKR ‐ Maker DAO](https://github.com/bokkypoobah/TokenTrader/wiki/MKR-‐-Maker-DAO) | [0xc66ea802...](https://etherscan.io/address/0xc66ea802717bfb9833400264dd12c2bceaa34a6d) | TokenTrader | 18
+[MLN ‐ Melon Token](https://github.com/bokkypoobah/TokenTrader/wiki/MLN-%E2%80%90-Melon-Token) | [0xbeb9ef51...](https://etherscan.io/address/0xbeb9ef514a379b997e0798fdcc901ee474b6d9a1) | TokenTrader | 18 | MLN tokens cannot be transferred before Mar 15 2017 @ 11:00am (UTC)
+[PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton) | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | TokenTrader | 18
+[RBX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBX-‐-Ripto-Bux) | [0x74aca0f1...](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
+[REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur) | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | TokenTrader | 18
+[SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV) | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | TokenTrader | 0
+[SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-%E2%80%90-Swarm-City) | [0xb9e7f856...](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607) | TokenTrader | 18 | Convert from ARC - Arcade City tokens
+[TIME ‐ Time](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Time) | [0x6531f133...](https://etherscan.io/address/0x6531f133e6DeeBe7F2dcE5A0441aA7ef330B4e53) | TokenTrader | 8
+[UNI ‐ Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) | [0x89205a3a...](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7) | TokenTrader | 0
+[VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice) | [0x5c543e7a...](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170) | TokenTrader | 18
+[WBTC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBTC-‐-Waves-Bitcoin-Token) | [0xd23f2533...](https://etherscan.io/token/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
+[WCT - Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token) | [0x9453be6f...](https://etherscan.io/token/0x9453be6fd512c7d4c97658f856c863bdc88496f3) | TokenTrader | 2 | Note that this is a dual Waves/Ethereum token
+
 
 <br />
 
