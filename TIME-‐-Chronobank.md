@@ -1,6 +1,11 @@
 **Table of contents**
 
 * [Token Information](#token-information)
+* [Market Making Information](#market-making-information)
+  * [Creating Your Trade Contract](#creating-your-trade-contract)
+  * [Watching Your Trade Contract](#watching-your-trade-contract)
+  * [Depositing Tokens](#depositing-tokens)
+  * [Depositing Ethers](#depositing-ethers)
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
@@ -28,6 +33,43 @@
 * Address: [`0x6531f133e6deebe7f2dce5a0441aa7ef330b4e53`](https://etherscan.io/address/0x6531f133e6deebe7f2dce5a0441aa7ef330b4e53)
 * Decimal places: `8`
 * Total supply: `710,112.8108`
+
+<br />
+
+---
+
+## Market Making Information
+
+### Creating Your Trade Contract
+If you want to list an TIME TokenTrader contract on https://cryptoderivatives.market, use the [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist) contract.
+
+Execute `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool    sellsTokens)` to create your TIME TokenTrader contract.
+
+The formula for working out the `buyPrice` or `sellPrice` follows:
+
+    rate = price / units * 10^(tokenDecimals - etherDecimals)
+
+which is:
+
+    rate = price / units * 10^(tokenDecimals - 18)
+
+and `tokenDecimals = 8`, so:
+
+    rate = price / units * 10^-10
+
+<br />
+
+### Watching Your Trade Contract
+
+Find your newly created Trade contract on https://cryptoderivatives.market/tokenTraderContracts. Watch this contract address using the ABI at [How To Watch A TokenTrader Contract In Ethereum Wallet / Mist](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist).
+
+### Depositing Tokens
+
+Use the TIME token contract to transfer your tokens to your newly created TokenTrader address.
+
+### Depositing Ethers
+
+Execute your `TokenTrader.makerDepositEther()` function, sending the amount of ethers.
 
 <br />
 
