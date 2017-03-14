@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The DAO Contract In Ethereum Wallet / Mist](#how-to-watch-the-dao-contract-in-ethereum-wallet--mist)
-* [How To Watch The DAO Token In Ethereum Wallet / Mist](#how-to-watch-the-dao-token-in-ethereum-wallet--mist)
-* [The DAO Token Source Code](#the-dao-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Source Code](#the-dao-token-contract-source-code)
 
 <br />
 
@@ -22,7 +22,7 @@
 
 ---
 
-## How To Watch The DAO Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `GNT`
@@ -39,7 +39,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The DAO Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xbb9bc244d798123fde783fcc1c72d3bb8c189413`.
@@ -54,7 +54,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The DAO Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0xbb9bc244d798123fde783fcc1c72d3bb8c189413](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413#code) and follows:
 
