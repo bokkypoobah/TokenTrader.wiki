@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The SWT Contract In Ethereum Wallet / Mist](#how-to-watch-the-swt-contract-in-ethereum-wallet--mist)
-* [How To Watch The SWT Token In Ethereum Wallet / Mist](#how-to-watch-the-swt-token-in-ethereum-wallet--mist)
-* [The SWT Token Source Code](#the-swt-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -22,7 +22,7 @@
 
 ---
 
-## How To Watch The SWT Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `SWT`
@@ -39,7 +39,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The SWT Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xb9e7f8568e08d5659f5d29c4997173d84cdf2607`. The additional fields should automatically be filled in.
@@ -51,7 +51,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The SWT Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0xb9e7f8568e08d5659f5d29c4997173d84cdf2607](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607#code) and follows:
 
