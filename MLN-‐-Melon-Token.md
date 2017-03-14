@@ -1,9 +1,21 @@
 **Table of contents**
 
+* [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
+
+<br />
+
+---
+
+## Token Information
+
+* Website: https://melonport.com/
+* Forum: http://chat.melonport.com/
+* Explorer: https://etherscan.io/token/Melon
+* Exchanges: https://coinmarketcap.com/currencies/melon/#markets (Pre-launch)
 
 <br />
 
