@@ -12,7 +12,7 @@
 ## Token Contract Information
 
 * Symbol: `TIME`
-* Name: `Time`
+* Name: `Chronobank`
 * Address: [`0x6531f133e6deebe7f2dce5a0441aa7ef330b4e53`](https://etherscan.io/address/0x6531f133e6deebe7f2dce5a0441aa7ef330b4e53)
 * Decimal places: `8`
 * Total supply: `710,112.8108`
