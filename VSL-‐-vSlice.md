@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The VSL Contract In Ethereum Wallet / Mist](#how-to-watch-the-vsl-contract-in-ethereum-wallet--mist)
-* [How To Watch The VSL Token In Ethereum Wallet / Mist](#how-to-watch-the-vsl-token-in-ethereum-wallet--mist)
-* [The VSL Token Source Code](#the-vsl-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -21,7 +21,7 @@
 
 ---
 
-## How To Watch The VSL Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `VSL`
@@ -38,7 +38,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The VSL Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0x5c543e7ae0a1104f78406c340e9c64fd9fce5170`. The additional fields should automatically be filled in.
@@ -50,7 +50,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The VSL Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0x5c543e7ae0a1104f78406c340e9c64fd9fce5170](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170#code) and follows:
 
