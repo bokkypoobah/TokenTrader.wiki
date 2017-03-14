@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The UNI Contract In Ethereum Wallet / Mist](#how-to-watch-the-UNI-contract-in-ethereum-wallet--mist)
-* [How To Watch The UNI Token In Ethereum Wallet / Mist](#how-to-watch-the-UNI-token-in-ethereum-wallet--mist)
-* [The UNI Token Source Code](#the-UNI-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -22,7 +22,7 @@
 
 ---
 
-## How To Watch The UNI Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `🦄`
@@ -346,7 +346,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The UNI Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7`. The additional fields should automatically be filled in.
@@ -358,7 +358,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The UNI Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7#code) and follows:
 
