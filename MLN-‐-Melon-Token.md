@@ -2,6 +2,7 @@
 
 * [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
+* [Market Making Information](#market-making-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
@@ -29,6 +30,29 @@
 * Decimal places: `18`
 * Total supply: `749,400`
 * Note: MLN tokens cannot be transferred before `endTime = 1489575600` or Mar 15 2017 @ 11:00am (UTC)
+
+<br />
+
+---
+
+## Market Making Information
+
+### Creating Your Trade Contract
+If you want to list an MLN TokenTrader contract on https://cryptoderivatives.market, use the [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist) contract.
+
+Execute `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool    sellsTokens)` to create your MLN TokenTrader contract.
+
+The formula for working out the `buyPrice` or `sellPrice` follows:
+
+    rate = price / units * 10^(tokenDecimals - etherDecimals)
+
+which is:
+
+    rate = price / units * 10^(tokenDecimals - 18)
+
+and `tokenDecimals = 18`, so:
+
+    rate = price / units
 
 <br />
 
