@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The MKR Contract In Ethereum Wallet / Mist](#how-to-watch-the-mkr-contract-in-ethereum-wallet--mist)
-* [How To Watch The MKR Token In Ethereum Wallet / Mist](#how-to-watch-the-mkr-token-in-ethereum-wallet--mist)
-* [The MKR Token Source Code](#the-mkr-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -21,7 +21,7 @@
 
 ---
 
-## How To Watch The MKR Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `MKR`
@@ -38,7 +38,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The MKR Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xc66ea802717bfb9833400264dd12c2bceaa34a6d`. The additional fields should automatically be filled in.
@@ -50,7 +50,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The MKR Token Source Code
+## The Token Contract Source Code
 
 There is no verified source code at [0xc66ea802717bfb9833400264dd12c2bceaa34a6d](https://etherscan.io/address/0xc66ea802717bfb9833400264dd12c2bceaa34a6d#code). The [ERC20](https://github.com/ethereum/EIPs/issues/20) interface has been provided below.:
 
