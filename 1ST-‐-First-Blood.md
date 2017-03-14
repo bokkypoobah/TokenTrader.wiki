@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The 1ST Contract In Ethereum Wallet / Mist](#how-to-watch-the-1st-contract-in-ethereum-wallet--mist)
-* [How To Watch The 1ST Token In Ethereum Wallet / Mist](#how-to-watch-the-1st-token-in-ethereum-wallet--mist)
-* [The 1ST Token Source Code](#the-1st-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -22,7 +22,7 @@
 
 ---
 
-## How To Watch The 1ST Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `1ST`
@@ -39,7 +39,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The 1ST Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7`. The additional fields should automatically be filled in.
@@ -51,7 +51,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The 1ST Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7](https://etherscan.io/address/0xaf30d2a7e90d7dc361c8c4585e9bb7d2f6f15bc7#code) and follows:
 
