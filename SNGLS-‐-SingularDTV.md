@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The SNGLS Contract In Ethereum Wallet / Mist](#how-to-watch-the-sngls-contract-in-ethereum-wallet--mist)
-* [How To Watch The SNGLS Token In Ethereum Wallet / Mist](#how-to-watch-the-sngls-token-in-ethereum-wallet--mist)
-* [The SNGLS Token Source Code](#the-sngls-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -21,7 +21,7 @@
 
 ---
 
-## How To Watch The SNGLS Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `SNGLS`
@@ -38,7 +38,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The SNGLS Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009`. The additional fields should automatically be filled in.
@@ -50,7 +50,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The SNGLS Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009#code) and follows:
 
