@@ -3,7 +3,7 @@
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
-* [The Token Source Code](#the-dao-token-contract-source-code)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -16,7 +16,7 @@
 * Address: [`0xbb9bc244d798123fde783fcc1c72d3bb8c189413`](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413)
 * Decimal places: `16`
 * Total supply: `1,153,816,598.7` and reducing with The DAO refunds
-* Note: **The DAO has been discontinued**
+* Note: **The is a major bug in the code and The DAO has been discontinued**
 
 <br />
 
@@ -55,6 +55,8 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ---
 
 ## The Token Contract Source Code
+
+Note: **The is a major bug in the code and The DAO has been discontinued**
 
 The verified source code can be found at [0xbb9bc244d798123fde783fcc1c72d3bb8c189413](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413#code) and follows:
 
