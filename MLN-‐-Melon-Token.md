@@ -3,6 +3,10 @@
 * [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
 * [Market Making Information](#market-making-information)
+ * [Creating Your Trade Contract](#creating-your-trade-contract)
+ * [Watching Your Trade Contract](#watching-your-trade-contract)
+ * [Depositing Tokens](#depositing-tokens)
+ * [Depositing Ethers](#depositing-ethers)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
@@ -53,6 +57,20 @@ which is:
 and `tokenDecimals = 18`, so:
 
     rate = price / units
+
+<br />
+
+### Watching Your Trade Contract
+
+Find your newly created Trade contract on https://cryptoderivatives.market/tokenTraderContracts. Watch this contract address using the ABI at [How To Watch A TokenTrader Contract In Ethereum Wallet / Mist](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist).
+
+### Depositing Tokens
+
+Use the MLN token contract to transfer your tokens to your newly created TokenTrader address.
+
+### Depositing Ethers
+
+Execute your `TokenTrader.makerDepositEther()` function, sending the amount of ethers.
 
 <br />
 
