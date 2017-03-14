@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The DGD Contract In Ethereum Wallet / Mist](#how-to-watch-the-dgd-contract-in-ethereum-wallet--mist)
-* [How To Watch The DGD Token In Ethereum Wallet / Mist](#how-to-watch-the-dgd-token-in-ethereum-wallet--mist)
-* [The DGD Token Source Code](#the-dgd-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -23,7 +23,7 @@
 
 ---
 
-## How To Watch The DGD Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `DGD`
@@ -40,7 +40,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The DGD Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0xe0b7927c4af23765cb51314a0e0521a9645f0e2a`.
@@ -55,7 +55,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The DGD Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0xe0b7927c4af23765cb51314a0e0521a9645f0e2a](https://etherscan.io/address/0xe0b7927c4af23765cb51314a0e0521a9645f0e2a#code) and follows:
 
