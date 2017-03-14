@@ -24,7 +24,7 @@
 ## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `REP`
+* Under **CONTRACT NAME**, enter `TIME`
 * Under **CONTRACT ADDRESS**, enter `0x6531f133e6deebe7f2dce5a0441aa7ef330b4e53`
 * Copy the **Standard ERC20** Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
