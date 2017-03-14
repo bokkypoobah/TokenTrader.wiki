@@ -1,5 +1,6 @@
 ## Table of contents
 
+* [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
@@ -9,6 +10,17 @@
   * [Script To Check Your Token And ETH Portfolio Balances](#script-to-check-your-token-and-eth-portfolio-balances)
 * [How To Transfer Your Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-tokens-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
+
+<br />
+
+---
+
+## Token Information
+
+* Website: https://golem.network/
+* Forum: https://golemproject.slack.com/
+* Explorer: https://etherscan.io/token/Golem
+* Exchanges: https://coinmarketcap.com/assets/golem-network-tokens/#markets
 
 <br />
 
