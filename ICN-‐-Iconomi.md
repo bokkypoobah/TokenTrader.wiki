@@ -1,9 +1,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The ICN Contract In Ethereum Wallet / Mist](#how-to-watch-the-icn-contract-in-ethereum-wallet--mist)
-* [How To Watch The ICN Token In Ethereum Wallet / Mist](#how-to-watch-the-icn-token-in-ethereum-wallet--mist)
-* [The ICN Token Source Code](#the-icn-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -21,7 +21,7 @@
 
 ---
 
-## How To Watch The ICN Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `ICN`
@@ -38,7 +38,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The ICN Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter `0x888666ca69e0f178ded6d75b5726cee99a87d698`. The additional fields should automatically be filled in.
@@ -50,7 +50,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The ICN Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at [0x888666ca69e0f178ded6d75b5726cee99a87d698](https://etherscan.io/address/0x888666ca69e0f178ded6d75b5726cee99a87d698#code) and follows:
 
