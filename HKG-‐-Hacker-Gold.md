@@ -3,9 +3,9 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The HKG Contract In Ethereum Wallet / Mist](#how-to-watch-the-hkg-contract-in-ethereum-wallet--mist)
-* [How To Watch The HKG Token In Ethereum Wallet / Mist](#how-to-watch-the-hkg-token-in-ethereum-wallet--mist)
-* [The HKG Token Source Code](#the-hkg-token-source-code)
+* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
+* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
+* [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
 
@@ -24,7 +24,7 @@
 
 ---
 
-## How To Watch The HKG Contract In Ethereum Wallet / Mist
+## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `HKG`
@@ -41,7 +41,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 
 ---
 
-## How To Watch The HKG Token In Ethereum Wallet / Mist
+## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
 * Under **TOKEN CONTRACT ADDRESS**, enter <strike>`0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8`</strike> `0x14f37b574242d366558db61f3335289a5035c506`. The additional fields should automatically be filled in.
@@ -53,7 +53,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ---
 
-## The HKG Token Source Code
+## The Token Contract Source Code
 
 The verified source code can be found at <strike>[0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8](https://etherscan.io/address/0xb582baaf5e749d6aa98a22355a9d08b4c4d013c8#code)</strike> [0x14f37b574242d366558db61f3335289a5035c506](https://etherscan.io/address/0x14f37b574242d366558db61f3335289a5035c506#code) and the new contract source follows:
 
