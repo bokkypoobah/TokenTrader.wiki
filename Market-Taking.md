@@ -28,6 +28,7 @@ See also [this](https://github.com/bokkypoobah/TokenTrader/wiki/GNTTokenTrader-A
 
 To sell tokens from a smart contract:
 
+* Do NOT transfer tokens directly to the TokenTrader contract.
 * Watch the token contract in your wallet
 * Watch the TokenTrader contract in your wallet
 * Execute the token's `approve(address _spender, uint256 _value)` function, specifying the TokenTrader contract address as the `_spender` and the amount of tokens as `_value`
