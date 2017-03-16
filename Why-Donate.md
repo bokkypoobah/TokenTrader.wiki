@@ -7,4 +7,4 @@
   * Adding a unit conversion page
   * Perhaps building a Dapp web page that runs within Mist or Parity
   * Perhaps building a mobile and tablet-friendly web page
-  * Building an Escrow smart contract service
+  * Building an Escrow smart contract service.
