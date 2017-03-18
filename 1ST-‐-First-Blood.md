@@ -2,6 +2,11 @@
 
 * [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
+* [Market Making Information](#market-making-information)
+  * [Creating Your Trade Contract](#creating-your-trade-contract)
+  * [Watching Your Trade Contract](#watching-your-trade-contract)
+  * [Depositing Tokens](#depositing-tokens)
+  * [Depositing Ethers](#depositing-ethers)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
@@ -29,6 +34,43 @@
 * Decimal places: `18`
 * Total supply: `85,558,363.5601357937425`
 * Note: Transfers of 1ST tokens are frozen until ~ Dec 25 2016. 
+
+<br />
+
+---
+
+## Market Making Information
+
+### Creating Your Trade Contract
+If you want to list a 1ST TokenTrader contract on https://cryptoderivatives.market, use the [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist) contract.
+
+Execute `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool    sellsTokens)` to create your 1ST TokenTrader contract.
+
+The formula for working out the `buyPrice` or `sellPrice` follows:
+
+    rate = price / units * 10^(tokenDecimals - etherDecimals)
+
+which is:
+
+    rate = price / units * 10^(tokenDecimals - 18)
+
+and `tokenDecimals = 18`, so:
+
+    rate = price / units
+
+<br />
+
+### Watching Your Trade Contract
+
+Find your newly created Trade contract on https://cryptoderivatives.market/tokenTraderContracts. Watch this contract address using the ABI at [How To Watch A TokenTrader Contract In Ethereum Wallet / Mist](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist).
+
+### Depositing Tokens
+
+Use the 1ST token contract to transfer your tokens to your newly created TokenTrader address.
+
+### Depositing Ethers
+
+Execute your `TokenTrader.makerDepositEther()` function, sending the amount of ethers.
 
 <br />
 
