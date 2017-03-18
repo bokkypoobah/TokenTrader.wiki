@@ -20,7 +20,7 @@
 * Website: https://melonport.com/
 * Forum: http://chat.melonport.com/
 * Explorer: https://etherscan.io/token/Melon
-* Exchanges: https://coinmarketcap.com/currencies/melon/#markets (Pre-launch)
+* Exchanges: https://coinmarketcap.com/currencies/melon/#markets
 
 <br />
 
