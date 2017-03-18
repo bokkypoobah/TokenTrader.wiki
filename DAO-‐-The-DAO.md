@@ -16,7 +16,7 @@
 * Address: [`0xbb9bc244d798123fde783fcc1c72d3bb8c189413`](https://etherscan.io/address/0xbb9bc244d798123fde783fcc1c72d3bb8c189413)
 * Decimal places: `16`
 * Total supply: `1,153,816,598.7` and reducing with The DAO refunds
-* Note: **The is a major bug in the code and The DAO has been discontinued**
+* Note: **The is a major bug in the code and The DAO has been discontinued**. **See [The DAO Refunds](https://theethereum.wiki/w/index.php/The_DAO_Refunds)**
 
 <br />
 
