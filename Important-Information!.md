@@ -20,13 +20,13 @@ Do not send funds to the contracts from an exchange (such as Poloniex or Kraken)
 
 ## How Do I Know The Contracts Are Working Correctly?
 
-As a Market Maker, you create new contracts by executing a function on the factory smart contract. Test your contracts out initially with a small amount of ethers and/or tokens and verify the exchange rate.
+As a Market Maker, you create new contracts by executing a function on the factory smart contract. Test your contracts out initially with a small amount of ethers and/or tokens and verify the exchange rate. You will have to use a separate account to test out the Taker functions.
 
 As a Market Taker, you send ethers to the smart contracts to receive the tokens, or approve and execute a function of the smart contract to transfer your tokens to the smart contract in exchange for ethers. Test the smart contract initially with a small amount of ethers and/or tokens and verify the exchange rate.
 
 The source code is available for you to scrutinise, and the validated source code is available at the deployment address of the smart contract. Don't trust me. Trust the code. 
 
-And I am offering a [216 ETH Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) so you and other people can scrutinise the code for bugs.
+And I am offering a [220 ETH Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty) so you and others are encouraged to scrutinise the code for bugs.
 
 <br />
 
