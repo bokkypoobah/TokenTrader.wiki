@@ -35,7 +35,7 @@ Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/
 [TIME ‐ Chronobank](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Chronobank) | [0x6531f133...](https://etherscan.io/address/0x6531f133e6DeeBe7F2dcE5A0441aA7ef330B4e53) | TokenTrader | 8
 [UNI ‐ Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) | [0x89205a3a...](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7) | TokenTrader | 0
 [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice) | [0x5c543e7a...](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170) | TokenTrader | 18
-[WBTC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBTC-‐-Waves-Bitcoin-Token) | [0xd23f2533...](https://etherscan.io/token/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
+[WBC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBC-‐-Waves-Bitcoin-Token) | [0x6f4024e5...](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 [WCT - Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token) | [0x9453be6f...](https://etherscan.io/token/0x9453be6fd512c7d4c97658f856c863bdc88496f3) | TokenTrader | 2 | Note that this is a dual Waves/Ethereum token
 
 
