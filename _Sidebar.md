@@ -14,6 +14,7 @@
 * [GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token)
 * [HKG ‐ Hacker Gold](https://github.com/bokkypoobah/TokenTrader/wiki/HKG-‐-Hacker-Gold)
 * [ICN ‐ Iconomi](https://github.com/bokkypoobah/TokenTrader/wiki/ICN-‐-Iconomi)
+* [INC ‐ Incent](https://github.com/bokkypoobah/TokenTrader/wiki/INC-‐-Incent)
 * [MKR ‐ Maker DAO](https://github.com/bokkypoobah/TokenTrader/wiki/MKR-‐-Maker-DAO)
 * [MLN ‐ Melon Token](https://github.com/bokkypoobah/TokenTrader/wiki/MLN-%E2%80%90-Melon-Token)
 * [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton)
