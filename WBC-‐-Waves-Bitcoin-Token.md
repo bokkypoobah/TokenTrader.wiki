@@ -14,9 +14,9 @@
 
 ## Token Contract Information
 
-* Symbol: `WBTC`
+* Symbol: `WBC`
 * Name: `Waves Bitcoin Token`
-* Address: [`0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e`](https://etherscan.io/token/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e)
+* Address: [`0x6f4024e5549bfda253d0997adb228bfeaac9b204`](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204)
 * Decimal places: `8`
 * Total supply: `21,000,000`
 * Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`8LQW8f7P5d5PZM7GtZEBgaqRPGSzS3DfPuiXrURJ4AJS`](http://wavesexplorer.com/tx/8LQW8f7P5d5PZM7GtZEBgaqRPGSzS3DfPuiXrURJ4AJS)). See https://blockswap.incentloyalty.com/ for further information.
@@ -28,15 +28,15 @@
 ## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `WBTC`
-* Under **CONTRACT ADDRESS**, enter `0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e`
+* Under **CONTRACT NAME**, enter `WBC`
+* Under **CONTRACT ADDRESS**, enter `0x6f4024e5549bfda253d0997adb228bfeaac9b204`
 * Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
   > [{"constant":true,"inputs":[],"name":"name","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_spender","type":"address"},{"name":"_amount","type":"uint256"}],"name":"approve","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"totalSupply","outputs":[{"name":"totalSupply","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_from","type":"address"},{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transferFrom","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"decimals","outputs":[{"name":"","type":"uint8"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"}],"name":"balanceOf","outputs":[{"name":"balance","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"wavesAddress","type":"string"},{"name":"amount","type":"uint256"}],"name":"moveToWaves","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"symbol","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transfer","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"},{"name":"_spender","type":"address"}],"name":"allowance","outputs":[{"name":"remaining","type":"uint256"}],"payable":false,"type":"function"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":false,"name":"wavesAddress","type":"string"},{"indexed":false,"name":"amount","type":"uint256"}],"name":"WavesTransfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Transfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_owner","type":"address"},{"indexed":true,"name":"_spender","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Approval","type":"event"}]
 
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCWatchContract.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBCWatchContract.png)
 
 <br />
 
@@ -45,10 +45,10 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 ## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
-* Under **TOKEN CONTRACT ADDRESS**, enter `0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e`. The additional fields should automatically be filled in.
+* Under **TOKEN CONTRACT ADDRESS**, enter `0x6f4024e5549bfda253d0997adb228bfeaac9b204`. The additional fields should automatically be filled in.
 * Click **OK**
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCWatchToken.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBCWatchToken.png)
 
 <br />
 
@@ -57,13 +57,13 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Check Your Token Balance In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `WBTC` contract
+* Click on the `WBC` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **READ FROM CONTRACT** section and under **Balance of**:
  * Enter the address you want to check the token balance of
  * The token balance will be displayed in the Natural Units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCCheckTokenBalance.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBCCheckTokenBalance.png)
 
 <br />
 
@@ -72,7 +72,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Transfer Your Tokens In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `WBTC` contract
+* Click on the `WBC` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Transfer** function
@@ -81,7 +81,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
 
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCTransferTokens.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBCTransferTokens.png)
 
 <br />
 
@@ -90,7 +90,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 ## How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
 
 [Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `WBTC` contract
+* Click on the `WBC` contract
 * Click on **SHOW CONTRACT INFO**
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Move To Waves** function
@@ -98,7 +98,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
  * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBTCMoveToWaves.png)
+  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/WBCMoveToWaves.png)
 
 <br />
 
@@ -106,7 +106,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ## The Token Contract Source Code
 
-The verified source code can be found at [0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e](https://etherscan.io/address/0xd23f2533b726c9cb1fb9ed109b82e5a8f01c881e#code) and follows:
+The verified source code can be found at [0x6f4024e5549bfda253d0997adb228bfeaac9b204](https://etherscan.io/address/0x6f4024e5549bfda253d0997adb228bfeaac9b204#code) and follows:
 
 ```javascript
 pragma solidity ^0.4.8;
@@ -119,7 +119,7 @@ pragma solidity ^0.4.8;
 
 // Contract configuration
 contract TokenConfig {
-    string public constant symbol = "WBTC";
+    string public constant symbol = "WBC";
     string public constant name = "Waves Bitcoin Token";
     uint8 public constant decimals = 8;  // 8 decimal places, the same as tokens on Wave
     uint256 _totalSupply = 2100000000000000;
