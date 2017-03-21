@@ -24,6 +24,7 @@
 * [TIME ‐ Chronobank](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Chronobank)
 * [UNI - Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84)
 * [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice)
+* [WAV ‐ Waves Token](https://github.com/bokkypoobah/TokenTrader/wiki/WAV-‐-Waves-Token)
 * [WBC ‐ Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBC-‐-Waves-Bitcoin-Token)
 * [WCT ‐ Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token)
 
