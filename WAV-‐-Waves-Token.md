@@ -19,7 +19,7 @@
 * Address: [`0xe57a41170f18fab3248d623f06bd92b32260fae2`](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2)
 * Decimal places: `8`
 * Total supply: `21,000,000`
-* Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`{TODO}`](http://wavesexplorer.com/tx/{TODO})). See https://blockswap.incentloyalty.com/ for further information.
+* Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain native token. See https://blockswap.incentloyalty.com/ for further information.
 
 <br />
 
