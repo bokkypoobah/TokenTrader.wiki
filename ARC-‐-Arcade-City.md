@@ -16,7 +16,7 @@
 * Address: [`0xac709fcb44a43c35f0da4e3163b117a17f3770f5`](https://etherscan.io/address/0xac709fcb44a43c35f0da4e3163b117a17f3770f5)
 * Decimal places: `18`
 * Total supply: `9,525,397.921984591306133876`
-* Note: There is some dispute around the Arcade City crowdfunding as the organisation has split into Swarm City
+* **Note** : [Convert to SWM - Swarm City](https://www.reddit.com/r/ethtrader/comments/5s24h8/swarm_city_token_now_on_etherdelta/)
 
 <br />
 
