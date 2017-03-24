@@ -28,6 +28,7 @@
 * [WAV ‐ Waves Token](https://github.com/bokkypoobah/TokenTrader/wiki/WAV-‐-Waves-Token)
 * [WBC ‐ Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBC-‐-Waves-Bitcoin-Token)
 * [WCT ‐ Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token)
+* [XAUR ‐ Xaurum](https://github.com/bokkypoobah/TokenTrader/wiki/XAUR-‐-Xaurum)
 
 ### [Bug Bounty](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty)
 * [BokkyPooBah Hall of Fame](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTraderFactory-And-TokenSellerFactory-Bug-Bounty#the-bokkypoobah-hall-of-fame)
