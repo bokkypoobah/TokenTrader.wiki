@@ -1,5 +1,6 @@
 **Table of contents**
 
+* [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
@@ -7,6 +8,17 @@
 * [How To Transfer Your Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-tokens-in-ethereum-wallet--mist)
 * [How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist](#how-to-move-your-tokens-to-the-waves-blockchain-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
+
+<br />
+
+---
+
+## Token Information
+
+* Website: http://www.xaurum.org/
+* Forum: https://bitcointalk.org/index.php?topic=1546279.0
+* Explorer: https://etherscan.io/token/Xaurum
+* Exchanges: https://coinmarketcap.com/assets/xaurum/#markets
 
 <br />
 
