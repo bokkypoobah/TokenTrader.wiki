@@ -6,7 +6,6 @@
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [How To Check Your Token Balance In Ethereum Wallet / Mist](#how-to-check-your-token-balance-in-ethereum-wallet--mist)
 * [How To Transfer Your Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-tokens-in-ethereum-wallet--mist)
-* [How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist](#how-to-move-your-tokens-to-the-waves-blockchain-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
@@ -93,23 +92,6 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
  * Click on **Execute**, then confirm your transaction
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/XAURTransferTokens.png)
-
-<br />
-
----
-
-## How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
-
-[Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `XAUR` contract
-* Click on **SHOW CONTRACT INFO**
-* In the **WRITE TO CONTRACT** section and under **Select function**:
- * Select the **Move To Waves** function
- * Under **Waves address**, enter the correct Waves address you want to transfer the token to
- * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
- * Under **Execute from**, select the account you want to transfer your tokens from
- * Click on **Execute**, then confirm your transaction
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/XAURMoveToWaves.png)
 
 <br />
 
