@@ -16,7 +16,7 @@
 * Address: [`0x08711d3b02c8758f2fb3ab4e80228418a7f8e39c`](https://etherscan.io/address/0x08711d3b02c8758f2fb3ab4e80228418a7f8e39c)
 * Decimal places: `0`
 * Total supply: `500,000,000`
-* Note: Cannot be transferred before 16:00 Mar 21 2017 UTC
+* ~~Note: Cannot be transferred before 16:00 Mar 21 2017 UTC~~
 
 <br />
 
