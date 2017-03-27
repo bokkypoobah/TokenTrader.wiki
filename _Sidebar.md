@@ -5,6 +5,7 @@
 ### [Fees](https://github.com/bokkypoobah/TokenTrader/wiki/Fees)
 ### [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens)
 * [1ST ‐ First Blood](https://github.com/bokkypoobah/TokenTrader/wiki/1ST-‐-First-Blood)
+* [AMIS ‐ AMIS](https://github.com/bokkypoobah/TokenTrader/wiki/AMIS-‐-AMIS)
 * [ARC ‐ Arcade City](https://github.com/bokkypoobah/TokenTrader/wiki/ARC-‐-Arcade-City)
 * [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO)
 * [DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO)
