@@ -18,18 +18,18 @@ If the TokenTrader contract has a positive ether balance, a Taker can `approve(.
 **Table of contents**
 
 * [TokenTrader And TokenTraderFactory Contract Information](#tokentrader-and-tokentraderfactory-contract-information)
+* [**Market Maker Operations**](#market-maker-operations)
+  * [Create TokenTrader Contract](#create-tokentrader-contract)
+  * [(De)Activate TokenTrader Contract](#deactivate-tokentrader-contract)
+  * [Adding Ethers To TokenTrader Contract](#adding-ethers-to-tokentrader-contract)
+  * [Adding Tokens To TokenTrader Contract](#adding-tokens-to-tokentrader-contract)
+  * [Withdrawing Ethers From The TokenTrader Contract](#withdrawing-ethers-from-the-tokentrader-contract)
+  * [Withdrawing Tokens From The TokenTrader Contract](#withdrawing-tokens-from-the-tokentrader-contract)
+  * [Transferring Ethers To Another TokenTrader Contract](#transferring-ethers-to-another-tokentrader-contract)
+  * [Transferring Tokens To Another TokenTrader Contract](#transferring-tokens-to-another-tokentrader-contract)
+  * [Withdrawing Other Tokens From The TokenTrader Contract](#withdrawing-other-tokens-from-the-tokentrader-contract)
 * [How To Watch The TokenTraderFactory Contract In Ethereum Wallet / Mist](#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist)
 * [How To Watch A TokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
-* Market Maker
-  * Create TokenTrader Contract
-  * (De)Activate TokenTrader Contract
-  * Adding Ethers To TokenTrader Contract
-  * Adding Tokens To TokenTrader Contract
-* Market Taker
-  * Find TokenTrader Contracts
-  * Verifying TokenTrader Contracts
-  * Buying Tokens From TokenTrader Contracts
-  * Selling Tokens To TokenTrader Contracts
 * [Source Code](#source-code)
 
 <br />
