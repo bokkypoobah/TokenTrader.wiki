@@ -130,9 +130,8 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 * [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
-* Under **Select function**, select **Activate**
-* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
-* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Under **Select function**, select **Maker Deposit Ether**
+* Under **Send ETHER**, enter the number of ethers you want to deposit into your TokenTrader contract
 * Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderDepositEthers.png)
@@ -141,8 +140,8 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 ### Adding Tokens To TokenTrader Contract
 
-* Watch the Token contract in Ethereum Wallet / Mist. Refer to [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens) for the list of tokens and select the link for the token you want to trade. 
-* Transfer the tokens to your TokenTrader contract. Note that the units are in the token's natural units.
+* Watch the Token contract in Ethereum Wallet / Mist. Refer to [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens) for the list of tokens and select the link for the token you want to trade
+* Transfer the tokens to your TokenTrader contract. Note that the units are in the token's natural units
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTokenTransfer.png)
 
@@ -152,9 +151,8 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 * [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
-* Under **Select function**, select **Activate**
-* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
-* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Under **Select function**, select **Maker Withdraw Ether**
+* Under **Ethers**, enter the number of ethers you want to withdraw from your TokenTrader contract. Note that the number is in natural units. 1 ether is specified as 1,000,000,000,000,000,000 or 10^18
 * Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderWithdrawEthers.png)
@@ -165,9 +163,8 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 * [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
-* Under **Select function**, select **Activate**
-* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
-* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Under **Select function**, select **Maker Withdraw Asset**
+* Under **Tokens**, enter the number of tokens you want to withdraw from your TokenTrader contract. Note that the number is in natural units and this number depends on the token contract
 * Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderWithdrawTokens.png)
@@ -178,9 +175,9 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 * [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
-* Under **Select function**, select **Activate**
-* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
-* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Under **Select function**, select **Maker Transfer Ether**
+* Under **To token trader**, enter the address of the other TokenTrader contract (with the same owner and asset)
+* Under **Ethers**, enter the number of ethers you want to transfer from your TokenTrader contract. Note that the number is in natural units. 1 ether is specified as 1,000,000,000,000,000,000 or 10^18
 * Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferEthers.png)
@@ -191,9 +188,9 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 * [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
-* Under **Select function**, select **Activate**
-* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
-* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Under **Select function**, select **Maker Transfer Asset**
+* Under **To token trader**, enter the address of the other TokenTrader contract (with the same owner and asset)
+* Under **Tokens**, enter the number of tokens you want to transfer from your TokenTrader contract. Note that the number is in natural units and this number depends on the token contract
 * Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferAsset.png)
@@ -204,9 +201,9 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 * [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
-* Under **Select function**, select **Activate**
-* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
-* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Under **Select function**, select **Maker Withdraw ERC20 Token**
+* Under **Token address**, enter the address of the other Token contract (which is not the asset managed by your TokenTrader contract
+* Under **Tokens**, enter the number of tokens you want to withdraw from your TokenTrader contract. Note that the number is in natural units and this number depends on the token contract
 * Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferOtherTokens.png)
