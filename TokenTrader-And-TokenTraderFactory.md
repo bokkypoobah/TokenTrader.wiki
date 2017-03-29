@@ -113,19 +113,33 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 ### (De)Activate TokenTrader Contract
 
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderActivate.png)
+
 ### Adding Ethers To TokenTrader Contract
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderDepositEthers.png)
 
 ### Adding Tokens To TokenTrader Contract
 
 ### Withdrawing Ethers From The TokenTrader Contract
 
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderWithdrawEthers.png)
+
 ### Withdrawing Tokens From The TokenTrader Contract
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderWithdrawTokens.png)
 
 ### Transferring Ethers To Another TokenTrader Contract
 
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferEthers.png)
+
 ### Transferring Tokens To Another TokenTrader Contract
 
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferAsset.png)
+
 ### Withdrawing Other Tokens From The TokenTrader Contract
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferOtherTokens.png)
 
 <br />
 
