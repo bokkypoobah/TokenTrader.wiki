@@ -206,7 +206,7 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 * Under **Tokens**, enter the number of tokens you want to withdraw from your TokenTrader contract. Note that the number is in natural units and this number depends on the token contract
 * Click on **Execute**, then confirm your transaction
 
-    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferOtherTokens.png)
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderWithdrawOtherTokens.png)
 
 <br />
 
