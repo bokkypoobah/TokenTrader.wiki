@@ -105,6 +105,12 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 * Use the **Contract Address** and the **Contract ABI** in the screen above to [Watch Your TokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContractWatchContract.png)
+
+* View this contract in Ethereum Wallet / Mist to see the range of available functions to interact with your contract
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryWatchContractFunctions.png)
+
 ### (De)Activate TokenTrader Contract
 
 ### Adding Ethers To TokenTrader Contract
