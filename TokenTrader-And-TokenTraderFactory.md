@@ -111,6 +111,8 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryWatchContractFunctions.png)
 
+<br />
+
 ### (De)Activate TokenTrader Contract
 
 * [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
@@ -122,29 +124,90 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderActivate.png)
 
+<br />
+
 ### Adding Ethers To TokenTrader Contract
+
+* [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Activate**
+* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
+* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderDepositEthers.png)
 
+<br />
+
 ### Adding Tokens To TokenTrader Contract
+
+* Watch the Token contract in Ethereum Wallet / Mist. Refer to [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens) for the list of tokens and select the link for the token you want to trade. 
+* Transfer the tokens to your TokenTrader contract. Note that the units are in the token's natural units.
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTokenTransfer.png)
+
+<br />
 
 ### Withdrawing Ethers From The TokenTrader Contract
 
+* [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Activate**
+* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
+* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Click on **Execute**, then confirm your transaction
+
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderWithdrawEthers.png)
+
+<br />
 
 ### Withdrawing Tokens From The TokenTrader Contract
 
+* [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Activate**
+* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
+* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Click on **Execute**, then confirm your transaction
+
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderWithdrawTokens.png)
+
+<br />
 
 ### Transferring Ethers To Another TokenTrader Contract
 
+* [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Activate**
+* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
+* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Click on **Execute**, then confirm your transaction
+
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferEthers.png)
+
+<br />
 
 ### Transferring Tokens To Another TokenTrader Contract
 
+* [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Activate**
+* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
+* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Click on **Execute**, then confirm your transaction
+
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferAsset.png)
 
+<br />
+
 ### Withdrawing Other Tokens From The TokenTrader Contract
+
+* [Watch the TokenTrader contract](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Activate**
+* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
+* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderTransferOtherTokens.png)
 
