@@ -73,13 +73,35 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 ## Market Maker Operations
 
 ### Create TokenTrader Contract
+
+* [Watch the TokenTraderFactory contract](#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Create Trade Contract**
+* Under **asset - address**, enter the **token** address. See [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens) for a list of tokens and their addresses. Note that the Golem Network Token (GNT) contract is not supported by this TokenTraderFactory contract
+* Under **Buy price**, enter the buying price per unit
+* Under **Sell price**, enter the sell price per unit
+* Under **Units**, enter the units
+* Under **Buys tokens**, tick the **Yes** checkbox if you want this buying function activated immediately
+* Under **Sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
+* Click on **Execute**, then confirm your transaction.
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContract.png)
+
+
 ### (De)Activate TokenTrader Contract
+
 ### Adding Ethers To TokenTrader Contract
+
 ### Adding Tokens To TokenTrader Contract
+
 ### Withdrawing Ethers From The TokenTrader Contract
+
 ### Withdrawing Tokens From The TokenTrader Contract
+
 ### Transferring Ethers To Another TokenTrader Contract
+
 ### Transferring Tokens To Another TokenTrader Contract
+
 ### Withdrawing Other Tokens From The TokenTrader Contract
 
 <br />
