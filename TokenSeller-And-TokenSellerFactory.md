@@ -16,14 +16,6 @@ The user that executes a trade against a smart contract is called the market **T
   * [Withdrawing Other Tokens From The TokenSeller Contract](#withdrawing-other-tokens-from-the-tokenseller-contract)
 * [How To Watch The TokenSellerFactory Contract In Ethereum Wallet / Mist](#how-to-watch-the-tokensellerfactory-contract-in-ethereum-wallet--mist)
 * [How To Watch A TokenSeller Contract In Ethereum Wallet / Mist](#how-to-watch-a-tokenseller-contract-in-ethereum-wallet--mist)
-* Market Maker
-  * Create TokenSeller Contract
-  * (De)Activate TokenSeller Contract
-  * Adding Tokens To TokenSeller Contract
-* Market Taker
-  * Find TokenSeller Contracts
-  * Verifying TokenSeller Contracts
-  * Buying Tokens From TokenSeller Contracts
 * [Source Code](#source-code)
 
 <br />
@@ -36,6 +28,18 @@ The user that executes a trade against a smart contract is called the market **T
 * TokenSeller Address: `This is generated dynamically by TokenSellerFactory`
 * Maker can buy tokens? `NO`
 * Maker can sell tokens? `Yes` 
+
+<br />
+
+---
+
+## Market Maker Operations
+### Create TokenSeller Contract
+### (De)Activate TokenSeller Contract
+### Adding Tokens To TokenSeller Contract
+### Withdrawing Ethers From The TokenSeller Contract
+### Withdrawing Tokens From The TokenSeller Contract
+### Withdrawing Other Tokens From The TokenSeller Contract
 
 <br />
 
