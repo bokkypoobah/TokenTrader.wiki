@@ -106,6 +106,18 @@ In the following formulae and examples
         sellPrice = sellRate x units / 10^(18 - 18)
                   = sellRate x units
 
+    In the following screen, REP is selling at a rate of 0.395 ETH per 1 REP token:
+
+        ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderREP395Rate.png)
+
+    And in the following screen, the same REP contract has the `sellPrice = 39500` and `units=100000`:
+
+        ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderREP395Contract.png)
+
+    and
+
+        39,500 = 0.395 x 100,000
+
 * For the SNGLS token with 0 decimal places
 
         buyPrice = buyRate x units / 10^(0 - 18)
@@ -116,6 +128,8 @@ In the following formulae and examples
         sellPrice = sellRate x units / 10^(0 - 18)
                   = sellRate x units / 10^-18
                   = sellRate x units x 10^18
+
+<br />
 
 ### Create TokenTrader Contract
 
