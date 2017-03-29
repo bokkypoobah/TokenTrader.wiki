@@ -1,8 +1,18 @@
 There are two types of contracts used for Market Making.
 
+<br />
+
+---
+
 ## TokenTrader
 
 To create a contract to buy and/or sell **fully** ERC20 compliant tokens, see [Market Making ‐ TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/Market-Making-‐-TokenTrader).
+
+The Golem Network Token (GNT) contract is **NOT** fully ERC20 compliant - see below.
+
+<br />
+
+---
 
 ## TokenSeller
 
