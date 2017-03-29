@@ -70,6 +70,22 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 ---
 
+## Market Maker Operations
+
+### Create TokenTrader Contract
+### (De)Activate TokenTrader Contract
+### Adding Ethers To TokenTrader Contract
+### Adding Tokens To TokenTrader Contract
+### Withdrawing Ethers From The TokenTrader Contract
+### Withdrawing Tokens From The TokenTrader Contract
+### Transferring Ethers To Another TokenTrader Contract
+### Transferring Tokens To Another TokenTrader Contract
+### Withdrawing Other Tokens From The TokenTrader Contract
+
+<br />
+
+---
+
 ## How To Watch The TokenTraderFactory Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
