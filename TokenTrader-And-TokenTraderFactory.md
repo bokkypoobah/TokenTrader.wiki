@@ -1,3 +1,5 @@
+Page status: Complete, except that I'll have to replace some of the images that label a SWT TokenTrader contract with the name REP.
+
 The TokenTrader contract enables users to trade fully ERC20 compliant tokens on the Ethereum blockchain. 
 
 A Market Maker calls the TokenTraderFactory `createTradeContract(...)` function to deploy a new TokenTrader contract that the Maker owns. The Market Maker specifies the rate at which tokens will be bought and sold by the contract. The Market Maker then loads up the new TokenTrader contract with ERC20 compliant tokens and/or ethers.
