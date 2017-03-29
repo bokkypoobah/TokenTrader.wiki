@@ -87,9 +87,23 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 * Under **Units**, enter the units
 * Under **Buys tokens**, tick the **Yes** checkbox if you want this buying function activated immediately
 * Under **Sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
-* Click on **Execute**, then confirm your transaction.
+* Click on **Execute**, then confirm your transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContract.png)
+
+* Point your web browser to https://etherscan.io and search for the transaction recently created by your account
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContractEtherScanTransaction.png)
+
+* Select the **Internal Transactions** tab
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContractEtherScanTransactionInternal.png)
+
+* Your newly created TokenTrader contract is listed under the **To** column in the image above. Click on this link, then select on the **Contract Source** tab
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContractEtherScanContractSource.png)
+
+* Use the **Contract Address** and the **Contract ABI** in the screen above to [Watch Your TokenTrader Contract In Ethereum Wallet / Mist](#how-to-watch-a-tokentrader-contract-in-ethereum-wallet--mist)
 
 ### (De)Activate TokenTrader Contract
 
