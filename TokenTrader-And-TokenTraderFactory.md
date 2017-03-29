@@ -113,6 +113,13 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 ### (De)Activate TokenTrader Contract
 
+* [Watch the TokenTrader contract](#how-to-watch-the-tokentrader-contract-in-ethereum-wallet--mist)
+* Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
+* Under **Select function**, select **Activate**
+* Under **_buys tokens**, tick the **Yes** checkbox if you want the buying function activated
+* Under **_sells tokens**, tick the **Yes** checkbox if you want the selling function activated
+* Click on **Execute**, then confirm your transaction
+
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderActivate.png)
 
 ### Adding Ethers To TokenTrader Contract
