@@ -91,7 +91,7 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContract.png)
 
-* Point your web browser to https://etherscan.io and search for the transaction recently created by your account
+* Point your web browser to https://etherscan.io and enter your account (Account 20 in the image above) in the search box on the top right of the EtherScan page. Search for your newly created transaction and click **TxHash** field link for this transaction to view your new contract creation transaction
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContractEtherScanTransaction.png)
 
