@@ -108,11 +108,11 @@ In the following formulae and examples
 
     In the following screen, REP is selling at a rate of 0.395 ETH per 1 REP token:
 
-        ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderREP395Rate.png)
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderREP395Rate.png)
 
     And in the following screen, the same REP contract has the `sellPrice = 39500` and `units=100000`:
 
-        ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderREP395Contract.png)
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderREP395Contract.png)
 
     and
 
@@ -128,6 +128,20 @@ In the following formulae and examples
         sellPrice = sellRate x units / 10^(0 - 18)
                   = sellRate x units / 10^-18
                   = sellRate x units x 10^18
+
+    In the following screen, SNGLS is selling at a rate of 0.00109872 ETH per 1 SNGLS token:
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderSNGLS109872Rate.png)
+
+    And in the following screen, the same SNGLS contract has the `sellPrice = 1,098,720,000,000,000` and `units=1`:
+
+    ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderSNGLS109872Contract.png)
+
+    and
+
+        1,098,720,000,000,000 = 0.00109872 x 1 x 10^18
+
+* How do you choose the units? See the existing contracts on https://cryptoderivatives.market/tokenTraderContracts , determine how many decimal places your rate requires and perform the calculation on paper. Test out your new TokenTrader contract by transferring a small amount of tokens and/or ethers to it. Use another account to buy and/or sell to the contract and check the trade exchanges the ethers and tokens correctly.
 
 <br />
 
@@ -166,6 +180,8 @@ In the following formulae and examples
 * View this contract in Ethereum Wallet / Mist to see the range of available functions to interact with your contract
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryWatchContractFunctions.png)
+
+* Test out your new TokenTrader contract by [transferring a small amount of tokens(#adding-tokens-to-tokentrader-contract) and/or [ethers](#adding-ethers-to-tokentrader-contract) to it. Use another account to buy and/or sell to the contract and check the trade exchanges the ethers and tokens correctly.
 
 <br />
 
