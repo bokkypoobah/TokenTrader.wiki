@@ -75,6 +75,48 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 ### Buy price, Sell price, Units And Decimals
 
+When creating your TokenTrader contract using the TokenTraderFactory `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool sellsTokens)` (displayed as Create Trade Contract in Ethereum Wallet / Mist), following are the rules to determine the **buyPrice**, **sellPrice** and **units** parameters.
+
+You will need to know the **decimals** setting of the Token contract. See [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens) for a listing of tokens and their associated decimal places. 
+
+In the following formulae and examples
+
+* `buyRate` and `sellRate` are the rates listed in https://cryptoderivatives.market/ and represent the amount of ethers to buy and sell a single token
+* `buyPrice` and `sellPrice` are the numbers enterd in the `createTradeContract(...)` function, and this is relative to the `units`
+* The examples will use the REP token which has 18 decimal places and the SNGLS token which has 0 decimal places
+* The formulae relating price to rate and token decimal places are:
+
+        buyPrice = buyRate x units / 10^(tokenDecimals - etherDecimals)
+    and
+
+        sellPrice = sellRate x units / 10^(tokenDecimals - etherDecimals)
+* The number of decimal places for ethers, `etherDecimals` is 18, so:
+
+        buyPrice = buyRate x units / 10^(tokenDecimals - 18)
+    and
+
+        sellPrice = sellRate x units / 10^(tokenDecimals - 18)
+
+* For the REP token with 18 decimal places:
+
+        buyPrice = buyRate x units / 10^(18 - 18)
+                 = buyRate x units
+    and
+
+        sellPrice = sellRate x units / 10^(18 - 18)
+                  = sellRate x units
+
+* For the SNGLS token with 0 decimal places
+
+        buyPrice = buyRate x units / 10^(0 - 18)
+                 = buyRate x units / 10^-18
+                 = buyRate x units x 10^18
+    and
+
+        sellPrice = sellRate x units / 10^(0 - 18)
+                  = sellRate x units / 10^-18
+                  = sellRate x units x 10^18
+
 ### Create TokenTrader Contract
 
 * Refer to [Buy price, Sell price, Units And Decimals](#buy-price-sell-price-units-and-decimals) to decide the rate that you want your contract to buy and sell tokens at
