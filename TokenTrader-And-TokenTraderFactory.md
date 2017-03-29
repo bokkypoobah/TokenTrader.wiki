@@ -19,8 +19,8 @@ If the TokenTrader contract has a positive ether balance, a Taker can `approve(.
 
 * [TokenTrader And TokenTraderFactory Contract Information](#tokentrader-and-tokentraderfactory-contract-information)
 * [**Market Maker Operations**](#market-maker-operations)
+  * [Buy price, Sell price, Units And Decimals](#buy-price-sell-price-units-and-decimals)
   * [Create TokenTrader Contract](#create-tokentrader-contract)
-      * [Buy price, Sell price, Units And Decimals](#buy-price-sell-price-units-and-decimals)
   * [(De)Activate TokenTrader Contract](#deactivate-tokentrader-contract)
   * [Adding Ethers To TokenTrader Contract](#adding-ethers-to-tokentrader-contract)
   * [Adding Tokens To TokenTrader Contract](#adding-tokens-to-tokentrader-contract)
@@ -73,22 +73,22 @@ Compare these fees with other exchanges, and consider send some of your huge sav
 
 ## Market Maker Operations
 
+### Buy price, Sell price, Units And Decimals
+
 ### Create TokenTrader Contract
 
 * [Watch the TokenTraderFactory contract](#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist)
 * Click on **SHOW CONTRACT INFO** to display the **READ FROM CONTRACT** and **WRITE TO CONTRACT** headings
 * Under **Select function**, select **Create Trade Contract**
 * Under **asset - address**, enter the **token** address. See [Supported ERC20 Tokens](https://github.com/bokkypoobah/TokenTrader/wiki/Supported-ERC20-Tokens) for a list of tokens and their addresses. Note that the Golem Network Token (GNT) contract is not supported by this TokenTraderFactory contract
-* Under **Buy price**, enter the buying price per unit (see below)
-* Under **Sell price**, enter the sell price per unit (see below)
-* Under **Units**, enter the units (see below)
+* Under **Buy price**, enter the buying price per unit (see [Buy price, Sell price, Units And Decimals](#buy-price-sell-price-units-and-decimals))
+* Under **Sell price**, enter the sell price per unit (see [Buy price, Sell price, Units And Decimals](#buy-price-sell-price-units-and-decimals))
+* Under **Units**, enter the units (see [Buy price, Sell price, Units And Decimals](#buy-price-sell-price-units-and-decimals))
 * Under **Buys tokens**, tick the **Yes** checkbox if you want this buying function activated immediately
 * Under **Sells tokens**, tick the **Yes** checkbox if you want this selling function activated immediately
 * Click on **Execute**, then confirm your transaction.
 
     ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/TokenTraderFactoryCreateTradeContract.png)
-
-#### Buy price, Sell price, Units And Decimals
 
 ### (De)Activate TokenTrader Contract
 
