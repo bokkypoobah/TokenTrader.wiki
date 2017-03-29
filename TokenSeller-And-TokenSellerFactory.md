@@ -1,3 +1,5 @@
+Page status: To be updated with market making instructions.
+
 The TokenSeller contract is created by a user on the Ethereum blockchain. This contract allows them to sell a digital asset for a specified price in ethers.
 
 The user creating the smart contract to list the buy and/or sell trade is called the market **Maker**.
