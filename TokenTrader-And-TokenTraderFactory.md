@@ -20,6 +20,7 @@ If the TokenTrader contract has a positive ether balance, a Taker can `approve(.
 * [TokenTrader And TokenTraderFactory Contract Information](#tokentrader-and-tokentraderfactory-contract-information)
 * [**Market Maker Operations**](#market-maker-operations)
   * [Create TokenTrader Contract](#create-tokentrader-contract)
+      * [Buy price, Sell price, Units And Decimals](#buy-price-sell-price-units-and-decimals)
   * [(De)Activate TokenTrader Contract](#deactivate-tokentrader-contract)
   * [Adding Ethers To TokenTrader Contract](#adding-ethers-to-tokentrader-contract)
   * [Adding Tokens To TokenTrader Contract](#adding-tokens-to-tokentrader-contract)
