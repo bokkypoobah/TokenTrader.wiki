@@ -18,7 +18,7 @@
 ## Token Information
 
 * Website: https://lunyr.com/
-* Forum: Not available currently
+* Forum: https://bitcointalk.org/index.php?topic=1818468
 * Explorer: https://etherscan.io/token/0xfa05a73ffe78ef8f1a739473e462c54bae6567d9
 * Exchanges: Not available currently
 
