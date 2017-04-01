@@ -21,6 +21,14 @@
 
 ---
 
+## How To Wrap and Unwrap GNTs In/From The Wrapped GNTs
+
+See [The Golem Network Token Wrapped (GNTW) Contract (Work In Progress)](https://www.bokconsulting.com.au/blog/the-golem-network-token-wrapped-gntw-contract/).
+
+<br />
+
+---
+
 ## How To Watch The Token Contract In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
