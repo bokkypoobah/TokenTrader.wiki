@@ -1,6 +1,7 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
+* [How To Wrap and Unwrap GNTs In/From The Wrapped GNTs](#how-to-wrap-and-unwrap-gnts-infrom-the-wrapped-gnts)
 * [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
 * [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
