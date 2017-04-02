@@ -1,3 +1,22 @@
+**Table of contents**
+
+* [I've read and absorbed this whole Wiki but I still need help. Can anyone help me?](#ive-read-and-absorbed-this-whole-wiki-but-i-still-need-help-can-anyone-help-me)
+* [What makes this exchange contract market better than exchange ABC?](#what-makes-this-exchange-contract-market-better-than-exchange-abc)
+* [What are the disadvantages to using this exchange compared to exchange ABC?](#what-are-the-disadvantages-to-using-this-exchange-compared-to-exchange-abc)
+* [I am interested in trading token XYZ and it is not listed on the website. Can you list it?](#i-am-interested-in-trading-token-xyz-and-it-is-not-listed-on-the-website-can-you-list-it)
+* [Do I have to register a username or be verified to use this exchange?](#do-i-have-to-register-a-username-or-be-verified-to-use-this-exchange)
+* [What wallets can I use to store these ERC20 tokens?](#what-wallets-can-i-use-to-store-these-erc20-tokens)
+* [Why can't I buy or sell tokens from/to the smart contracts using an Exchange wallet?](#why-cant-i-buy-or-sell-tokens-fromto-the-smart-contracts-using-an-exchange-wallet)
+* [How are the ERC20 tokens stored in the wallets?](#how-are-the-erc20-tokens-stored-in-the-wallets)
+* [Why is it advisable to initially send a small transaction to the smart contract?](#why-is-it-advisable-to-initially-send-a-small-transaction-to-the-smart-contract)
+* [When buying tokens, what happens if I send more ethers than there are tokens held by the smart contract?](#when-buying-tokens-what-happens-if-i-send-more-ethers-than-there-are-tokens-held-by-the-smart-contract)
+* [When selling tokens, what happens if I sell more tokens than there are ethers held by the smart contract?](#when-selling-tokens-what-happens-if-i-sell-more-tokens-than-there-are-ethers-held-by-the-smart-contract)
+* [What are natural units?](#what-are-natural-units)
+
+<br />
+
+---
+
 #### I've read and absorbed this whole Wiki but I still need help. Can anyone help me?
 
 Please email [Support](mailto:support@cryptoderivatives.market)
@@ -38,7 +57,7 @@ If the token is fully ERC20-compliant, just go ahead and create your trade contr
 
 <br />
 
-#### Do I have to registered a username or be verified to use this exchange?
+#### Do I have to register a username or be verified to use this exchange?
 
 No. All you need is your Ethereum account to create the smart contracts, or execute the trades against the smart contracts.
 
