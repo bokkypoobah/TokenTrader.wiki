@@ -20,7 +20,7 @@
 
 #### I've read and absorbed this whole Wiki but I still need help. Can anyone help me?
 
-Post your question or issue to https://www.reddit.com/r/CryptoDerivatives/ . Otherwise please email [Support](mailto:support@cryptoderivatives.market).
+Post your question or issue to https://www.reddit.com/r/CryptoDerivatives/ and wait for a response. Otherwise please email [Support](mailto:support@cryptoderivatives.market).
 
 <br />
 
