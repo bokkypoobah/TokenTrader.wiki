@@ -33,7 +33,7 @@
 * Address: [`0xf7b098298f7c69fc14610bf71d5e02c60792894c`](https://etherscan.io/address/0xf7b098298f7c69fc14610bf71d5e02c60792894c)
 * Decimal places: `3`
 * Total supply: `390,573.983049817167999200` (Still in crowdfunding stage)
-* Note: GUP tokens cannot be transferred until the crowdfunding phase is completed
+* Note: GUP tokens cannot be transferred until 2017-04-30T13:00:00+00:00 in ISO 8601
 
 <br />
 
