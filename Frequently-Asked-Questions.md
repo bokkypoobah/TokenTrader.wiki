@@ -24,7 +24,7 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 #### What are the disadvantages to using this exchange compared to exchange ABC?
 
 * This exchange contract market only operates on the Ethereum network, with ethers and Ethereum based tokens (but this is the only blockchain worth working on)
-* There are more steps required to execute list the trade contracts
+* There are more steps required to list the trade contracts
 * There are more steps required to sell tokens to the trade contracts. Note that buying tokens from the trade contracts is very very easy
 * You may have to execute your trades against different contracts for the volume you want to trade
 * All your transaction history is stored in the blockchain, instead of being hidden away in exchange ABC's internal databases
