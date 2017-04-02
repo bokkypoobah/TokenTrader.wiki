@@ -3,6 +3,7 @@
 * [I've read and absorbed this whole Wiki but I still need help. Can anyone help me?](#ive-read-and-absorbed-this-whole-wiki-but-i-still-need-help-can-anyone-help-me)
 * [What makes this exchange contract market better than exchange ABC?](#what-makes-this-exchange-contract-market-better-than-exchange-abc)
 * [What are the disadvantages to using this exchange compared to exchange ABC?](#what-are-the-disadvantages-to-using-this-exchange-compared-to-exchange-abc)
+* [What is a Market Maker and a Market Taker?](#what-is-a-market-maker-and-a-market-taker)
 * [I am interested in trading token XYZ and it is not listed on the website. Can you list it?](#i-am-interested-in-trading-token-xyz-and-it-is-not-listed-on-the-website-can-you-list-it)
 * [Do I have to register a username or be verified to use this exchange?](#do-i-have-to-register-a-username-or-be-verified-to-use-this-exchange)
 * [What wallets can I use to store these ERC20 tokens?](#what-wallets-can-i-use-to-store-these-erc20-tokens)
@@ -19,7 +20,7 @@
 
 #### I've read and absorbed this whole Wiki but I still need help. Can anyone help me?
 
-Please email [Support](mailto:support@cryptoderivatives.market)
+Post your question or issue to https://www.reddit.com/r/CryptoDerivatives/ . Otherwise please email [Support](mailto:support@cryptoderivatives.market).
 
 <br />
 
@@ -48,6 +49,14 @@ Please email [Support](mailto:support@cryptoderivatives.market)
 * You may have to execute your trades against different contracts for the volume you want to trade
 * All your transaction history is stored in the blockchain, instead of being hidden away in exchange ABC's internal databases
 * You have to do some maths, converting BTC prices to ETH prices, converting ETH to natural units, converting token units to natural units
+
+<br />
+
+#### What is a Market Maker and a Market Taker?
+
+Market Makers are users that create trade contracts offering to buy or sell tokens at specified prices. Market Takers are users that buy or sell tokens from the trade contracts as the trade contract's price.
+
+A Market Maker can be a Market Taker and vice versa.
 
 <br />
 
