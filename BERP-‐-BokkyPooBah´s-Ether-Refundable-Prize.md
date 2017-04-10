@@ -18,7 +18,6 @@
 ## Token Information
 
 * Website: https://github.com/bokkypoobah/BokkyPooBahsEtherRefundablePrize
-* Blog Post: https://www.bokconsulting.com.au/blog/bokkypoobahs-autonomous-refundathon-facility-token-contract/
 * Explorer: https://etherscan.io/token/0xed7da010027967365e0a7c370c1dde2f9fe4477f
 * Exchanges: https://cryptoderivatives.market
 
