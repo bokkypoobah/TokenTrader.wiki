@@ -33,7 +33,7 @@
 * Address: [`0xcaffa1d66eae19887319ab9aeca5bd9aeb9d2dde`](https://etherscan.io/address/0xcaffa1d66eae19887319ab9aeca5bd9aeb9d2dde)
 * Decimal places: `18`
 * Total supply: `1,254` (dynamic)
-* Note:
+* Note: This token contract has been discontinued and replaced by [BERP ‐ BokkyPooBah´s Ether Refundable Prize](https://github.com/bokkypoobah/TokenTrader/wiki/BERP-%E2%80%90-BokkyPooBah%C2%B4s-Ether-Refundable-Prize).
 
 <br />
 
