@@ -32,7 +32,7 @@
 * Name: `BokkyPooBah´s Ether Refundable Prize`
 * Address: [`0xed7da010027967365e0a7c370c1dde2f9fe4477f`](https://etherscan.io/address/0xed7da010027967365e0a7c370c1dde2f9fe4477f)
 * Decimal places: `18`
-* Total supply: `1,254` (dynamic)
+* Total supply: `30,000` (dynamic)
 * Note:
 
 <br />
