@@ -10,7 +10,7 @@
 * [AMIS ‐ AMIS](https://github.com/bokkypoobah/TokenTrader/wiki/AMIS-‐-AMIS)
 * [ARC ‐ Arcade City](https://github.com/bokkypoobah/TokenTrader/wiki/ARC-‐-Arcade-City)
 * [BARF ‐ BARF](https://github.com/bokkypoobah/TokenTrader/wiki/BARF-%E2%80%90-BokkyPooBah-Autonomous-Refundathon-Facility) (discontinued)
-* [BERP ‐ BERP](https://github.com/bokkypoobah/TokenTrader/wiki/BERP-%E2%80%90-BokkyPooBah%C2%B4s-Ether-Refundable-Prize)
+* [BERP ‐ BokkyPooBah´s Ether Refundable Prize](https://github.com/bokkypoobah/TokenTrader/wiki/BERP-%E2%80%90-BokkyPooBah%C2%B4s-Ether-Refundable-Prize)
 * [DAO ‐ The DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DAO-‐-The-DAO)
 * [DGD ‐ Digix DAO](https://github.com/bokkypoobah/TokenTrader/wiki/DGD-‐-Digix-DAO)
 * [DGDb ‐ Digix DAO Badge](https://github.com/bokkypoobah/TokenTrader/wiki/DGDb-%E2%80%90-Digix-DAO-Badge)
