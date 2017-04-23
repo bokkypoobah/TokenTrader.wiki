@@ -26,6 +26,7 @@
 * [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton)
 * [RBX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBX-‐-Ripto-Bux)
 * [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur)
+* [RLC ‐ iEx.ec Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/RLC-‐-iEx.ec-Network-Token)
 * [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV)
 * [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-‐-Swarm-City)
 * [TIME ‐ Chronobank](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Chronobank)
