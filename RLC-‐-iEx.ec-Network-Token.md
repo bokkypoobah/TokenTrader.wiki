@@ -102,7 +102,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Click on **SHOW CONTRACT INFO**
 * In the **READ FROM CONTRACT** section and under **Balance of**:
  * Enter the address you want to check the token balance of
- * The token balance will be displayed in the Natural Units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+ * The token balance will be displayed in the Natural Units with 9 decimal places, e.g., 1230000000 is 1230000000 / 1e9 = 1.23 token units
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RLCCheckTokenBalance.png)
 
@@ -118,7 +118,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Transfer** function
  * Under **to**, enter the address you want to transfer the token to
- * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+ * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 9 decimal places, e.g., 1230000000 is 1230000000 / 1e9 = 1.23 token units
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
 
@@ -136,7 +136,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Move To Waves** function
  * Under **Waves address**, enter the correct Waves address you want to transfer the token to
- * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
+ * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 9 decimal places, e.g., 1230000000 is 1230000000 / 1e9 = 1.23 token units
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/RLCMoveToWaves.png)
