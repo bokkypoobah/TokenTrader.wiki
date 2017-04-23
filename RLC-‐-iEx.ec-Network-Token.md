@@ -22,9 +22,8 @@
 * Symbol: `RLC`
 * Name: `iEx.ec Network Token`
 * Address: [`0x607f4c5bb672230e8672085532f7e901544a7375`](https://etherscan.io/token/0x607f4c5bb672230e8672085532f7e901544a7375)
-* Decimal places: `8`
-* Total supply: `1,000,000,000`
-* Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`AnERqFRffNVrCbviXbDEdzrU6ipXCP5Y1PKpFdRnyQAy`](http://wavesexplorer.com/tx/AnERqFRffNVrCbviXbDEdzrU6ipXCP5Y1PKpFdRnyQAy)). See https://blockswap.incentloyalty.com/ for further information.
+* Decimal places: `9`
+* Total supply: `86,999,784.986845492`
 
 <br />
 
@@ -35,7 +34,7 @@
 ### Creating Your Trade Contract
 If you want to list an RLC TokenTrader contract on https://cryptoderivatives.market, use the [TokenTraderFactory](https://github.com/bokkypoobah/TokenTrader/wiki/TokenTrader-And-TokenTraderFactory#how-to-watch-the-tokentraderfactory-contract-in-ethereum-wallet--mist) contract.
 
-Execute `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool    sellsTokens)` to create your RLC TokenTrader contract.
+Execute `createTradeContract(address asset, uint256 buyPrice, uint256 sellPrice, uint256 units, bool buysTokens, bool sellsTokens)` to create your RLC TokenTrader contract.
 
 The formula for working out the `buyPrice` or `sellPrice` follows:
 
@@ -45,25 +44,9 @@ which is:
 
     rate = price / units * 10^(tokenDecimals - 18)
 
-and `tokenDecimals = 8`, so:
+and `tokenDecimals = 9`, so:
 
-    rate = price / units * 10^-10
-
-The currently active RLC contract at [0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4](https://etherscan.io/address/0xa82a8dc964efd4a6a9f1e8abc45e76573cbdb2f4#readContract) has:
-
-* `_asset = 0x607f4c5bb672230e8672085532f7e901544a7375`
-* `sellPrice = 1000000`
-* `buyPrice = 950000`
-* `units = 1`
-
-and so:
-
-* `sellRate = 1000000 / 1 * 10^-10 = 0.0001`
-* `buyRate = 950000 / 1 * 10^-10 = 0.000095`
-
-Check:
-
-* See [Tx 0xd2b6b4a2...](https://etherscan.io/tx/0xd2b6b4a2099fc7d28a74778ef1f151a5676c3af1fafd9e50bc8a89d85a9d0110) where 0.002511 ETH was sent to the contract above to purchase 25.11 RLC tokens.
+    rate = price / units * 10^-9
 
 <br />
 
