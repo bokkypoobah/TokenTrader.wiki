@@ -35,7 +35,7 @@ Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/
 [PLU ‐ Pluton](https://github.com/bokkypoobah/TokenTrader/wiki/PLU-‐-Pluton) | [0xd8912c10...](https://etherscan.io/address/0xd8912c10681d8b21fd3742244f44658dba12264e) | TokenTrader | 18
 [RBX ‐ Ripto Bux](https://github.com/bokkypoobah/TokenTrader/wiki/RBX-‐-Ripto-Bux) | [0x74aca0f1...](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 [REP ‐ Augur](https://github.com/bokkypoobah/TokenTrader/wiki/REP-‐-Augur) | [0x48c80f1f...](https://etherscan.io/address/0x48c80f1f4d53d5951e5d5438b54cba84f29f32a5) | TokenTrader | 18
-[RLC ‐ iEx.ec Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/RLC-‐-iEx.ec-Network-Token) | [0x607f4c5b...](https://etherscan.io/address/0x607f4c5bb672230e8672085532f7e901544a7375) | TokenTrader | 18
+[RLC ‐ iEx.ec Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/RLC-‐-iEx.ec-Network-Token) | [0x607f4c5b...](https://etherscan.io/address/0x607f4c5bb672230e8672085532f7e901544a7375) | TokenTrader | 9
 [SNGLS ‐ SingularDTV](https://github.com/bokkypoobah/TokenTrader/wiki/SNGLS-‐-SingularDTV) | [0xaec2e87e...](https://etherscan.io/address/0xaec2e87e0a235266d9c5adc9deb4b2e29b54d009) | TokenTrader | 0
 [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-%E2%80%90-Swarm-City) | [0xb9e7f856...](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607) | TokenTrader | 18 | Convert from ARC - Arcade City tokens
 [TIME ‐ Chronobank](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Chronobank) | [0x6531f133...](https://etherscan.io/address/0x6531f133e6DeeBe7F2dcE5A0441aA7ef330B4e53) | TokenTrader | 8
