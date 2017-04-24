@@ -33,6 +33,7 @@
 * [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-‐-Swarm-City)
 * [TAAS ‐ Token-as-a-Service](https://github.com/bokkypoobah/TokenTrader/wiki/TAAS-‐-Token-as-a-Service)
 * [TIME ‐ Chronobank](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Chronobank)
+* [TRST ‐ Wetrust](https://github.com/bokkypoobah/TokenTrader/wiki/TRST-‐-Wetrust)
 * [UNI - Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84)
 * [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice)
 * [WAV ‐ Waves Token](https://github.com/bokkypoobah/TokenTrader/wiki/WAV-‐-Waves-Token)
