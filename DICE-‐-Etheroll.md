@@ -23,6 +23,7 @@
 * Address: [`0x2e071d2966aa7d8decb1005885ba1977d6038a65`](https://etherscan.io/token/0x2e071d2966aa7d8decb1005885ba1977d6038a65)
 * Decimal places: `16`
 * Total supply: `7001622.648794422`
+* Note: DICE tokens cannot be transferred currently. Check the periods at [0x2e071d29...](https://etherscan.io/token/0x2e071d2966aa7d8decb1005885ba1977d6038a65#readContract)
 
 <br />
 
