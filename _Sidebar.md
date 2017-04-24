@@ -17,6 +17,7 @@
 * [EDG ‐ Edgeless](https://github.com/bokkypoobah/TokenTrader/wiki/EDG-%E2%80%90-Edgeless)
 * [GNT ‐ Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-‐-Golem-Network-Token)
 * [GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token)
+* [GUP ‐ Matchpool Guppy](https://github.com/bokkypoobah/TokenTrader/wiki/GUP-%E2%80%90-Matchpool-Guppy)
 * [HKG ‐ Hacker Gold](https://github.com/bokkypoobah/TokenTrader/wiki/HKG-‐-Hacker-Gold)
 * [ICN ‐ Iconomi](https://github.com/bokkypoobah/TokenTrader/wiki/ICN-‐-Iconomi)
 * [INC ‐ Incent](https://github.com/bokkypoobah/TokenTrader/wiki/INC-‐-Incent)
