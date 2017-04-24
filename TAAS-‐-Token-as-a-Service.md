@@ -19,7 +19,7 @@
 ## Token Contract Information
 
 * Symbol: `TAAS`
-* Name: `iEx.ec Network Token`
+* Name: `Token-as-a-Service`
 * Address: [`0xe7775a6e9bcf904eb39da2b68c5efb4f9360e08c`](https://etherscan.io/token/0xe7775a6e9bcf904eb39da2b68c5efb4f9360e08c)
 * Decimal places: `6`
 * Total supply: `101,000,000`
