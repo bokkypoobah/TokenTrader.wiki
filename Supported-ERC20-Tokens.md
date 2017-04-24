@@ -42,7 +42,7 @@ Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/
 [SWT ‐ Swarm City](https://github.com/bokkypoobah/TokenTrader/wiki/SWT-%E2%80%90-Swarm-City) | [0xb9e7f856...](https://etherscan.io/address/0xb9e7f8568e08d5659f5d29c4997173d84cdf2607) | TokenTrader | 18 | Convert from ARC - Arcade City tokens
 [TAAS ‐ Token-as-a-Service](https://github.com/bokkypoobah/TokenTrader/wiki/TAAS-‐-Token-as-a-Service) | [0xe7775a6e...](https://etherscan.io/address/0xe7775a6e9bcf904eb39da2b68c5efb4f9360e08c) | TokenTrader | 6
 [TIME ‐ Chronobank](https://github.com/bokkypoobah/TokenTrader/wiki/TIME-‐-Chronobank) | [0x6531f133...](https://etherscan.io/address/0x6531f133e6DeeBe7F2dcE5A0441aA7ef330B4e53) | TokenTrader | 8
-[TRST ‐ Wetrust](https://github.com/bokkypoobah/TokenTrader/wiki/TRST-‐-Wetrust) | [0xcb94be6f...](https://etherscan.io/address/0xcb94be6f13a1182e4a4b6140cb7bf2025d28e41b) | TokenTrader | 6
+[TRST ‐ WeTrust](https://github.com/bokkypoobah/TokenTrader/wiki/TRST-‐-WeTrust) | [0xcb94be6f...](https://etherscan.io/address/0xcb94be6f13a1182e4a4b6140cb7bf2025d28e41b) | TokenTrader | 6
 [UNI ‐ Unicorn 🦄](https://github.com/bokkypoobah/TokenTrader/wiki/UNI-%E2%80%90-Unicorn-%F0%9F%A6%84) | [0x89205a3a...](https://etherscan.io/address/0x89205a3a3b2a69de6dbf7f01ed13b2108b2c43e7) | TokenTrader | 0
 [VSL - vSlice](https://github.com/bokkypoobah/TokenTrader/wiki/VSL-‐-vSlice) | [0x5c543e7a...](https://etherscan.io/address/0x5c543e7ae0a1104f78406c340e9c64fd9fce5170) | TokenTrader | 18
 [WAV - Waves Token](https://github.com/bokkypoobah/TokenTrader/wiki/WAV-‐-Waves-Token) | [0xe57a4117...](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token

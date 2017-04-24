@@ -19,7 +19,7 @@
 ## Token Contract Information
 
 * Symbol: `TRST`
-* Name: `Wetrust`
+* Name: `WeTrust`
 * Address: [`0xcb94be6f13a1182e4a4b6140cb7bf2025d28e41b`](https://etherscan.io/token/0xcb94be6f13a1182e4a4b6140cb7bf2025d28e41b)
 * Decimal places: `6`
 * Total supply: `100,000,000`
