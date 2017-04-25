@@ -16,6 +16,7 @@
 * [DGDb ‐ Digix DAO Badge](https://github.com/bokkypoobah/TokenTrader/wiki/DGDb-%E2%80%90-Digix-DAO-Badge)
 * [DICE ‐ Etheroll](https://github.com/bokkypoobah/TokenTrader/wiki/DICE-‐-Etheroll)
 * [EDG ‐ Edgeless](https://github.com/bokkypoobah/TokenTrader/wiki/EDG-%E2%80%90-Edgeless)
+* [ETB ‐ Ethbits](https://github.com/bokkypoobah/TokenTrader/wiki/ETB-‐-Ethbits)
 * [GNO ‐ Gnosis Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNO-‐-Gnosis-Token)
 * [GNT ‐ Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNT-‐-Golem-Network-Token)
 * [GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token)
