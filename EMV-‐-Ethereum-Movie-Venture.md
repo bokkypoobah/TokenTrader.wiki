@@ -1,5 +1,6 @@
 **Table of contents**
 
+* [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
 * [Market Making Information](#market-making-information)
   * [Creating Your Trade Contract](#creating-your-trade-contract)
@@ -16,11 +17,20 @@
 
 ---
 
+## Token Information
+
+* Website: http://emovieventure.com
+
+<br />
+
+---
+
 ## Token Contract Information
 
 * Symbol: `EMV`
 * Name: `Ethereum Movie Venture`
 * Address: [`0xB802b24E0637c2B87D2E8b7784C055BBE921011a`](https://etherscan.io/token/0xB802b24E0637c2B87D2E8b7784C055BBE921011a)
+* Explorer: https://ethplorer.io/address/0xb802b24e0637c2b87d2e8b7784c055bbe921011a
 * Decimal places: `2`
 * Total supply: `6,666,666`
 
