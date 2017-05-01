@@ -20,7 +20,6 @@
 * Website: https://lunyr.com/
 * Forum: https://bitcointalk.org/index.php?topic=1818468
 * Explorer: https://etherscan.io/token/0xfa05a73ffe78ef8f1a739473e462c54bae6567d9
-* Exchanges: Not available currently
 
 <br />
 
@@ -32,7 +31,7 @@
 * Name: `Lunyr Token`
 * Address: [`0xfa05a73ffe78ef8f1a739473e462c54bae6567d9`](https://etherscan.io/address/0xfa05a73ffe78ef8f1a739473e462c54bae6567d9)
 * Decimal places: `18`
-* Total supply: `390,573.983049817167999200` (Still in crowdfunding stage)
+* Total supply: `2,703,356.078531578490692183`
 
 <br />
 
