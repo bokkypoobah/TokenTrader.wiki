@@ -33,7 +33,6 @@
 * Address: [`0xfa05a73ffe78ef8f1a739473e462c54bae6567d9`](https://etherscan.io/address/0xfa05a73ffe78ef8f1a739473e462c54bae6567d9)
 * Decimal places: `18`
 * Total supply: `390,573.983049817167999200` (Still in crowdfunding stage)
-* Note: LUN tokens cannot be transferred until the crowdfunding phase is completed
 
 <br />
 
