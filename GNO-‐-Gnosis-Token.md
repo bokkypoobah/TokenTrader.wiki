@@ -1,5 +1,6 @@
 **Table of contents**
 
+* [Token Information](#token-information)
 * [Token Contract Information](#token-contract-information)
 * [Market Making Information](#market-making-information)
   * [Creating Your Trade Contract](#creating-your-trade-contract)
@@ -11,6 +12,14 @@
 * [How To Check Your Token Balance In Ethereum Wallet / Mist](#how-to-check-your-token-balance-in-ethereum-wallet--mist)
 * [How To Transfer Your Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-tokens-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
+
+<br />
+
+---
+
+## Token Information
+
+* Website: https://decentralizedlove.github.io/
 
 <br />
 
