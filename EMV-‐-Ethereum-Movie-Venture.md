@@ -29,7 +29,7 @@
 
 * Symbol: `EMV`
 * Name: `Ethereum Movie Venture`
-* Address: [`0xB802b24E0637c2B87D2E8b7784C055BBE921011a`](https://etherscan.io/token/0xB802b24E0637c2B87D2E8b7784C055BBE921011a)
+* Address: [`0xb802b24e0637c2b87d2e8b7784c055bbe921011a`](https://etherscan.io/token/0xb802b24e0637c2b87d2e8b7784c055bbe921011a)
 * Explorer: https://ethplorer.io/address/0xb802b24e0637c2b87d2e8b7784c055bbe921011a
 * Decimal places: `2`
 * Total supply: `6,666,666`
@@ -79,7 +79,7 @@ Execute your `TokenTrader.makerDepositEther()` function, sending the amount of e
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
 * Under **CONTRACT NAME**, enter `EMV`
-* Under **CONTRACT ADDRESS**, enter `0xB802b24E0637c2B87D2E8b7784C055BBE921011a`
+* Under **CONTRACT ADDRESS**, enter `0xb802b24e0637c2b87d2e8b7784c055bbe921011a`
 * Copy the **Standard ERC20** Application Binary Interface below and paste it into the **JSON INTERFACE** text box
 
   > [{"constant":false,"inputs":[{"name":"_spender","type":"address"},{"name":"_value","type":"uint256"}],"name":"approve","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"totalSupply","outputs":[{"name":"totalSupply","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_from","type":"address"},{"name":"_to","type":"address"},{"name":"_value","type":"uint256"}],"name":"transferFrom","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"}],"name":"balanceOf","outputs":[{"name":"balance","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_to","type":"address"},{"name":"_value","type":"uint256"}],"name":"transfer","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"},{"name":"_spender","type":"address"}],"name":"allowance","outputs":[{"name":"remaining","type":"uint256"}],"payable":false,"type":"function"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Transfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_owner","type":"address"},{"indexed":true,"name":"_spender","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Approval","type":"event"}]
@@ -95,7 +95,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRA
 ## How To Watch The Token In Ethereum Wallet / Mist
 
 In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
-* Under **TOKEN CONTRACT ADDRESS**, enter `0xB802b24E0637c2B87D2E8b7784C055BBE921011a`. The additional fields should automatically be filled in.
+* Under **TOKEN CONTRACT ADDRESS**, enter `0xb802b24e0637c2b87d2e8b7784c055bbe921011a`. The additional fields should automatically be filled in.
 * Click **OK**
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/EMVWatchToken.png)
@@ -139,7 +139,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 
 ## The Token Contract Source Code
 
-There is no verified source code at [0xB802b24E0637c2B87D2E8b7784C055BBE921011a](https://etherscan.io/address/0xB802b24E0637c2B87D2E8b7784C055BBE921011a#code). The owner has advised that the code is based on the HST code as shown below::
+There is no verified source code at [0xb802b24e0637c2b87d2e8b7784c055bbe921011a](https://etherscan.io/address/0xb802b24e0637c2b87d2e8b7784c055bbe921011a#code). The owner has advised that the code is based on the HST code as shown below::
 
 ```javascript
 pragma solidity ^0.4.2;
