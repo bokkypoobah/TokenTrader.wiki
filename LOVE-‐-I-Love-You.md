@@ -115,7 +115,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * Click on **SHOW CONTRACT INFO**
 * In the **READ FROM CONTRACT** section and under **Balance of**:
  * Enter the address you want to check the token balance of
- * The token balance will be displayed in the Natural Units with 2 decimal places, e.g., 123 is 123 / 1e2 = 1.23 token units
+ * The token balance will be displayed in the Natural Units with 1 decimal place, e.g., 123 is 123 / 1e1 = 12.3 token units
 
   ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/LOVECheckTokenBalance.png)
 
@@ -131,7 +131,7 @@ In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN*
 * In the **WRITE TO CONTRACT** section and under **Select function**:
  * Select the **Transfer** function
  * Under **to**, enter the address you want to transfer the token to
- * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 2 decimal places, e.g., 123 is 123 / 1e2 = 1.23 token units
+ * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 1 decimal place, e.g., 123 is 123 / 1e1 = 12.3 token units
  * Under **Execute from**, select the account you want to transfer your tokens from
  * Click on **Execute**, then confirm your transaction
 
