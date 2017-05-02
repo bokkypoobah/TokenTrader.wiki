@@ -23,7 +23,6 @@
 * Address: [`0x6810e776880c02933d47db1b9fc05908e5386b96`](https://etherscan.io/token/0x6810e776880c02933d47db1b9fc05908e5386b96)
 * Decimal places: `18`
 * Total supply: `10,000,000`
-* **Note that transfers are not working yet**
 
 <br />
 
@@ -47,6 +46,10 @@ which is:
 and `tokenDecimals = 18`, so:
 
     rate = price / units
+
+or:
+
+    price = rate * units
 
 <br />
 
