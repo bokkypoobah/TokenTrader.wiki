@@ -19,7 +19,7 @@
 
 ## Token Information
 
-* Website: https://decentralizedlove.github.io/
+* Website: https://gnosis.pm/
 
 <br />
 
