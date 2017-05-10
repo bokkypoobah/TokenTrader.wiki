@@ -23,6 +23,7 @@
 * [GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token)
 * [GUP ‐ Matchpool Guppy](https://github.com/bokkypoobah/TokenTrader/wiki/GUP-%E2%80%90-Matchpool-Guppy)
 * [HKG ‐ Hacker Gold](https://github.com/bokkypoobah/TokenTrader/wiki/HKG-‐-Hacker-Gold)
+* [HMQ ‐ Humaniq](https://github.com/bokkypoobah/TokenTrader/wiki/HMQ-‐-Humaniq)
 * [ICN ‐ Iconomi](https://github.com/bokkypoobah/TokenTrader/wiki/ICN-‐-Iconomi)
 * [INC ‐ Incent](https://github.com/bokkypoobah/TokenTrader/wiki/INC-‐-Incent)
 * [LOVE - I Love You](https://github.com/bokkypoobah/TokenTrader/wiki/LOVE-‐-I-Love-You)
