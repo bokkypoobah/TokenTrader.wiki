@@ -53,6 +53,7 @@ Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/
 [WAV - Waves Token](https://github.com/bokkypoobah/TokenTrader/wiki/WAV-‐-Waves-Token) | [0xe57a4117...](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 [WBC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBC-‐-Waves-Bitcoin-Token) | [0x6f4024e5...](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 [WCT - Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token) | [0x9453be6f...](https://etherscan.io/token/0x9453be6fd512c7d4c97658f856c863bdc88496f3) | TokenTrader | 2 | Note that this is a dual Waves/Ethereum token
+[WINGS - WINGS](https://github.com/bokkypoobah/TokenTrader/wiki/WINGS-‐-WINGS) | [0x667088b2...](https://etherscan.io/token/0x667088b212ce3d06a1b553a7221E1fD19000d9aF) | TokenTrader | 2 | 
 [XAUR - Xaurum](https://github.com/bokkypoobah/TokenTrader/wiki/XAUR-‐-Xaurum) | [0x4df812f6...](https://etherscan.io/token/0x4df812f6064def1e5e029f1ca858777cc98d2d81) | TokenTrader | 8 | 
 
 
