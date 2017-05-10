@@ -32,7 +32,7 @@ Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/
 [GNTW ‐ Wrapped Golem Network Token](https://github.com/bokkypoobah/TokenTrader/wiki/GNTW-‐-Wrapped-Golem-Network-Token) | [0x936f78b9...](https://etherscan.io/address/0x936f78b9852d12f5cb93177c1f84fb8513d06263) | TokenTrader | 18 | Use to wrap GNT
 [GUP ‐ Matchpool Guppy](https://github.com/bokkypoobah/TokenTrader/wiki/GUP-%E2%80%90-Matchpool-Guppy) | [0xf7b09829...](https://etherscan.io/address/0xf7b098298f7c69fc14610bf71d5e02c60792894c) | TokenTrader | 3 | GUP tokens cannot be transferred until 2017-04-30T13:00:00+00:00 UTC
 [HKG ‐ Hacker Gold](https://github.com/bokkypoobah/TokenTrader/wiki/HKG-‐-Hacker-Gold) | [0x14f37b57...](https://etherscan.io/address/0x14f37b574242d366558db61f3335289a5035c506#code) | TokenTrader | 3 | This is the new version WITHOUT the [significant bug](https://www.reddit.com/r/ethereum/comments/5lzw0e/psa_hackergolds_hkg_token_has_a_bug_and_will_need/)
-[HMQ ‐ Humaniq](https://github.com/bokkypoobah/TokenTrader/wiki/HMQ-‐-Humaniq) | [0xcbcc0f03...](https://etherscan.io/address/0xcbcc0f036ed4788f63fc0fee32873d6a7487b908#code) | TokenTrader | 3 |
+[HMQ ‐ Humaniq](https://github.com/bokkypoobah/TokenTrader/wiki/HMQ-‐-Humaniq) | [0xcbcc0f03...](https://etherscan.io/address/0xcbcc0f036ed4788f63fc0fee32873d6a7487b908#code) | TokenTrader | 8 |
 [ICN ‐ Iconomi](https://github.com/bokkypoobah/TokenTrader/wiki/ICN-‐-Iconomi) | [0x888666ca...](https://etherscan.io/address/0x888666ca69e0f178ded6d75b5726cee99a87d698) | TokenTrader | 18
 [INC - Incent](https://github.com/bokkypoobah/TokenTrader/wiki/INC-‐-Incent) | [0x3ff8c78e...](https://etherscan.io/token/0x3ff8c78e266395d08f41ef1631391f0050d48081) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 [LOVE - I Love You](https://github.com/bokkypoobah/TokenTrader/wiki/LOVE-‐-I-Love-You) | [0x2129687a...](https://etherscan.io/token/0x2129687ad072c0d040d2d5ff8331b036c8da8bdb) | TokenTrader | 1
@@ -54,7 +54,7 @@ Token | Address | [TokenTrader](https://github.com/bokkypoobah/TokenTrader/wiki/
 [WAV - Waves Token](https://github.com/bokkypoobah/TokenTrader/wiki/WAV-‐-Waves-Token) | [0xe57a4117...](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 [WBC - Waves Bitcoin Token](https://github.com/bokkypoobah/TokenTrader/wiki/WBC-‐-Waves-Bitcoin-Token) | [0x6f4024e5...](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204) | TokenTrader | 8 | Note that this is a dual Waves/Ethereum token
 [WCT - Waves Community Token](https://github.com/bokkypoobah/TokenTrader/wiki/WCT-‐-Waves-Community-Token) | [0x9453be6f...](https://etherscan.io/token/0x9453be6fd512c7d4c97658f856c863bdc88496f3) | TokenTrader | 2 | Note that this is a dual Waves/Ethereum token
-[WINGS - WINGS](https://github.com/bokkypoobah/TokenTrader/wiki/WINGS-‐-WINGS) | [0x667088b2...](https://etherscan.io/token/0x667088b212ce3d06a1b553a7221E1fD19000d9aF) | TokenTrader | 2 | 
+[WINGS - WINGS](https://github.com/bokkypoobah/TokenTrader/wiki/WINGS-‐-WINGS) | [0x667088b2...](https://etherscan.io/token/0x667088b212ce3d06a1b553a7221E1fD19000d9aF) | TokenTrader | 18 | 
 [XAUR - Xaurum](https://github.com/bokkypoobah/TokenTrader/wiki/XAUR-‐-Xaurum) | [0x4df812f6...](https://etherscan.io/token/0x4df812f6064def1e5e029f1ca858777cc98d2d81) | TokenTrader | 8 | 
 
 
