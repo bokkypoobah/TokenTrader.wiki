@@ -28,7 +28,7 @@
 ## Token Contract Information
 
 * Symbol: `LOVE`
-* Name: `Ethereum Movie Venture`
+* Name: `I Love You`
 * Address: [`0x2129687ad072c0d040d2d5ff8331b036c8da8bdb`](https://etherscan.io/token/0x2129687ad072c0d040d2d5ff8331b036c8da8bdb)
 * Explorer: https://ethplorer.io/address/0x2129687ad072c0d040d2d5ff8331b036c8da8bdb
 * Decimal places: `1`
