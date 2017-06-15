@@ -19,7 +19,7 @@
 ## Token Contract Information
 
 * Symbol: `DICE`
-* Name: `iEx.ec Network Token`
+* Name: `Etheroll`
 * Address: [`0x2e071d2966aa7d8decb1005885ba1977d6038a65`](https://etherscan.io/token/0x2e071d2966aa7d8decb1005885ba1977d6038a65)
 * Decimal places: `16`
 * Total supply: `7001622.648794422`
